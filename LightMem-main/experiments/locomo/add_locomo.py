@@ -22,7 +22,7 @@ RUN_LOG_DIR = os.path.join(LOGS_ROOT, RUN_TIMESTAMP)
 os.makedirs(RUN_LOG_DIR, exist_ok=True)
 
 API_KEYS = [
-    'sk-10db5d6055af41b0aeb24c733055dc83',
+    'api-key',
 ]
 API_BASE_URL = 'https://api.deepseek.com'
 LLM_MODEL = 'deepseek-v4-flash'
