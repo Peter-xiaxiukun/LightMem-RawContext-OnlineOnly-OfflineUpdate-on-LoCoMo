@@ -1,0 +1,3748 @@
+{
+  "sample_id": "conv-43",
+  "results": [
+    {
+      "question": "what are John's goals with regards to his basketball career?",
+      "prediction": "Win a championship",
+      "reference": "improve shooting percentage, win a championship",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 55,
+        "Tim": 5
+      },
+      "retrieval_time": 0.060251712799072266,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2262,
+        "completion_tokens": 328,
+        "total_tokens": 2590
+      }
+    },
+    {
+      "question": "What are John's goals for his career that are not related to his basketball skills?",
+      "prediction": "Leave a meaningful legacy.",
+      "reference": "get endorsements, build his brand, do charity work",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 55,
+        "Tim": 5
+      },
+      "retrieval_time": 0.06045413017272949,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2219,
+        "completion_tokens": 495,
+        "total_tokens": 2714
+      }
+    },
+    {
+      "question": "What items does John collect?",
+      "prediction": "Books and Star Wars movies.",
+      "reference": "sneakers, fantasy movie DVDs, jerseys",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 50,
+        "Tim": 10
+      },
+      "retrieval_time": 0.04675602912902832,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2042,
+        "completion_tokens": 225,
+        "total_tokens": 2267
+      }
+    },
+    {
+      "question": "Would Tim enjoy reading books by C. S. Lewis or John Greene?",
+      "prediction": "Yes, especially C.S. Lewis.",
+      "reference": "C. S.Lewis",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 52,
+        "John": 8
+      },
+      "retrieval_time": 0.04813098907470703,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2238,
+        "completion_tokens": 196,
+        "total_tokens": 2434
+      }
+    },
+    {
+      "question": "What books has Tim read?",
+      "prediction": "Harry Potter, Game of Thrones",
+      "reference": "Harry Potter, Game of Thrones, the Name of the Wind, The Alchemist, The Hobbit, A Dance with Dragons, and the Wheel of Time.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 5,
+        "Tim": 55
+      },
+      "retrieval_time": 0.05537748336791992,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2204,
+        "completion_tokens": 1859,
+        "total_tokens": 4063
+      }
+    },
+    {
+      "question": "Based on Tim's collections, what is a shop that he would enjoy visiting in New York city?",
+      "prediction": "Harry Potter store",
+      "reference": "House of MinaLima",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 50,
+        "John": 10
+      },
+      "retrieval_time": 0.06378173828125,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2106,
+        "completion_tokens": 234,
+        "total_tokens": 2340
+      }
+    },
+    {
+      "question": "In which month's game did John achieve a career-high score in points?",
+      "prediction": "July",
+      "reference": "June 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 56,
+        "Tim": 4
+      },
+      "retrieval_time": 0.04701519012451172,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2403,
+        "completion_tokens": 310,
+        "total_tokens": 2713
+      }
+    },
+    {
+      "question": "Which geographical locations has Tim been to?",
+      "prediction": "UK and Smoky Mountains",
+      "reference": "California, London, the Smoky Mountains",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 51,
+        "John": 9
+      },
+      "retrieval_time": 0.05167865753173828,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2048,
+        "completion_tokens": 398,
+        "total_tokens": 2446
+      }
+    },
+    {
+      "question": "Which outdoor gear company likely signed up John for an endorsement deal?",
+      "prediction": "Not specified.",
+      "reference": "Under Armour",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 49,
+        "Tim": 11
+      },
+      "retrieval_time": 0.09957122802734375,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2273,
+        "completion_tokens": 517,
+        "total_tokens": 2790
+      }
+    },
+    {
+      "question": "Which endorsement deals has John been offered?",
+      "prediction": "Nike, Gatorade, outdoor gear",
+      "reference": "basketball shoes and gear deal with Nike, potential sponsorship with Gatorade, Moxie a popular beverage company, outdoor gear company",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 47,
+        "Tim": 13
+      },
+      "retrieval_time": 0.0448451042175293,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2135,
+        "completion_tokens": 309,
+        "total_tokens": 2444
+      }
+    },
+    {
+      "question": "When was John in Seattle for a game?",
+      "prediction": "August 2023",
+      "reference": "early August, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 54,
+        "Tim": 6
+      },
+      "retrieval_time": 0.06799650192260742,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2363,
+        "completion_tokens": 76,
+        "total_tokens": 2439
+      }
+    },
+    {
+      "question": "What sports does John like besides basketball?",
+      "prediction": "None.",
+      "reference": "surfing",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Tim": 7
+      },
+      "retrieval_time": 0.04903745651245117,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2353,
+        "completion_tokens": 165,
+        "total_tokens": 2518
+      }
+    },
+    {
+      "question": "What year did John start surfing?",
+      "prediction": "2018",
+      "reference": "2018",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Tim": 1
+      },
+      "retrieval_time": 0.04700946807861328,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2327,
+        "completion_tokens": 52,
+        "total_tokens": 2379
+      }
+    },
+    {
+      "question": "What does Tim do to escape reality?",
+      "prediction": "Reads fantasy books.",
+      "reference": "Read fantasy books.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 52,
+        "John": 8
+      },
+      "retrieval_time": 0.048699140548706055,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2026,
+        "completion_tokens": 117,
+        "total_tokens": 2143
+      }
+    },
+    {
+      "question": "What kind of writing does Tim do?",
+      "prediction": "Fantasy novels and articles",
+      "reference": "comments on favorite books in a fantasy literature forum, articles on fantasy novels, studying characters, themes, and making book recommendations, writing a fantasy novel",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 53,
+        "John": 7
+      },
+      "retrieval_time": 0.047455787658691406,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2157,
+        "completion_tokens": 158,
+        "total_tokens": 2315
+      }
+    },
+    {
+      "question": "Who is Anthony?",
+      "prediction": "A Harry Potter trivia participant.",
+      "reference": "likely John's friend, colleague or family",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 44,
+        "Tim": 16
+      },
+      "retrieval_time": 0.04713153839111328,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2263,
+        "completion_tokens": 177,
+        "total_tokens": 2440
+      }
+    },
+    {
+      "question": "After how many weeks did Tim reconnect with the fellow Harry Potter fan from California?",
+      "prediction": "4 weeks",
+      "reference": "three weeks",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 58,
+        "John": 2
+      },
+      "retrieval_time": 0.047745704650878906,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2270,
+        "completion_tokens": 1301,
+        "total_tokens": 3571
+      }
+    },
+    {
+      "question": "How many games has John mentioned winning?",
+      "prediction": "Five games",
+      "reference": "6",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Tim": 8
+      },
+      "retrieval_time": 0.058710336685180664,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2335,
+        "completion_tokens": 3363,
+        "total_tokens": 5698
+      }
+    },
+    {
+      "question": "What authors has Tim read books from?",
+      "prediction": "Rothfuss, Rowling, Martin",
+      "reference": "J.K. Rowling, R.R. Martin, Patrick Rothfuss, Paulo Coelho, and J. R. R. Tolkien.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 56,
+        "John": 4
+      },
+      "retrieval_time": 0.059380292892456055,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2166,
+        "completion_tokens": 402,
+        "total_tokens": 2568
+      }
+    },
+    {
+      "question": "What is a prominent charity organization that John might want to work with and why?",
+      "prediction": "No specific charity mentioned.",
+      "reference": "Good Sports, because they work with Nike, Gatorade, and Under Armour and they aim toprovide youth sports opportunities for kids ages 3-18 in high-need communities.",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 48,
+        "Tim": 12
+      },
+      "retrieval_time": 0.06643056869506836,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2170,
+        "completion_tokens": 229,
+        "total_tokens": 2399
+      }
+    },
+    {
+      "question": "Which city was John in before traveling to Chicago?",
+      "prediction": "Not specified in memories",
+      "reference": "Seattle",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 51,
+        "Tim": 9
+      },
+      "retrieval_time": 0.05168724060058594,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2105,
+        "completion_tokens": 513,
+        "total_tokens": 2618
+      }
+    },
+    {
+      "question": "Which US cities does John mention visiting to Tim?",
+      "prediction": "",
+      "reference": "Seattle, Chicago, New York",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 34,
+        "John": 26
+      },
+      "retrieval_time": 0.04890632629394531,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1897,
+        "completion_tokens": 128,
+        "total_tokens": 2025
+      }
+    },
+    {
+      "question": "When did John meet with his teammates after returning from Chicago?",
+      "prediction": "15 August 2023",
+      "reference": "August 15, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 50,
+        "Tim": 10
+      },
+      "retrieval_time": 0.045569658279418945,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2244,
+        "completion_tokens": 88,
+        "total_tokens": 2332
+      }
+    },
+    {
+      "question": "When is Tim attending a book conference?",
+      "prediction": "Early October 2023",
+      "reference": "September 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 52,
+        "John": 8
+      },
+      "retrieval_time": 0.04479789733886719,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2114,
+        "completion_tokens": 273,
+        "total_tokens": 2387
+      }
+    },
+    {
+      "question": "Where was John between August 11 and August 15 2023?",
+      "prediction": "NYC",
+      "reference": "Chicago",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 49,
+        "Tim": 11
+      },
+      "retrieval_time": 0.049989938735961914,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2312,
+        "completion_tokens": 3073,
+        "total_tokens": 5385
+      }
+    },
+    {
+      "question": "What similar sports collectible do Tim and John own?",
+      "prediction": "signed basketball",
+      "reference": "signed basketball",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 35,
+        "John": 25
+      },
+      "retrieval_time": 0.05654287338256836,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2244,
+        "completion_tokens": 1706,
+        "total_tokens": 3950
+      }
+    },
+    {
+      "question": "Which TV series does Tim mention watching?",
+      "prediction": "The Wheel of Time",
+      "reference": "That, Wheel of Time",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 46,
+        "John": 14
+      },
+      "retrieval_time": 0.05505847930908203,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2074,
+        "completion_tokens": 78,
+        "total_tokens": 2152
+      }
+    },
+    {
+      "question": "Which popular time management technique does Tim use to prepare for exams?",
+      "prediction": "Pomodoro technique",
+      "reference": "Pomodoro technique",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 51,
+        "John": 9
+      },
+      "retrieval_time": 0.04704403877258301,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2089,
+        "completion_tokens": 61,
+        "total_tokens": 2150
+      }
+    },
+    {
+      "question": "Which popular music composer's tunes does Tim enjoy playing on the piano?",
+      "prediction": "Not mentioned.",
+      "reference": "John Williams",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 9,
+        "Tim": 51
+      },
+      "retrieval_time": 0.04608297348022461,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2139,
+        "completion_tokens": 274,
+        "total_tokens": 2413
+      }
+    },
+    {
+      "question": "What schools did John play basketball in and how many years was he with his team during high school?",
+      "prediction": "Middle and high school, 4 years.",
+      "reference": "Middle school, high school, and college and he was with his high school team for 4 years.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 54,
+        "Tim": 6
+      },
+      "retrieval_time": 0.04535055160522461,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2381,
+        "completion_tokens": 153,
+        "total_tokens": 2534
+      }
+    },
+    {
+      "question": "Which cities has John been to?",
+      "prediction": "NYC, Chicago, Paris.",
+      "reference": "Seattle, Chicago, New York, and Paris.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 48,
+        "Tim": 12
+      },
+      "retrieval_time": 0.04454779624938965,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2081,
+        "completion_tokens": 215,
+        "total_tokens": 2296
+      }
+    },
+    {
+      "question": "What month did Tim plan on going to Universal Studios?",
+      "prediction": "",
+      "reference": "September, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 46,
+        "John": 14
+      },
+      "retrieval_time": 0.05207657814025879,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2075,
+        "completion_tokens": 70,
+        "total_tokens": 2145
+      }
+    },
+    {
+      "question": "Which US states might Tim be in during September 2023 based on his plans of visiting Universal Studios?",
+      "prediction": "California or Florida",
+      "reference": "California or Florida",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 44,
+        "John": 16
+      },
+      "retrieval_time": 0.04717850685119629,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2161,
+        "completion_tokens": 160,
+        "total_tokens": 2321
+      }
+    },
+    {
+      "question": "When does John plan on traveling with his team on a team trip?",
+      "prediction": "October 2023",
+      "reference": "October, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 49,
+        "Tim": 11
+      },
+      "retrieval_time": 0.04518318176269531,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2268,
+        "completion_tokens": 132,
+        "total_tokens": 2400
+      }
+    },
+    {
+      "question": "What could John do after his basketball career?",
+      "prediction": "Charity and inspiring people.",
+      "reference": "become a basketball coach since he likes giving back and leadership",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Tim": 8
+      },
+      "retrieval_time": 0.04744982719421387,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2293,
+        "completion_tokens": 219,
+        "total_tokens": 2512
+      }
+    },
+    {
+      "question": "What outdoor activities does John enjoy?",
+      "prediction": "Hiking, camping, surfing, basketball.",
+      "reference": "Hiking, surfing",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 55,
+        "Tim": 5
+      },
+      "retrieval_time": 0.04711270332336426,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2291,
+        "completion_tokens": 256,
+        "total_tokens": 2547
+      }
+    },
+    {
+      "question": "Who is Tim and John's favorite basketball player?",
+      "prediction": "LeBron James",
+      "reference": "LeBron James",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 34,
+        "John": 26
+      },
+      "retrieval_time": 0.047286033630371094,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2091,
+        "completion_tokens": 261,
+        "total_tokens": 2352
+      }
+    },
+    {
+      "question": "Which week did Tim visit the UK for the Harry Potter Conference?",
+      "prediction": "6-12 October 2023",
+      "reference": "The week before October 13th, 2023.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 49,
+        "John": 11
+      },
+      "retrieval_time": 0.05012059211730957,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2205,
+        "completion_tokens": 1286,
+        "total_tokens": 3491
+      }
+    },
+    {
+      "question": "which country has Tim visited most frequently in his travels?",
+      "prediction": "United Kingdom",
+      "reference": "UK",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 50,
+        "John": 10
+      },
+      "retrieval_time": 0.06641578674316406,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2100,
+        "completion_tokens": 320,
+        "total_tokens": 2420
+      }
+    },
+    {
+      "question": "What year did Tim go to the Smoky Mountains?",
+      "prediction": "2022",
+      "reference": "2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 47,
+        "John": 13
+      },
+      "retrieval_time": 0.04751110076904297,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2039,
+        "completion_tokens": 81,
+        "total_tokens": 2120
+      }
+    },
+    {
+      "question": "Has Tim been to North Carolina and/or Tennesee states in the US?",
+      "prediction": "Yes, Smoky Mountains.",
+      "reference": "Yes",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 16,
+        "Tim": 44
+      },
+      "retrieval_time": 0.04994678497314453,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 1973,
+        "completion_tokens": 109,
+        "total_tokens": 2082
+      }
+    },
+    {
+      "question": "What kind of fiction stories does Tim write?",
+      "prediction": "Fantasy stories.",
+      "reference": "Fantasy stories with plot twists",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 55,
+        "John": 5
+      },
+      "retrieval_time": 0.08283114433288574,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2221,
+        "completion_tokens": 45,
+        "total_tokens": 2266
+      }
+    },
+    {
+      "question": "What has John cooked?",
+      "prediction": "Soup and honey garlic chicken.",
+      "reference": "Soup, a slow cooker meal, and honey garlic chicken with roasted veg.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 48,
+        "Tim": 12
+      },
+      "retrieval_time": 0.04540681838989258,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2095,
+        "completion_tokens": 189,
+        "total_tokens": 2284
+      }
+    },
+    {
+      "question": "What does John like about Lebron James?",
+      "prediction": "His skills and leadership.",
+      "reference": "His heart, determination, skills, and leadership.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Tim": 7
+      },
+      "retrieval_time": 0.06383347511291504,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2367,
+        "completion_tokens": 145,
+        "total_tokens": 2512
+      }
+    },
+    {
+      "question": "When did John and his wife go on a European vacation?",
+      "prediction": "November 2023",
+      "reference": "November, 2023.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 54,
+        "Tim": 6
+      },
+      "retrieval_time": 0.04523134231567383,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2184,
+        "completion_tokens": 108,
+        "total_tokens": 2292
+      }
+    },
+    {
+      "question": "Which country was Tim visiting in the second week of November?",
+      "prediction": "",
+      "reference": "UK",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 45,
+        "John": 15
+      },
+      "retrieval_time": 0.04686903953552246,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2013,
+        "completion_tokens": 67,
+        "total_tokens": 2080
+      }
+    },
+    {
+      "question": "Where was Tim in the week before 16 November 2023?",
+      "prediction": "UK",
+      "reference": "UK",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 46,
+        "John": 14
+      },
+      "retrieval_time": 0.04472994804382324,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2108,
+        "completion_tokens": 103,
+        "total_tokens": 2211
+      }
+    },
+    {
+      "question": "When did John get married at a greenhouse?",
+      "prediction": "September 2023",
+      "reference": "last week of September 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Tim": 7
+      },
+      "retrieval_time": 0.04478907585144043,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2285,
+        "completion_tokens": 271,
+        "total_tokens": 2556
+      }
+    },
+    {
+      "question": "When did John get an ankle injury in 2023?",
+      "prediction": "Before 21 November 2023",
+      "reference": "around November 16, 2023",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 51,
+        "Tim": 9
+      },
+      "retrieval_time": 0.045018672943115234,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2411,
+        "completion_tokens": 1156,
+        "total_tokens": 3567
+      }
+    },
+    {
+      "question": "How many times has John injured his ankle?",
+      "prediction": "Once",
+      "reference": "two times",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 47,
+        "Tim": 13
+      },
+      "retrieval_time": 0.0642557144165039,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2208,
+        "completion_tokens": 136,
+        "total_tokens": 2344
+      }
+    },
+    {
+      "question": "Which book was John reading during his recovery from an ankle injury?",
+      "prediction": "No specific book mentioned.",
+      "reference": "The Alchemist",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 46,
+        "Tim": 14
+      },
+      "retrieval_time": 0.05101513862609863,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2157,
+        "completion_tokens": 1487,
+        "total_tokens": 3644
+      }
+    },
+    {
+      "question": "What kind of yoga for building core strength might John benefit from?",
+      "prediction": "Warrior II pose",
+      "reference": "Hatha Yoga",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 50,
+        "Tim": 10
+      },
+      "retrieval_time": 0.06419157981872559,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2207,
+        "completion_tokens": 492,
+        "total_tokens": 2699
+      }
+    },
+    {
+      "question": "What does John do to supplement his basketball training?",
+      "prediction": "Strength training.",
+      "reference": "Yoga, strength training",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 55,
+        "Tim": 5
+      },
+      "retrieval_time": 0.04505562782287598,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2350,
+        "completion_tokens": 116,
+        "total_tokens": 2466
+      }
+    },
+    {
+      "question": "What other exercises can help John with his basketball performance?",
+      "prediction": "Yoga and strength training",
+      "reference": "Sprinting, long-distance running, and boxing.",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 56,
+        "Tim": 4
+      },
+      "retrieval_time": 0.047466278076171875,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2369,
+        "completion_tokens": 185,
+        "total_tokens": 2554
+      }
+    },
+    {
+      "question": "When did John take a trip to the Rocky Mountains?",
+      "prediction": "2022",
+      "reference": "2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 46,
+        "Tim": 14
+      },
+      "retrieval_time": 0.0476078987121582,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2337,
+        "completion_tokens": 154,
+        "total_tokens": 2491
+      }
+    },
+    {
+      "question": "When did John start playing professionally?",
+      "prediction": "Late May 2023",
+      "reference": "May, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 56,
+        "Tim": 4
+      },
+      "retrieval_time": 0.044829368591308594,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2231,
+        "completion_tokens": 719,
+        "total_tokens": 2950
+      }
+    },
+    {
+      "question": "When did Tim start playing the violin?",
+      "prediction": "Around August 2023",
+      "reference": "August 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 42,
+        "John": 18
+      },
+      "retrieval_time": 0.04836726188659668,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 1991,
+        "completion_tokens": 84,
+        "total_tokens": 2075
+      }
+    },
+    {
+      "question": "What instruments does Tim play?",
+      "prediction": "Piano and violin",
+      "reference": "piano, violin",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 53,
+        "John": 7
+      },
+      "retrieval_time": 0.04967498779296875,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2069,
+        "completion_tokens": 65,
+        "total_tokens": 2134
+      }
+    },
+    {
+      "question": "When did John attend the Harry Potter trivia?",
+      "prediction": "August 2023",
+      "reference": "August 2023.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 34,
+        "Tim": 26
+      },
+      "retrieval_time": 0.047659873962402344,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2178,
+        "completion_tokens": 270,
+        "total_tokens": 2448
+      }
+    },
+    {
+      "question": "Which career-high performances did John achieve in 2023?",
+      "prediction": "Career-high assists on Dec 8.",
+      "reference": "highest point score, highest assist",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 58,
+        "Tim": 2
+      },
+      "retrieval_time": 0.04736781120300293,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2188,
+        "completion_tokens": 120,
+        "total_tokens": 2308
+      }
+    },
+    {
+      "question": "When did John achieve a career-high assist performance?",
+      "prediction": "8 December 2023",
+      "reference": "December 11, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 54,
+        "Tim": 6
+      },
+      "retrieval_time": 0.046324968338012695,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2182,
+        "completion_tokens": 72,
+        "total_tokens": 2254
+      }
+    },
+    {
+      "question": "What books has John read?",
+      "prediction": "Harry Potter, Hobbit, Alchemist",
+      "reference": "inpsiring book on dreaming big, The Alchemist, fantasy series, non-fiction books on personal development, Dune",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 50,
+        "Tim": 10
+      },
+      "retrieval_time": 0.0504305362701416,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2104,
+        "completion_tokens": 3180,
+        "total_tokens": 5284
+      }
+    },
+    {
+      "question": "What does John do to share his knowledge?",
+      "prediction": "Mentors younger players.",
+      "reference": "gives seminars, mentors younger players.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Tim": 8
+      },
+      "retrieval_time": 0.05991101264953613,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 1975,
+        "completion_tokens": 108,
+        "total_tokens": 2083
+      }
+    },
+    {
+      "question": "When did John organize a basketball camp for kids?",
+      "prediction": "Summer 2023",
+      "reference": "summer 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 51,
+        "Tim": 9
+      },
+      "retrieval_time": 0.04814481735229492,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2328,
+        "completion_tokens": 134,
+        "total_tokens": 2462
+      }
+    },
+    {
+      "question": "Which month was John in Italy?",
+      "prediction": "December 2023",
+      "reference": "December, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 48,
+        "Tim": 12
+      },
+      "retrieval_time": 0.0469202995300293,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2120,
+        "completion_tokens": 104,
+        "total_tokens": 2224
+      }
+    },
+    {
+      "question": "What fantasy movies does Tim like?",
+      "prediction": "Star Wars, LOTR, and Harry Potter",
+      "reference": "Lord of the Rings, Harry Potter, and Star Wars.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 53,
+        "John": 7
+      },
+      "retrieval_time": 0.04952239990234375,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2253,
+        "completion_tokens": 527,
+        "total_tokens": 2780
+      }
+    },
+    {
+      "question": "What is a Star Wars book that Tim might enjoy?",
+      "prediction": "Not mentioned in memories.",
+      "reference": "Star Wars: Jedi Apprentice by Judy Blundell and David Farland. It is a highly rated and immersive series about his favorite movies.",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 53,
+        "John": 7
+      },
+      "retrieval_time": 0.04702186584472656,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2299,
+        "completion_tokens": 177,
+        "total_tokens": 2476
+      }
+    },
+    {
+      "question": "What would be a good hobby related to his travel dreams for Tim to pick up?",
+      "prediction": "Photography",
+      "reference": "Writing a travel blog.",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 54,
+        "John": 6
+      },
+      "retrieval_time": 0.04739809036254883,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2231,
+        "completion_tokens": 321,
+        "total_tokens": 2552
+      }
+    },
+    {
+      "question": "What day did Tim get into his study abroad program?",
+      "prediction": "07 January 2024",
+      "reference": "Januarty 5, 2024",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 49,
+        "John": 11
+      },
+      "retrieval_time": 0.048674821853637695,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1957,
+        "completion_tokens": 179,
+        "total_tokens": 2136
+      }
+    },
+    {
+      "question": "When will Tim leave for Ireland?",
+      "prediction": "",
+      "reference": "February, 2024",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 51,
+        "John": 9
+      },
+      "retrieval_time": 0.04867076873779297,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2063,
+        "completion_tokens": 95,
+        "total_tokens": 2158
+      }
+    },
+    {
+      "question": "Which Star Wars-related locations would Tim enjoy during his visit to Ireland?",
+      "prediction": "None mentioned.",
+      "reference": "Skellig Michael, Malin Head, Loop Head, Ceann Sibéal, and Brow Head because they are Star Wars filming locations.",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 51,
+        "John": 9
+      },
+      "retrieval_time": 0.05041646957397461,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2256,
+        "completion_tokens": 87,
+        "total_tokens": 2343
+      }
+    },
+    {
+      "question": "Which team did John sign with on 21 May, 2023?",
+      "prediction": "Minnesota Wolves",
+      "reference": "The Minnesota Wolves",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Tim": 1
+      },
+      "retrieval_time": 0.04798126220703125,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2407,
+        "completion_tokens": 47,
+        "total_tokens": 2454
+      }
+    },
+    {
+      "question": "What is John's position on the team he signed with?",
+      "prediction": "shooting guard",
+      "reference": "shooting guard",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 60
+      },
+      "retrieval_time": 0.05228400230407715,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2218,
+        "completion_tokens": 38,
+        "total_tokens": 2256
+      }
+    },
+    {
+      "question": "What challenge did John encounter during pre-season training?",
+      "prediction": "Fitting into new team style.",
+      "reference": "fitting into the new team's style of play",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 50,
+        "Tim": 10
+      },
+      "retrieval_time": 0.04904294013977051,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2207,
+        "completion_tokens": 118,
+        "total_tokens": 2325
+      }
+    },
+    {
+      "question": "What aspects of the Harry Potter universe will be discussed in John's fan project collaborations?",
+      "prediction": "Characters, spells, magical creatures.",
+      "reference": "characters, spells, magical creatures",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 33,
+        "John": 27
+      },
+      "retrieval_time": 0.0491793155670166,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2313,
+        "completion_tokens": 295,
+        "total_tokens": 2608
+      }
+    },
+    {
+      "question": "What forum did Tim join recently?",
+      "prediction": "Fantasy literature forum.",
+      "reference": "fantasy literature forum",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 49,
+        "John": 11
+      },
+      "retrieval_time": 0.048352956771850586,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 1933,
+        "completion_tokens": 143,
+        "total_tokens": 2076
+      }
+    },
+    {
+      "question": "What kind of picture did Tim share as part of their Harry Potter book collection?",
+      "prediction": "Picture from MinaLima.",
+      "reference": "MinaLima's creation from the Harry Potter films",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 57,
+        "John": 3
+      },
+      "retrieval_time": 0.047905921936035156,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2361,
+        "completion_tokens": 223,
+        "total_tokens": 2584
+      }
+    },
+    {
+      "question": "What was the highest number of points John scored in a game recently?",
+      "prediction": "40 points",
+      "reference": "40 points",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Tim": 8
+      },
+      "retrieval_time": 0.04696941375732422,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2454,
+        "completion_tokens": 85,
+        "total_tokens": 2539
+      }
+    },
+    {
+      "question": "What did John celebrate at a restaurant with teammates?",
+      "prediction": "A tough basketball win.",
+      "reference": "a tough win",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Tim": 8
+      },
+      "retrieval_time": 0.04725241661071777,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2373,
+        "completion_tokens": 214,
+        "total_tokens": 2587
+      }
+    },
+    {
+      "question": "What kind of deals did John sign with Nike and Gatorade?",
+      "prediction": "Basketball shoe and gear deals",
+      "reference": "basketball shoe and gear deal with Nike, potential sponsorship deal with Gatorade",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Tim": 7
+      },
+      "retrieval_time": 0.04716062545776367,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2374,
+        "completion_tokens": 581,
+        "total_tokens": 2955
+      }
+    },
+    {
+      "question": "Which city is John excited to have a game at?",
+      "prediction": "Seattle",
+      "reference": "Seattle",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Tim": 7
+      },
+      "retrieval_time": 0.05449962615966797,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2204,
+        "completion_tokens": 81,
+        "total_tokens": 2285
+      }
+    },
+    {
+      "question": "How long has John been surfing?",
+      "prediction": "Around 5 years",
+      "reference": "five years",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 55,
+        "Tim": 5
+      },
+      "retrieval_time": 0.05115771293640137,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2228,
+        "completion_tokens": 178,
+        "total_tokens": 2406
+      }
+    },
+    {
+      "question": "How does John feel while surfing?",
+      "prediction": "Exciting and freeing.",
+      "reference": "super exciting and free-feeling",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 56,
+        "Tim": 4
+      },
+      "retrieval_time": 0.04931282997131348,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2102,
+        "completion_tokens": 152,
+        "total_tokens": 2254
+      }
+    },
+    {
+      "question": "What kind of articles has Tim been writing about for the online magazine?",
+      "prediction": "Fantasy novel articles.",
+      "reference": "different fantasy novels, characters, themes, and book recommendations",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 52,
+        "John": 8
+      },
+      "retrieval_time": 0.05719280242919922,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2104,
+        "completion_tokens": 164,
+        "total_tokens": 2268
+      }
+    },
+    {
+      "question": "Which two fantasy novels does Tim particularly enjoy writing about?",
+      "prediction": "Harry Potter and Game of Thrones.",
+      "reference": "Harry Potter and Game of Thrones",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 55,
+        "John": 5
+      },
+      "retrieval_time": 0.04855513572692871,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2274,
+        "completion_tokens": 421,
+        "total_tokens": 2695
+      }
+    },
+    {
+      "question": "What did Anthony and John end up playing during the charity event?",
+      "prediction": "Harry Potter trivia",
+      "reference": "an intense Harry Potter trivia contest",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 46,
+        "Tim": 14
+      },
+      "retrieval_time": 0.047749996185302734,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2382,
+        "completion_tokens": 81,
+        "total_tokens": 2463
+      }
+    },
+    {
+      "question": "What did John share with the person he skyped about?",
+      "prediction": "a campfire photo",
+      "reference": "Characters from Harry Potter",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 57,
+        "Tim": 3
+      },
+      "retrieval_time": 0.05177760124206543,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2085,
+        "completion_tokens": 2592,
+        "total_tokens": 4677
+      }
+    },
+    {
+      "question": "How did John describe the team bond?",
+      "prediction": "Awesome bond",
+      "reference": "Awesome",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 56,
+        "Tim": 4
+      },
+      "retrieval_time": 0.05939626693725586,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2178,
+        "completion_tokens": 415,
+        "total_tokens": 2593
+      }
+    },
+    {
+      "question": "How did John get introduced to basketball?",
+      "prediction": "Dad signed him up.",
+      "reference": "Dad signed him up for a local league",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Tim": 7
+      },
+      "retrieval_time": 0.046587228775024414,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2343,
+        "completion_tokens": 61,
+        "total_tokens": 2404
+      }
+    },
+    {
+      "question": "What is John's number one goal in his basketball career?",
+      "prediction": "Winning a championship.",
+      "reference": "Winning a championship",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 51,
+        "Tim": 9
+      },
+      "retrieval_time": 0.04619550704956055,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2295,
+        "completion_tokens": 52,
+        "total_tokens": 2347
+      }
+    },
+    {
+      "question": "What organization is John teaming up with for his charity work?",
+      "prediction": "A local organization",
+      "reference": "A local organization helping disadvantaged kids with sports and school",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 44,
+        "Tim": 16
+      },
+      "retrieval_time": 0.04817676544189453,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2135,
+        "completion_tokens": 119,
+        "total_tokens": 2254
+      }
+    },
+    {
+      "question": "When did John meet back up with his teammates after his trip in August 2023?",
+      "prediction": "August 15, 2023",
+      "reference": "Aug 15th",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Tim": 8
+      },
+      "retrieval_time": 0.0492100715637207,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2334,
+        "completion_tokens": 141,
+        "total_tokens": 2475
+      }
+    },
+    {
+      "question": "What did John's teammates give him when they met on Aug 15th?",
+      "prediction": "Autographed basketball",
+      "reference": "a basketball with autographs on it",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 45,
+        "Tim": 15
+      },
+      "retrieval_time": 0.04730868339538574,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2184,
+        "completion_tokens": 95,
+        "total_tokens": 2279
+      }
+    },
+    {
+      "question": "Why did John's teammates sign the basketball they gave him?",
+      "prediction": "to show friendship and appreciation",
+      "reference": "to show their friendship and appreciation",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 56,
+        "Tim": 4
+      },
+      "retrieval_time": 0.04632449150085449,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2326,
+        "completion_tokens": 207,
+        "total_tokens": 2533
+      }
+    },
+    {
+      "question": "What is the main intention behind Tim wanting to attend the book conference?",
+      "prediction": "Learn literature and bond.",
+      "reference": "to learn more about literature and create a stronger bond to it",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 53,
+        "John": 7
+      },
+      "retrieval_time": 0.05100584030151367,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2066,
+        "completion_tokens": 135,
+        "total_tokens": 2201
+      }
+    },
+    {
+      "question": "What new activity has Tim started learning in August 2023?",
+      "prediction": "Learning to play piano.",
+      "reference": "play the piano",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 54,
+        "John": 6
+      },
+      "retrieval_time": 0.051989078521728516,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2160,
+        "completion_tokens": 198,
+        "total_tokens": 2358
+      }
+    },
+    {
+      "question": "Which movie's theme is Tim's favorite to play on the piano?",
+      "prediction": "Not explicitly mentioned.",
+      "reference": "\"Harry Potter and the Philosopher's Stone\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 47,
+        "John": 13
+      },
+      "retrieval_time": 0.04753732681274414,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2228,
+        "completion_tokens": 327,
+        "total_tokens": 2555
+      }
+    },
+    {
+      "question": "What special memory does \"Harry Potter and the Philosopher's Stone\" bring to Tim?",
+      "prediction": "Watching with family.",
+      "reference": "Watching it with his family",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 55,
+        "John": 5
+      },
+      "retrieval_time": 0.05394744873046875,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2301,
+        "completion_tokens": 193,
+        "total_tokens": 2494
+      }
+    },
+    {
+      "question": "Which movie does Tim mention they enjoy watching during Thanksgiving?",
+      "prediction": "Home Alone",
+      "reference": "\"Home Alone\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 12,
+        "Tim": 48
+      },
+      "retrieval_time": 0.048708438873291016,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2284,
+        "completion_tokens": 57,
+        "total_tokens": 2341
+      }
+    },
+    {
+      "question": "What tradition does Tim mention they love during Thanksgiving?",
+      "prediction": "Watching Home Alone.",
+      "reference": "Prepping the feast and talking about what they're thankful for",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 9,
+        "Tim": 51
+      },
+      "retrieval_time": 0.04678916931152344,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2211,
+        "completion_tokens": 197,
+        "total_tokens": 2408
+      }
+    },
+    {
+      "question": "How long did John and his high school basketball teammates play together?",
+      "prediction": "Four years.",
+      "reference": "Four years",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Tim": 7
+      },
+      "retrieval_time": 0.05032992362976074,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2398,
+        "completion_tokens": 49,
+        "total_tokens": 2447
+      }
+    },
+    {
+      "question": "How was John's experience in New York City?",
+      "prediction": "Amazing, initial subway trouble.",
+      "reference": "Amazing",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 8,
+        "John": 52
+      },
+      "retrieval_time": 0.05007314682006836,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2032,
+        "completion_tokens": 412,
+        "total_tokens": 2444
+      }
+    },
+    {
+      "question": "What did John say about NYC, enticing Tim to visit?",
+      "prediction": "NYC is amazing.",
+      "reference": "It's got so much to check out - the culture, food - you won't regret it.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 35,
+        "John": 25
+      },
+      "retrieval_time": 0.046964406967163086,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 1927,
+        "completion_tokens": 183,
+        "total_tokens": 2110
+      }
+    },
+    {
+      "question": "What kind of soup did John make recently?",
+      "prediction": "Butternut squash soup",
+      "reference": "tasty soup with sage",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 45,
+        "Tim": 15
+      },
+      "retrieval_time": 0.04528450965881348,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2068,
+        "completion_tokens": 84,
+        "total_tokens": 2152
+      }
+    },
+    {
+      "question": "What spice did John add to the soup for flavor?",
+      "prediction": "",
+      "reference": "sage",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 46,
+        "Tim": 14
+      },
+      "retrieval_time": 0.048140764236450195,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2144,
+        "completion_tokens": 50,
+        "total_tokens": 2194
+      }
+    },
+    {
+      "question": "What is Tim excited to see at Universal Studios?",
+      "prediction": "",
+      "reference": "The Harry Potter stuff",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 50,
+        "John": 10
+      },
+      "retrieval_time": 0.04667544364929199,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2131,
+        "completion_tokens": 65,
+        "total_tokens": 2196
+      }
+    },
+    {
+      "question": "Where are John and his teammates planning to explore on a team trip?",
+      "prediction": "Edinburgh",
+      "reference": "a new city",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 45,
+        "Tim": 15
+      },
+      "retrieval_time": 0.04917740821838379,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2206,
+        "completion_tokens": 228,
+        "total_tokens": 2434
+      }
+    },
+    {
+      "question": "What city did Tim suggest to John for the team trip next month?",
+      "prediction": "No city suggested.",
+      "reference": "Edinburgh, Scotland",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 20,
+        "Tim": 40
+      },
+      "retrieval_time": 0.045561790466308594,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1937,
+        "completion_tokens": 679,
+        "total_tokens": 2616
+      }
+    },
+    {
+      "question": "What does John want to do after his basketball career?",
+      "prediction": "Charity and inspiring people.",
+      "reference": "positively influence and inspire others, potentially start a foundation and engage in charity work",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Tim": 8
+      },
+      "retrieval_time": 0.05088233947753906,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2248,
+        "completion_tokens": 367,
+        "total_tokens": 2615
+      }
+    },
+    {
+      "question": "What advice did Tim give John about picking endorsements?",
+      "prediction": "Be authentic to followers.",
+      "reference": "Ensure they align with values and brand, look for companies that share the desire to make a change and help others, make sure the endorsement feels authentic",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 24,
+        "Tim": 36
+      },
+      "retrieval_time": 0.0471501350402832,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 1938,
+        "completion_tokens": 53,
+        "total_tokens": 1991
+      }
+    },
+    {
+      "question": "What book recommendation did Tim give to John for the trip?",
+      "prediction": "Book title not recorded.",
+      "reference": "A fantasy novel by Patrick Rothfuss",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 26,
+        "Tim": 34
+      },
+      "retrieval_time": 0.047277212142944336,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1972,
+        "completion_tokens": 308,
+        "total_tokens": 2280
+      }
+    },
+    {
+      "question": "What type of venue did John and his girlfriend choose for their wedding ceremony?",
+      "prediction": "Greenhouse",
+      "reference": "Greenhouse",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 46,
+        "Tim": 14
+      },
+      "retrieval_time": 0.04708504676818848,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2372,
+        "completion_tokens": 61,
+        "total_tokens": 2433
+      }
+    },
+    {
+      "question": "What was the setting for John and his wife's first dance?",
+      "prediction": "Cozy restaurant",
+      "reference": "Cozy restaurant",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Tim": 8
+      },
+      "retrieval_time": 0.049291372299194336,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2413,
+        "completion_tokens": 86,
+        "total_tokens": 2499
+      }
+    },
+    {
+      "question": "Which basketball team does Tim support?",
+      "prediction": "Wolves",
+      "reference": "The Wolves",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 42,
+        "John": 18
+      },
+      "retrieval_time": 0.04753684997558594,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2269,
+        "completion_tokens": 175,
+        "total_tokens": 2444
+      }
+    },
+    {
+      "question": "What passion does Tim mention connects him with people from all over the world?",
+      "prediction": "Fantasy",
+      "reference": "passion for fantasy stuff",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 50,
+        "John": 10
+      },
+      "retrieval_time": 0.04673123359680176,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2082,
+        "completion_tokens": 62,
+        "total_tokens": 2144
+      }
+    },
+    {
+      "question": "How does John describe the game season for his team?",
+      "prediction": "Intense season, did pretty well.",
+      "reference": "intense with tough losses and great wins",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Tim": 7
+      },
+      "retrieval_time": 0.04786109924316406,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2407,
+        "completion_tokens": 276,
+        "total_tokens": 2683
+      }
+    },
+    {
+      "question": "How does John say his team handles tough opponents?",
+      "prediction": "Drive them to get better.",
+      "reference": "by backing each other up and not quitting",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 49,
+        "Tim": 11
+      },
+      "retrieval_time": 0.05857253074645996,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2247,
+        "completion_tokens": 367,
+        "total_tokens": 2614
+      }
+    },
+    {
+      "question": "What motivates John's team to get better, according to John?",
+      "prediction": "Tough opponents drive improvement.",
+      "reference": "facing tough opponents",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 57,
+        "Tim": 3
+      },
+      "retrieval_time": 0.04701042175292969,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2291,
+        "completion_tokens": 188,
+        "total_tokens": 2479
+      }
+    },
+    {
+      "question": "What did John's team win at the end of the season?",
+      "prediction": "A trophy.",
+      "reference": "a trophy",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Tim": 7
+      },
+      "retrieval_time": 0.04490017890930176,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2329,
+        "completion_tokens": 127,
+        "total_tokens": 2456
+      }
+    },
+    {
+      "question": "Where did Tim capture the photography of the sunset over the mountain range?",
+      "prediction": "Smoky Mountains",
+      "reference": "Smoky Mountains",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 46,
+        "John": 14
+      },
+      "retrieval_time": 0.05392885208129883,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2327,
+        "completion_tokens": 116,
+        "total_tokens": 2443
+      }
+    },
+    {
+      "question": "How does John feel about being seen as a mentor by some of the younger players?",
+      "prediction": "Great and fulfilled.",
+      "reference": "It feels great",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 56,
+        "Tim": 4
+      },
+      "retrieval_time": 0.0459752082824707,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2236,
+        "completion_tokens": 260,
+        "total_tokens": 2496
+      }
+    },
+    {
+      "question": "What does John find rewarding about mentoring the younger players?",
+      "prediction": "Seeing their growth and improvement.",
+      "reference": "Seeing their growth, improvement, and confidence",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Tim": 7
+      },
+      "retrieval_time": 0.04538464546203613,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2314,
+        "completion_tokens": 148,
+        "total_tokens": 2462
+      }
+    },
+    {
+      "question": "What has John been able to help the younger players achieve?",
+      "prediction": "Reach their goals.",
+      "reference": "reach their goals",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Tim": 1
+      },
+      "retrieval_time": 0.049851417541503906,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2231,
+        "completion_tokens": 195,
+        "total_tokens": 2426
+      }
+    },
+    {
+      "question": "What genre is the novel that Tim is writing?",
+      "prediction": "Fantasy novel.",
+      "reference": "Fantasy",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 54,
+        "John": 6
+      },
+      "retrieval_time": 0.06077241897583008,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2169,
+        "completion_tokens": 48,
+        "total_tokens": 2217
+      }
+    },
+    {
+      "question": "Who is one of Tim's sources of inspiration for writing?",
+      "prediction": "",
+      "reference": "J.K. Rowling",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 52,
+        "John": 8
+      },
+      "retrieval_time": 0.04790377616882324,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2082,
+        "completion_tokens": 126,
+        "total_tokens": 2208
+      }
+    },
+    {
+      "question": "What J.K. Rowling quote does Tim resonate with?",
+      "prediction": "Turn on light - happiness hides darkest times",
+      "reference": "\"Turn on the light - happiness hides in the darkest of times.\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 51,
+        "John": 9
+      },
+      "retrieval_time": 0.055756330490112305,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2171,
+        "completion_tokens": 466,
+        "total_tokens": 2637
+      }
+    },
+    {
+      "question": "What does John write on the whiteboard to help him stay motivated?",
+      "prediction": "Motivational quotes and strategies",
+      "reference": "motivational quotes and strategies",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Tim": 8
+      },
+      "retrieval_time": 0.055939674377441406,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2125,
+        "completion_tokens": 160,
+        "total_tokens": 2285
+      }
+    },
+    {
+      "question": "What hobby is a therapy for John when away from the court?",
+      "prediction": "Reading fantasy books",
+      "reference": "Cooking",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Tim": 8
+      },
+      "retrieval_time": 0.04749417304992676,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2267,
+        "completion_tokens": 170,
+        "total_tokens": 2437
+      }
+    },
+    {
+      "question": "What type of meal does John often cook using a slow cooker?",
+      "prediction": "Mixture of food.",
+      "reference": "honey garlic chicken with roasted veg",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 11,
+        "John": 49
+      },
+      "retrieval_time": 0.047812700271606445,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2209,
+        "completion_tokens": 597,
+        "total_tokens": 2806
+      }
+    },
+    {
+      "question": "How will John share the honey garlic chicken recipe with the other person?",
+      "prediction": "He will mail it.",
+      "reference": "write it down and mail it",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 42,
+        "Tim": 18
+      },
+      "retrieval_time": 0.04912376403808594,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2149,
+        "completion_tokens": 73,
+        "total_tokens": 2222
+      }
+    },
+    {
+      "question": "What was Tim's huge writing issue last week,as mentioned on November 6, 2023?",
+      "prediction": "Stuck on a plot twist",
+      "reference": "He got stuck on a plot twist",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 51,
+        "John": 9
+      },
+      "retrieval_time": 0.0510249137878418,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2139,
+        "completion_tokens": 89,
+        "total_tokens": 2228
+      }
+    },
+    {
+      "question": "What does Tim have that serves as a reminder of hard work and is his prized possession?",
+      "prediction": "Signed basketball.",
+      "reference": "a basketball signed by his favorite player",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 51,
+        "John": 9
+      },
+      "retrieval_time": 0.04673314094543457,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2109,
+        "completion_tokens": 78,
+        "total_tokens": 2187
+      }
+    },
+    {
+      "question": "Why do Tim and John find LeBron inspiring?",
+      "prediction": "",
+      "reference": "LeBron's determination and the epic block in Game 7 of the '16 Finals",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 33,
+        "Tim": 27
+      },
+      "retrieval_time": 0.04700970649719238,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2392,
+        "completion_tokens": 87,
+        "total_tokens": 2479
+      }
+    },
+    {
+      "question": "How did John describe the views during their road trip out on the European coastline?",
+      "prediction": "Not mentioned in memories.",
+      "reference": "Spectacular",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Tim": 8
+      },
+      "retrieval_time": 0.050637006759643555,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2320,
+        "completion_tokens": 527,
+        "total_tokens": 2847
+      }
+    },
+    {
+      "question": "What is one of Tim's favorite fantasy TV shows, as mentioned on November 11, 2023?",
+      "prediction": "Game of Thrones",
+      "reference": "\"That\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 53,
+        "John": 7
+      },
+      "retrieval_time": 0.06541919708251953,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2272,
+        "completion_tokens": 677,
+        "total_tokens": 2949
+      }
+    },
+    {
+      "question": "How does Tim stay motivated during difficult study sessions?",
+      "prediction": "",
+      "reference": "Visualizing goals and success",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 47,
+        "John": 13
+      },
+      "retrieval_time": 0.04575538635253906,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2139,
+        "completion_tokens": 360,
+        "total_tokens": 2499
+      }
+    },
+    {
+      "question": "What did Tim say about his injury on 16 November, 2023?",
+      "prediction": "No mention of injury.",
+      "reference": "The doctor said it's not too serious",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 46,
+        "John": 14
+      },
+      "retrieval_time": 0.04453778266906738,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2117,
+        "completion_tokens": 412,
+        "total_tokens": 2529
+      }
+    },
+    {
+      "question": "What was the setback Tim faced in his writing project on 21 November, 2023?",
+      "prediction": "Story didn't go as planned.",
+      "reference": "Story based on experiences in the UK didn't go as planned",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 47,
+        "John": 13
+      },
+      "retrieval_time": 0.05141448974609375,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2146,
+        "completion_tokens": 112,
+        "total_tokens": 2258
+      }
+    },
+    {
+      "question": "How did John overcome his ankle injury from last season?",
+      "prediction": "",
+      "reference": "stayed focused on recovery and worked hard to strengthen his body",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 48,
+        "Tim": 12
+      },
+      "retrieval_time": 0.04767465591430664,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2275,
+        "completion_tokens": 133,
+        "total_tokens": 2408
+      }
+    },
+    {
+      "question": "What motivated Tim to keep pushing himself to get better in writing and reading?",
+      "prediction": "Writing and reading.",
+      "reference": "Love for writing and reading",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 56,
+        "John": 4
+      },
+      "retrieval_time": 0.04488229751586914,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2036,
+        "completion_tokens": 193,
+        "total_tokens": 2229
+      }
+    },
+    {
+      "question": "How did John overcome a mistake he made during a big game in basketball?",
+      "prediction": "He worked hard to improve.",
+      "reference": "Worked hard to get better and focused on growth",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 54,
+        "Tim": 6
+      },
+      "retrieval_time": 0.04810214042663574,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2286,
+        "completion_tokens": 130,
+        "total_tokens": 2416
+      }
+    },
+    {
+      "question": "What book did John recently finish rereading that left him feeling inspired and hopeful about following dreams?",
+      "prediction": "The Alchemist",
+      "reference": "The Alchemist",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 49,
+        "Tim": 11
+      },
+      "retrieval_time": 0.05677342414855957,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2160,
+        "completion_tokens": 367,
+        "total_tokens": 2527
+      }
+    },
+    {
+      "question": "How did \"The Alchemist\" impact John's perspective on following dreams?",
+      "prediction": "Motivated him to chase dreams.",
+      "reference": "made him think again about following dreams and searching for personal legends",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 48,
+        "Tim": 12
+      },
+      "retrieval_time": 0.044942378997802734,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2139,
+        "completion_tokens": 152,
+        "total_tokens": 2291
+      }
+    },
+    {
+      "question": "What is John trying out to improve his strength and flexibility after recovery from ankle injury?",
+      "prediction": "Yoga",
+      "reference": "yoga",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 49,
+        "Tim": 11
+      },
+      "retrieval_time": 0.0448613166809082,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2305,
+        "completion_tokens": 73,
+        "total_tokens": 2378
+      }
+    },
+    {
+      "question": "How long does John usually hold the yoga pose he shared with Tim?",
+      "prediction": "30 to 60 seconds.",
+      "reference": "30-60 seconds",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 30,
+        "John": 30
+      },
+      "retrieval_time": 0.04775571823120117,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2058,
+        "completion_tokens": 49,
+        "total_tokens": 2107
+      }
+    },
+    {
+      "question": "Where was the forest picture shared by John on December 1,2023 taken?",
+      "prediction": "near his hometown",
+      "reference": "near his hometown",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 45,
+        "Tim": 15
+      },
+      "retrieval_time": 0.053975582122802734,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2563,
+        "completion_tokens": 96,
+        "total_tokens": 2659
+      }
+    },
+    {
+      "question": "What did Tim recently start learning in addition to being part of a travel club and working on studies?",
+      "prediction": "Piano",
+      "reference": "an instrument",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 52,
+        "John": 8
+      },
+      "retrieval_time": 0.04768538475036621,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2035,
+        "completion_tokens": 2022,
+        "total_tokens": 4057
+      }
+    },
+    {
+      "question": "What instrument is Tim learning to play in December 2023?",
+      "prediction": "Violin",
+      "reference": "violin",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 52,
+        "John": 8
+      },
+      "retrieval_time": 0.06341981887817383,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2228,
+        "completion_tokens": 85,
+        "total_tokens": 2313
+      }
+    },
+    {
+      "question": "How long has Tim been playing the piano for, as of December 2023?",
+      "prediction": "Unknown",
+      "reference": "about four months",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 51,
+        "John": 9
+      },
+      "retrieval_time": 0.04857802391052246,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2316,
+        "completion_tokens": 320,
+        "total_tokens": 2636
+      }
+    },
+    {
+      "question": "What book did Tim just finish reading on 8th December, 2023?",
+      "prediction": "Not mentioned.",
+      "reference": "\"A Dance with Dragons\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 7,
+        "Tim": 53
+      },
+      "retrieval_time": 0.052224159240722656,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2253,
+        "completion_tokens": 459,
+        "total_tokens": 2712
+      }
+    },
+    {
+      "question": "Which book did Tim recommend to John as a good story on 8th December, 2023?",
+      "prediction": "Storm of Swords",
+      "reference": "\"A Dance with Dragons\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 30,
+        "Tim": 30
+      },
+      "retrieval_time": 0.05318021774291992,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2022,
+        "completion_tokens": 3387,
+        "total_tokens": 5409
+      }
+    },
+    {
+      "question": "What is the topic of discussion between John and Tim on 11 December, 2023?",
+      "prediction": "Mutual support and encouragement.",
+      "reference": "Academic achievements and sports successes",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 37,
+        "John": 23
+      },
+      "retrieval_time": 0.06416130065917969,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2050,
+        "completion_tokens": 156,
+        "total_tokens": 2206
+      }
+    },
+    {
+      "question": "What kind of game did John have a career-high in assists in?",
+      "prediction": "big game against rival",
+      "reference": "basketball",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 57,
+        "Tim": 3
+      },
+      "retrieval_time": 0.05158209800720215,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2312,
+        "completion_tokens": 149,
+        "total_tokens": 2461
+      }
+    },
+    {
+      "question": "What was John's way of dealing with doubts and stress when he was younger?",
+      "prediction": "Basketball.",
+      "reference": "practicing basketball outside for hours",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Tim": 8
+      },
+      "retrieval_time": 0.048381805419921875,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2086,
+        "completion_tokens": 310,
+        "total_tokens": 2396
+      }
+    },
+    {
+      "question": "How did John feel about the atmosphere during the big game against the rival team?",
+      "prediction": "Electric",
+      "reference": "electric and intense",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 51,
+        "Tim": 9
+      },
+      "retrieval_time": 0.051854610443115234,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2270,
+        "completion_tokens": 200,
+        "total_tokens": 2470
+      }
+    },
+    {
+      "question": "How did John feel after being able to jog without pain?",
+      "prediction": "Huge success",
+      "reference": "It was a huge success.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 50,
+        "Tim": 10
+      },
+      "retrieval_time": 0.05007052421569824,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2236,
+        "completion_tokens": 144,
+        "total_tokens": 2380
+      }
+    },
+    {
+      "question": "What kind of deal did John get in December?",
+      "prediction": "Outdoor gear company deal.",
+      "reference": "Deal with a renowned outdoor gear company",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 46,
+        "Tim": 14
+      },
+      "retrieval_time": 0.05137181282043457,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2077,
+        "completion_tokens": 116,
+        "total_tokens": 2193
+      }
+    },
+    {
+      "question": "Where was the photoshoot done for John's gear deal?",
+      "prediction": "A forest",
+      "reference": "In a gorgeous forest",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Tim": 7
+      },
+      "retrieval_time": 0.04801511764526367,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2467,
+        "completion_tokens": 160,
+        "total_tokens": 2627
+      }
+    },
+    {
+      "question": "In which area has John's team seen the most growth during training?",
+      "prediction": "Communication and bonding.",
+      "reference": "Communication and bonding",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 57,
+        "Tim": 3
+      },
+      "retrieval_time": 0.05421757698059082,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2361,
+        "completion_tokens": 214,
+        "total_tokens": 2575
+      }
+    },
+    {
+      "question": "What type of seminars is John conducting?",
+      "prediction": "Sports marketing seminars",
+      "reference": "Sports and marketing seminars",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 51,
+        "Tim": 9
+      },
+      "retrieval_time": 0.049808502197265625,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2028,
+        "completion_tokens": 82,
+        "total_tokens": 2110
+      }
+    },
+    {
+      "question": "What activity did Tim do after reading the stories about the Himalayan trek?",
+      "prediction": "Plan his next adventure",
+      "reference": "visited a travel agency",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 59,
+        "John": 1
+      },
+      "retrieval_time": 0.0478057861328125,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2246,
+        "completion_tokens": 344,
+        "total_tokens": 2590
+      }
+    },
+    {
+      "question": "What is one cause that John supports with his influence and resources?",
+      "prediction": "Youth sports for underserved communities",
+      "reference": "youth sports and fair chances in sports",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 55,
+        "Tim": 5
+      },
+      "retrieval_time": 0.049248456954956055,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2166,
+        "completion_tokens": 92,
+        "total_tokens": 2258
+      }
+    },
+    {
+      "question": "What new fantasy TV series is Tim excited about?",
+      "prediction": "The Wheel of Time",
+      "reference": "\"The Wheel of Time\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 55,
+        "John": 5
+      },
+      "retrieval_time": 0.04895830154418945,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2247,
+        "completion_tokens": 78,
+        "total_tokens": 2325
+      }
+    },
+    {
+      "question": "Which language is Tim learning?",
+      "prediction": "German",
+      "reference": "German",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 50,
+        "John": 10
+      },
+      "retrieval_time": 0.048960208892822266,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 1957,
+        "completion_tokens": 47,
+        "total_tokens": 2004
+      }
+    },
+    {
+      "question": "What language does Tim know besides German?",
+      "prediction": "French",
+      "reference": "Spanish",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 44,
+        "John": 16
+      },
+      "retrieval_time": 0.09044337272644043,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1932,
+        "completion_tokens": 40,
+        "total_tokens": 1972
+      }
+    },
+    {
+      "question": "What book did Tim get in Italy that inspired him to cook?",
+      "prediction": "No such memory",
+      "reference": "a cooking book",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 9,
+        "Tim": 51
+      },
+      "retrieval_time": 0.04906296730041504,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2109,
+        "completion_tokens": 198,
+        "total_tokens": 2307
+      }
+    },
+    {
+      "question": "What is John's favorite book series?",
+      "prediction": "Harry Potter and Game of Thrones",
+      "reference": "Harry Potter",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 48,
+        "Tim": 12
+      },
+      "retrieval_time": 0.049993276596069336,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2098,
+        "completion_tokens": 382,
+        "total_tokens": 2480
+      }
+    },
+    {
+      "question": "According to John, who is his favorite character from Lord of the Rings?",
+      "prediction": "Aragorn.",
+      "reference": "Aragorn",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 48,
+        "Tim": 12
+      },
+      "retrieval_time": 0.04899740219116211,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2063,
+        "completion_tokens": 57,
+        "total_tokens": 2120
+      }
+    },
+    {
+      "question": "Why does John like Aragorn from Lord of the Rings?",
+      "prediction": "He is a great leader.",
+      "reference": "brave, selfless, down-to-earth attitude",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 47,
+        "Tim": 13
+      },
+      "retrieval_time": 0.050722360610961914,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2167,
+        "completion_tokens": 64,
+        "total_tokens": 2231
+      }
+    },
+    {
+      "question": "What kind of painting does John have in his room as a reminder?",
+      "prediction": "A man smoking a cigarette.",
+      "reference": "a painting of Aragorn",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 50,
+        "Tim": 10
+      },
+      "retrieval_time": 0.05022907257080078,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2456,
+        "completion_tokens": 79,
+        "total_tokens": 2535
+      }
+    },
+    {
+      "question": "What is the painting of Aragorn a reminder for John to be in everything he does?",
+      "prediction": "a leader",
+      "reference": "be a leader",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 13,
+        "John": 47
+      },
+      "retrieval_time": 0.04822492599487305,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2325,
+        "completion_tokens": 532,
+        "total_tokens": 2857
+      }
+    },
+    {
+      "question": "What map does Tim show to his friend John?",
+      "prediction": "Westendell wall map",
+      "reference": "a map of Middle-earth from LOTR",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 21,
+        "Tim": 39
+      },
+      "retrieval_time": 0.05719923973083496,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2001,
+        "completion_tokens": 186,
+        "total_tokens": 2187
+      }
+    },
+    {
+      "question": "Where will Tim be going for a semester abroad?",
+      "prediction": "Ireland",
+      "reference": "Ireland",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 49,
+        "John": 11
+      },
+      "retrieval_time": 0.06066727638244629,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2065,
+        "completion_tokens": 53,
+        "total_tokens": 2118
+      }
+    },
+    {
+      "question": "Which city in Ireland will Tim be staying in during his semester abroad?",
+      "prediction": "",
+      "reference": "Galway",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 52,
+        "John": 8
+      },
+      "retrieval_time": 0.049825191497802734,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2157,
+        "completion_tokens": 55,
+        "total_tokens": 2212
+      }
+    },
+    {
+      "question": "What charity event did John organize recently in 2024?",
+      "prediction": "Benefit basketball game",
+      "reference": "benefit basketball game",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Tim": 7
+      },
+      "retrieval_time": 0.05059814453125,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2379,
+        "completion_tokens": 112,
+        "total_tokens": 2491
+      }
+    },
+    {
+      "question": "What achievement did John share with Tim in January 2024?",
+      "prediction": "John's endorsement achievement.",
+      "reference": "endorsement with a popular beverage company",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Tim": 42,
+        "John": 18
+      },
+      "retrieval_time": 0.056513309478759766,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 1952,
+        "completion_tokens": 186,
+        "total_tokens": 2138
+      }
+    },
+    {
+      "question": "What was Johns's reaction to sealing the deal with the beverage company?",
+      "prediction": "dream come true",
+      "reference": "crazy feeling, sense of accomplishment",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 43,
+        "Tim": 17
+      },
+      "retrieval_time": 0.04996180534362793,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2086,
+        "completion_tokens": 177,
+        "total_tokens": 2263
+      }
+    },
+    {
+      "question": "Which city did John recommend to Tim in January 2024?",
+      "prediction": "No city mentioned.",
+      "reference": "Barcelona",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 24,
+        "Tim": 36
+      },
+      "retrieval_time": 0.04979848861694336,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1902,
+        "completion_tokens": 524,
+        "total_tokens": 2426
+      }
+    }
+  ],
+  "token_stats": {
+    "total_prompt_tokens": 390533,
+    "total_completion_tokens": 59597,
+    "total_tokens": 450130,
+    "api_calls": 178
+  }
+}

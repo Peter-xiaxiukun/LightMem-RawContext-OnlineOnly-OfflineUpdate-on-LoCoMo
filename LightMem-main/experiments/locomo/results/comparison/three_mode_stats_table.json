@@ -1,0 +1,129 @@
+{
+  "rows": [
+    {
+      "Mode": "Raw Context",
+      "Sample Files": "5",
+      "Questions": "762",
+      "Scored": "697",
+      "Accuracy": "63.41%",
+      "Avg Judge Score": "0.6341",
+      "Input Tokens": "16,454,306",
+      "Output Tokens": "120,602",
+      "Total Tokens": "16,574,908"
+    },
+    {
+      "Mode": "Online-Only Memory",
+      "Sample Files": "5",
+      "Questions": "762",
+      "Scored": "760",
+      "Accuracy": "67.11%",
+      "Avg Judge Score": "0.6711",
+      "Input Tokens": "1,693,290",
+      "Output Tokens": "207,661",
+      "Total Tokens": "1,900,951"
+    },
+    {
+      "Mode": "Offline-Updated Memory",
+      "Sample Files": "5",
+      "Questions": "762",
+      "Scored": "761",
+      "Accuracy": "67.41%",
+      "Avg Judge Score": "0.6741",
+      "Input Tokens": "1,693,290 + 1,701,114 = 3,394,404",
+      "Output Tokens": "207,661 + 204,510 = 412,171",
+      "Total Tokens": "1,900,951 + 1,905,624 = 3,806,575"
+    }
+  ],
+  "aggregates": {
+    "raw": {
+      "directory": "results/raw_context/evaluation",
+      "num_sample_files": 5,
+      "sample_ids": [
+        "conv-26",
+        "conv-30",
+        "conv-41",
+        "conv-42",
+        "conv-43"
+      ],
+      "total_questions": 762,
+      "scored_questions": 697,
+      "binary_correct": 442,
+      "accuracy": 0.6341463414634146,
+      "avg_judge_score": 0.6341463414634146,
+      "tokens": {
+        "input_tokens": 16454306,
+        "output_tokens": 120602,
+        "total_tokens": 16574908
+      },
+      "category_counts": {
+        "2": 156,
+        "3": 46,
+        "1": 142,
+        "4": 418
+      },
+      "warnings": []
+    },
+    "online": {
+      "directory": "results/online_only_memory/evaluation",
+      "num_sample_files": 5,
+      "sample_ids": [
+        "conv-26",
+        "conv-30",
+        "conv-41",
+        "conv-42",
+        "conv-43"
+      ],
+      "total_questions": 762,
+      "scored_questions": 760,
+      "binary_correct": 510,
+      "accuracy": 0.6710526315789473,
+      "avg_judge_score": 0.6710526315789473,
+      "tokens": {
+        "input_tokens": 1693290,
+        "output_tokens": 207661,
+        "total_tokens": 1900951
+      },
+      "category_counts": {
+        "2": 156,
+        "3": 46,
+        "1": 142,
+        "4": 418
+      },
+      "warnings": []
+    },
+    "offline": {
+      "directory": "results/offline_updated_memory/evaluation",
+      "num_sample_files": 5,
+      "sample_ids": [
+        "conv-26",
+        "conv-30",
+        "conv-41",
+        "conv-42",
+        "conv-43"
+      ],
+      "total_questions": 762,
+      "scored_questions": 761,
+      "binary_correct": 513,
+      "accuracy": 0.6741130091984231,
+      "avg_judge_score": 0.6741130091984231,
+      "tokens": {
+        "input_tokens": 1701114,
+        "output_tokens": 204510,
+        "total_tokens": 1905624
+      },
+      "category_counts": {
+        "2": 156,
+        "3": 46,
+        "1": 142,
+        "4": 418
+      },
+      "warnings": []
+    }
+  },
+  "notes": [
+    "This table is computed directly from sample_*.json files; summary.json is not required.",
+    "Accuracy counts judge scores of 1.0 as correct. Partially-correct scores contribute to Avg Judge Score but not binary Accuracy.",
+    "For Offline-Updated Memory, token usage is displayed as Online-Only tokens + Offline-Updated evaluation tokens = combined total, as requested.",
+    "The combined offline token expression does not include memory-construction tokens unless those tokens are present inside the sample_*.json files."
+  ]
+}

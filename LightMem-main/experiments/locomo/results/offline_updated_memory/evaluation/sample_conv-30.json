@@ -1,0 +1,1709 @@
+{
+  "sample_id": "conv-30",
+  "results": [
+    {
+      "question": "When Jon has lost his job as a banker?",
+      "prediction": "19 January 2023",
+      "reference": "19 January, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 53,
+        "Gina": 7
+      },
+      "retrieval_time": 0.03924202919006348,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2150,
+        "completion_tokens": 93,
+        "total_tokens": 2243
+      }
+    },
+    {
+      "question": "When Gina has lost her job at Door Dash?",
+      "prediction": "January 2023",
+      "reference": "January, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 52,
+        "Jon": 8
+      },
+      "retrieval_time": 0.034653425216674805,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2176,
+        "completion_tokens": 82,
+        "total_tokens": 2258
+      }
+    },
+    {
+      "question": "How do Jon and Gina both like to destress?",
+      "prediction": "Dancing to destress",
+      "reference": "by dancing",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 31,
+        "Jon": 29
+      },
+      "retrieval_time": 0.05717325210571289,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2059,
+        "completion_tokens": 245,
+        "total_tokens": 2304
+      }
+    },
+    {
+      "question": "What do Jon and Gina both have in common?",
+      "prediction": "",
+      "reference": "They lost their jobs and decided to start their own businesses.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 33,
+        "Jon": 27
+      },
+      "retrieval_time": 0.059220314025878906,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2033,
+        "completion_tokens": 65,
+        "total_tokens": 2098
+      }
+    },
+    {
+      "question": "Why did Jon decide to start his dance studio?",
+      "prediction": "Lost job gave push.",
+      "reference": "He lost his job and decided to start his own business to share his passion.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 58,
+        "Gina": 2
+      },
+      "retrieval_time": 0.06376028060913086,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2263,
+        "completion_tokens": 203,
+        "total_tokens": 2466
+      }
+    },
+    {
+      "question": "What Jon thinks the ideal dance studio should look like?",
+      "prediction": "By the water",
+      "reference": "By the water, with natural light and Marley flooring",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 54,
+        "Gina": 6
+      },
+      "retrieval_time": 0.03160357475280762,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2339,
+        "completion_tokens": 311,
+        "total_tokens": 2650
+      }
+    },
+    {
+      "question": "When is Jon's group performing at a festival?",
+      "prediction": "February 2023",
+      "reference": "February, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 60
+      },
+      "retrieval_time": 0.035758256912231445,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2280,
+        "completion_tokens": 87,
+        "total_tokens": 2367
+      }
+    },
+    {
+      "question": "When did Gina launch an ad campaign for her store?",
+      "prediction": "Before 29 Jan 2023",
+      "reference": "29 January, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 49,
+        "Jon": 11
+      },
+      "retrieval_time": 0.03356194496154785,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2378,
+        "completion_tokens": 208,
+        "total_tokens": 2586
+      }
+    },
+    {
+      "question": "When was Jon in Paris?",
+      "prediction": "28 January 2023",
+      "reference": "28 January 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 59,
+        "Gina": 1
+      },
+      "retrieval_time": 0.03127598762512207,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2085,
+        "completion_tokens": 63,
+        "total_tokens": 2148
+      }
+    },
+    {
+      "question": "Which city have both Jean and John visited?",
+      "prediction": "Rome",
+      "reference": "Rome",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 50,
+        "Gina": 10
+      },
+      "retrieval_time": 0.031651973724365234,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2139,
+        "completion_tokens": 421,
+        "total_tokens": 2560
+      }
+    },
+    {
+      "question": "When did Gina team up with a local artist for some cool designs?",
+      "prediction": "08 February 2023",
+      "reference": "February, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 55,
+        "Jon": 5
+      },
+      "retrieval_time": 0.03230118751525879,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2476,
+        "completion_tokens": 471,
+        "total_tokens": 2947
+      }
+    },
+    {
+      "question": "When did Gina get her tattoo?",
+      "prediction": "Years before Feb 2023",
+      "reference": "A few years ago",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 51,
+        "Jon": 9
+      },
+      "retrieval_time": 0.03434920310974121,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2331,
+        "completion_tokens": 116,
+        "total_tokens": 2447
+      }
+    },
+    {
+      "question": "When did Jon start to go to the gym?",
+      "prediction": "Week before 16 March 2023",
+      "reference": "March, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 60
+      },
+      "retrieval_time": 0.0479884147644043,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2117,
+        "completion_tokens": 733,
+        "total_tokens": 2850
+      }
+    },
+    {
+      "question": "When did Gina open her online clothing store?",
+      "prediction": "Before January 2023.",
+      "reference": "16 March, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 46,
+        "Jon": 14
+      },
+      "retrieval_time": 0.031357526779174805,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2427,
+        "completion_tokens": 522,
+        "total_tokens": 2949
+      }
+    },
+    {
+      "question": "When did Jon start expanding his studio's social media presence?",
+      "prediction": "April 2023",
+      "reference": "April, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 57,
+        "Gina": 3
+      },
+      "retrieval_time": 0.030739307403564453,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2185,
+        "completion_tokens": 290,
+        "total_tokens": 2475
+      }
+    },
+    {
+      "question": "When did Jon host a dance competition?",
+      "prediction": "May 2023.",
+      "reference": "May, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 57,
+        "Gina": 3
+      },
+      "retrieval_time": 0.03115367889404297,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2375,
+        "completion_tokens": 251,
+        "total_tokens": 2626
+      }
+    },
+    {
+      "question": "When did Jon go to a fair to get more exposure for his dance studio?",
+      "prediction": "24 April 2023",
+      "reference": "24 April, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 58,
+        "Gina": 2
+      },
+      "retrieval_time": 0.0642549991607666,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2326,
+        "completion_tokens": 109,
+        "total_tokens": 2435
+      }
+    },
+    {
+      "question": "Why did Gina decide to start her own clothing store?",
+      "prediction": "She lost her job.",
+      "reference": "She always loved fashion trends and finding unique pieces and she lost her job so decided it was time to start her own business.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 46,
+        "Jon": 14
+      },
+      "retrieval_time": 0.03219890594482422,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2373,
+        "completion_tokens": 83,
+        "total_tokens": 2456
+      }
+    },
+    {
+      "question": "Do Jon and Gina start businesses out of what they love?",
+      "prediction": "",
+      "reference": "Yes",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 30,
+        "Jon": 30
+      },
+      "retrieval_time": 0.031247377395629883,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2050,
+        "completion_tokens": 83,
+        "total_tokens": 2133
+      }
+    },
+    {
+      "question": "When did Gina interview for a design internship?",
+      "prediction": "10 May 2023",
+      "reference": "10 May, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 51,
+        "Jon": 9
+      },
+      "retrieval_time": 0.030601024627685547,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2302,
+        "completion_tokens": 82,
+        "total_tokens": 2384
+      }
+    },
+    {
+      "question": "When did Gina get accepted for the design internship?",
+      "prediction": "27 May 2023",
+      "reference": "27 May, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 54,
+        "Jon": 6
+      },
+      "retrieval_time": 0.031242847442626953,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2277,
+        "completion_tokens": 79,
+        "total_tokens": 2356
+      }
+    },
+    {
+      "question": "When did Jon start reading \"The Lean Startup\"?",
+      "prediction": "Not specified.",
+      "reference": "May, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 57,
+        "Gina": 3
+      },
+      "retrieval_time": 0.03087019920349121,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2101,
+        "completion_tokens": 288,
+        "total_tokens": 2389
+      }
+    },
+    {
+      "question": "When did Gina develop a video presentation to teach how to style her fashion pieces? ",
+      "prediction": "13 June 2023",
+      "reference": "June, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 56,
+        "Jon": 4
+      },
+      "retrieval_time": 0.030861377716064453,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2471,
+        "completion_tokens": 68,
+        "total_tokens": 2539
+      }
+    },
+    {
+      "question": "How did Gina promote her clothes store?",
+      "prediction": "Launched ad campaigns.",
+      "reference": "worked with an artist to make unique fashion pieces, made limited-edition sweatshirts, got some new offers and promotions for online store, developed a video presentation showing how to style her pieces",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 47,
+        "Jon": 13
+      },
+      "retrieval_time": 0.032860755920410156,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2435,
+        "completion_tokens": 288,
+        "total_tokens": 2723
+      }
+    },
+    {
+      "question": "Which events has Jon participated in to promote his business venture?",
+      "prediction": "Networking event, fair, competition, festival",
+      "reference": "fair, networking events, dance competition",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 58,
+        "Gina": 2
+      },
+      "retrieval_time": 0.031972646713256836,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2105,
+        "completion_tokens": 397,
+        "total_tokens": 2502
+      }
+    },
+    {
+      "question": "What does Jon's dance studio offer?",
+      "prediction": "",
+      "reference": "one-on-one metoring and training to dancers,  workshops and classes to local schools and centers",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 57,
+        "Gina": 3
+      },
+      "retrieval_time": 0.03092217445373535,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2270,
+        "completion_tokens": 103,
+        "total_tokens": 2373
+      }
+    },
+    {
+      "question": "When did Jon receive mentorship to promote his venture?",
+      "prediction": "15 June 2023",
+      "reference": "15 June, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 59,
+        "Gina": 1
+      },
+      "retrieval_time": 0.0312807559967041,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2123,
+        "completion_tokens": 165,
+        "total_tokens": 2288
+      }
+    },
+    {
+      "question": "Did Jon and Gina both participate in dance competitions?",
+      "prediction": "Only Gina competed.",
+      "reference": "Yes",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 15,
+        "Gina": 45
+      },
+      "retrieval_time": 0.03159356117248535,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2599,
+        "completion_tokens": 119,
+        "total_tokens": 2718
+      }
+    },
+    {
+      "question": "When was Jon in Rome?",
+      "prediction": "June 12-18, 2023",
+      "reference": "June 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 45,
+        "Gina": 15
+      },
+      "retrieval_time": 0.03308248519897461,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 1994,
+        "completion_tokens": 192,
+        "total_tokens": 2186
+      }
+    },
+    {
+      "question": "Which cities has Jon visited?",
+      "prediction": "Paris",
+      "reference": "Paris, Rome",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 56,
+        "Gina": 4
+      },
+      "retrieval_time": 0.034442901611328125,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2013,
+        "completion_tokens": 123,
+        "total_tokens": 2136
+      }
+    },
+    {
+      "question": "When Jon is planning to open his dance studio?",
+      "prediction": "June 20, 2023",
+      "reference": "20 June, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 56,
+        "Gina": 4
+      },
+      "retrieval_time": 0.0527498722076416,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2279,
+        "completion_tokens": 99,
+        "total_tokens": 2378
+      }
+    },
+    {
+      "question": "How long did it take for Jon to open his studio?",
+      "prediction": "",
+      "reference": "six months",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 56,
+        "Gina": 4
+      },
+      "retrieval_time": 0.03554701805114746,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2215,
+        "completion_tokens": 211,
+        "total_tokens": 2426
+      }
+    },
+    {
+      "question": "When did Gina design a limited collection of hoodies?",
+      "prediction": "Around 14 June 2023",
+      "reference": "June 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 51,
+        "Jon": 9
+      },
+      "retrieval_time": 0.031296491622924805,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2476,
+        "completion_tokens": 95,
+        "total_tokens": 2571
+      }
+    },
+    {
+      "question": "When did Jon visit networking events for his store?",
+      "prediction": "20 June 2023",
+      "reference": "20 June, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 58,
+        "Gina": 2
+      },
+      "retrieval_time": 0.03103041648864746,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2149,
+        "completion_tokens": 138,
+        "total_tokens": 2287
+      }
+    },
+    {
+      "question": "When did Gina start being recognized by fashion editors?",
+      "prediction": "Early July 2023",
+      "reference": "July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 51,
+        "Jon": 9
+      },
+      "retrieval_time": 0.031107664108276367,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2432,
+        "completion_tokens": 213,
+        "total_tokens": 2645
+      }
+    },
+    {
+      "question": "When did Jon start learning marketing and analytics tools?",
+      "prediction": "9 July 2023",
+      "reference": "July, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 60
+      },
+      "retrieval_time": 0.03125715255737305,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2230,
+        "completion_tokens": 55,
+        "total_tokens": 2285
+      }
+    },
+    {
+      "question": "When did Jon and Gina decide to collaborate to create dance content?",
+      "prediction": "21 July 2023",
+      "reference": "21 July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 42,
+        "Jon": 18
+      },
+      "retrieval_time": 0.037749290466308594,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2541,
+        "completion_tokens": 110,
+        "total_tokens": 2651
+      }
+    },
+    {
+      "question": "When did Gina mention Shia Labeouf?",
+      "prediction": "23 July 2023",
+      "reference": " 23 July, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 53,
+        "Jon": 7
+      },
+      "retrieval_time": 0.032135725021362305,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2131,
+        "completion_tokens": 74,
+        "total_tokens": 2205
+      }
+    },
+    {
+      "question": "When did Gina go to a dance class with a group of friends?",
+      "prediction": "21 July 2023",
+      "reference": "21 July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 51,
+        "Jon": 9
+      },
+      "retrieval_time": 0.0318605899810791,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2562,
+        "completion_tokens": 92,
+        "total_tokens": 2654
+      }
+    },
+    {
+      "question": "What is Gina's favorite style of dance?",
+      "prediction": "Contemporary dance",
+      "reference": "Contemporary",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 50,
+        "Jon": 10
+      },
+      "retrieval_time": 0.031673431396484375,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2563,
+        "completion_tokens": 60,
+        "total_tokens": 2623
+      }
+    },
+    {
+      "question": "What is Jon's favorite style of dance?",
+      "prediction": "Contemporary",
+      "reference": "Contemporary",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 55,
+        "Gina": 5
+      },
+      "retrieval_time": 0.03099846839904785,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2328,
+        "completion_tokens": 68,
+        "total_tokens": 2396
+      }
+    },
+    {
+      "question": "What was Gina's favorite dancing memory?",
+      "prediction": "Winning first at regionals.",
+      "reference": "Winning first place at a regionals dance competition",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 52,
+        "Jon": 8
+      },
+      "retrieval_time": 0.044051170349121094,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2514,
+        "completion_tokens": 72,
+        "total_tokens": 2586
+      }
+    },
+    {
+      "question": "What kind of dance piece did Gina's team perform to win first place?",
+      "prediction": "Not specified.",
+      "reference": "\"Finding Freedom\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 51,
+        "Jon": 9
+      },
+      "retrieval_time": 0.03283405303955078,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2554,
+        "completion_tokens": 356,
+        "total_tokens": 2910
+      }
+    },
+    {
+      "question": "What do the dancers in the photo represent?",
+      "prediction": "Mentoring concept",
+      "reference": "They are performing at the festival",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 32,
+        "Gina": 28
+      },
+      "retrieval_time": 0.03100728988647461,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2812,
+        "completion_tokens": 980,
+        "total_tokens": 3792
+      }
+    },
+    {
+      "question": "What does Gina say about the dancers in the photo?",
+      "prediction": "Dancers look great.",
+      "reference": "They look graceful",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 51,
+        "Jon": 9
+      },
+      "retrieval_time": 0.03145313262939453,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2622,
+        "completion_tokens": 285,
+        "total_tokens": 2907
+      }
+    },
+    {
+      "question": "What is Jon's attitude towards being part of the dance festival?",
+      "prediction": "Glad to be part.",
+      "reference": "Glad",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 57,
+        "Gina": 3
+      },
+      "retrieval_time": 0.03313016891479492,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2304,
+        "completion_tokens": 162,
+        "total_tokens": 2466
+      }
+    },
+    {
+      "question": "What kind of flooring is Jon looking for in his dance studio?",
+      "prediction": "Good bounce for safety.",
+      "reference": "Marley flooring",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 58,
+        "Gina": 2
+      },
+      "retrieval_time": 0.036782264709472656,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2325,
+        "completion_tokens": 81,
+        "total_tokens": 2406
+      }
+    },
+    {
+      "question": "What did Gina find for her clothing store on 1 February, 2023?",
+      "prediction": "Positive reply from wholesalers.",
+      "reference": "The perfect spot for her store",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 48,
+        "Jon": 12
+      },
+      "retrieval_time": 0.03238844871520996,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2479,
+        "completion_tokens": 196,
+        "total_tokens": 2675
+      }
+    },
+    {
+      "question": "What did Gina design for her store?",
+      "prediction": "Cozy and inviting store.",
+      "reference": "the space, furniture, and decor",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 46,
+        "Jon": 14
+      },
+      "retrieval_time": 0.05849123001098633,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2409,
+        "completion_tokens": 711,
+        "total_tokens": 3120
+      }
+    },
+    {
+      "question": "What did Gina want her customers to feel in her store?",
+      "prediction": "In a cool oasis",
+      "reference": "cozy and comfortable",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 49,
+        "Jon": 11
+      },
+      "retrieval_time": 0.0413663387298584,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2262,
+        "completion_tokens": 64,
+        "total_tokens": 2326
+      }
+    },
+    {
+      "question": "What did Jon say about Gina's progress with her store?",
+      "prediction": "Hard work has paid off.",
+      "reference": "hard work's paying off",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 39,
+        "Gina": 21
+      },
+      "retrieval_time": 0.04156231880187988,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2087,
+        "completion_tokens": 348,
+        "total_tokens": 2435
+      }
+    },
+    {
+      "question": "What made Gina choose the furniture and decor for her store?",
+      "prediction": "",
+      "reference": "personal style and customer comfort",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 46,
+        "Jon": 14
+      },
+      "retrieval_time": 0.034212589263916016,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2467,
+        "completion_tokens": 173,
+        "total_tokens": 2640
+      }
+    },
+    {
+      "question": "What did Jon say about creating a special experience for customers?",
+      "prediction": "Space for dancers to express.",
+      "reference": "It's the key to making them feel welcome and coming back",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 52,
+        "Gina": 8
+      },
+      "retrieval_time": 0.03044438362121582,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2133,
+        "completion_tokens": 1449,
+        "total_tokens": 3582
+      }
+    },
+    {
+      "question": "What did Gina say about creating an experience for her customers?",
+      "prediction": "Cool oasis experience.",
+      "reference": "making them want to come back",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 49,
+        "Jon": 11
+      },
+      "retrieval_time": 0.041025400161743164,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2126,
+        "completion_tokens": 140,
+        "total_tokens": 2266
+      }
+    },
+    {
+      "question": "How is Gina's store doing?",
+      "prediction": "Having tough times.",
+      "reference": "The store is doing great.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 49,
+        "Jon": 11
+      },
+      "retrieval_time": 0.03061962127685547,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2306,
+        "completion_tokens": 268,
+        "total_tokens": 2574
+      }
+    },
+    {
+      "question": "What does Gina's tattoo symbolize?",
+      "prediction": "Freedom.",
+      "reference": "Freedom and expressing herself through dance",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 41,
+        "Jon": 19
+      },
+      "retrieval_time": 0.03271818161010742,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2332,
+        "completion_tokens": 107,
+        "total_tokens": 2439
+      }
+    },
+    {
+      "question": "What did Jon and Gina compare their entrepreneurial journeys to?",
+      "prediction": "",
+      "reference": "dancing together and supporting each other",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 27,
+        "Gina": 33
+      },
+      "retrieval_time": 0.03551888465881348,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2112,
+        "completion_tokens": 631,
+        "total_tokens": 2743
+      }
+    },
+    {
+      "question": "What advice does Gina give to Jon about running a successful business?",
+      "prediction": "No advice given.",
+      "reference": "build relationships with customers, create a strong brand image, stay positive",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 31,
+        "Jon": 29
+      },
+      "retrieval_time": 0.03427934646606445,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2066,
+        "completion_tokens": 231,
+        "total_tokens": 2297
+      }
+    },
+    {
+      "question": "Why did Jon shut down his bank account?",
+      "prediction": "To help his business grow.",
+      "reference": "for his business",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 55,
+        "Gina": 5
+      },
+      "retrieval_time": 0.0345461368560791,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2112,
+        "completion_tokens": 103,
+        "total_tokens": 2215
+      }
+    },
+    {
+      "question": "Why did Gina combine her clothing business with dance?",
+      "prediction": "To show creativity and love.",
+      "reference": "she is passionate about dance and fashion",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 53,
+        "Jon": 7
+      },
+      "retrieval_time": 0.03189420700073242,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2466,
+        "completion_tokens": 200,
+        "total_tokens": 2666
+      }
+    },
+    {
+      "question": "What does Jon's dance make him?",
+      "prediction": "Feel most alive",
+      "reference": "happy",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 54,
+        "Gina": 6
+      },
+      "retrieval_time": 0.03529787063598633,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2342,
+        "completion_tokens": 211,
+        "total_tokens": 2553
+      }
+    },
+    {
+      "question": "What did Gina receive from a dance contest?",
+      "prediction": "Trophies from dance contests",
+      "reference": "a trophy",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 8,
+        "Gina": 52
+      },
+      "retrieval_time": 0.05499720573425293,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2474,
+        "completion_tokens": 78,
+        "total_tokens": 2552
+      }
+    },
+    {
+      "question": "How does Gina stay confident in her business?",
+      "prediction": "Reminding herself of successes.",
+      "reference": "By reminding herself of her successes and progress, having a support system, and focusing on why she started",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 53,
+        "Jon": 7
+      },
+      "retrieval_time": 0.035256385803222656,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2136,
+        "completion_tokens": 478,
+        "total_tokens": 2614
+      }
+    },
+    {
+      "question": "What kind of professional experience did Gina get accepted for on May 23, 2023?",
+      "prediction": "Fashion internship",
+      "reference": "fashion internship",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 56,
+        "Jon": 4
+      },
+      "retrieval_time": 0.03224945068359375,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2193,
+        "completion_tokens": 160,
+        "total_tokens": 2353
+      }
+    },
+    {
+      "question": "Where is Gina's fashion internship?",
+      "prediction": "Not specified.",
+      "reference": "fashion department of an international company",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 54,
+        "Jon": 6
+      },
+      "retrieval_time": 0.06272268295288086,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2400,
+        "completion_tokens": 85,
+        "total_tokens": 2485
+      }
+    },
+    {
+      "question": "What book is Jon currently reading?",
+      "prediction": "",
+      "reference": "The Lean Startup",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 56,
+        "Gina": 4
+      },
+      "retrieval_time": 0.0332944393157959,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2070,
+        "completion_tokens": 59,
+        "total_tokens": 2129
+      }
+    },
+    {
+      "question": "What is Jon offering to the dancers at his dance studio?",
+      "prediction": "Classes, workshops, mentoring.",
+      "reference": "One-on-one mentoring and training",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 59,
+        "Gina": 1
+      },
+      "retrieval_time": 0.031157970428466797,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2384,
+        "completion_tokens": 107,
+        "total_tokens": 2491
+      }
+    },
+    {
+      "question": "How does Jon use the clipboard with a notepad attached to it?",
+      "prediction": "For planning his dance studio.",
+      "reference": "To set goals, track achievements, and find areas for improvement",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 45,
+        "Gina": 15
+      },
+      "retrieval_time": 0.03249764442443848,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2121,
+        "completion_tokens": 64,
+        "total_tokens": 2185
+      }
+    },
+    {
+      "question": "What does Jon tell Gina he won't do?",
+      "prediction": "give up",
+      "reference": "quit",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 27,
+        "Gina": 33
+      },
+      "retrieval_time": 0.03170442581176758,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2201,
+        "completion_tokens": 352,
+        "total_tokens": 2553
+      }
+    },
+    {
+      "question": "What did Jon take a trip to Rome for?",
+      "prediction": "to clear his mind",
+      "reference": "To clear his mind",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 46,
+        "Gina": 14
+      },
+      "retrieval_time": 0.03838396072387695,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2046,
+        "completion_tokens": 95,
+        "total_tokens": 2141
+      }
+    },
+    {
+      "question": "What is Jon working on opening?",
+      "prediction": "a dance studio",
+      "reference": "a dance studio",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 56,
+        "Gina": 4
+      },
+      "retrieval_time": 0.03137850761413574,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2076,
+        "completion_tokens": 69,
+        "total_tokens": 2145
+      }
+    },
+    {
+      "question": "How does Gina describe the studio that Jon has opened?",
+      "prediction": "",
+      "reference": "amazing",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 38,
+        "Jon": 22
+      },
+      "retrieval_time": 0.03820514678955078,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2125,
+        "completion_tokens": 153,
+        "total_tokens": 2278
+      }
+    },
+    {
+      "question": "How does Jon feel about the opening night of his dance studio?",
+      "prediction": "Excited and ready.",
+      "reference": "excited",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 55,
+        "Gina": 5
+      },
+      "retrieval_time": 0.05953359603881836,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2216,
+        "completion_tokens": 229,
+        "total_tokens": 2445
+      }
+    },
+    {
+      "question": "How does Gina describe the feeling that dance brings?",
+      "prediction": "Like air to her.",
+      "reference": "magical",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 52,
+        "Jon": 8
+      },
+      "retrieval_time": 0.031071901321411133,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2489,
+        "completion_tokens": 314,
+        "total_tokens": 2803
+      }
+    },
+    {
+      "question": "What does Jon plan to do at the grand opening of his dance studio?",
+      "prediction": "Feature young dancers.",
+      "reference": "savor all the good vibes",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 58,
+        "Gina": 2
+      },
+      "retrieval_time": 0.03419327735900879,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2274,
+        "completion_tokens": 294,
+        "total_tokens": 2568
+      }
+    },
+    {
+      "question": "What does Gina say to Jon about the grand opening?",
+      "prediction": "Can't wait for grand opening.",
+      "reference": "Let's live it up and make some great memories",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 30,
+        "Jon": 30
+      },
+      "retrieval_time": 0.03339076042175293,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2067,
+        "completion_tokens": 359,
+        "total_tokens": 2426
+      }
+    },
+    {
+      "question": "What is the general sentiment about the upcoming grand opening?",
+      "prediction": "Excited and positive anticipation.",
+      "reference": "excitement",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 25,
+        "Gina": 35
+      },
+      "retrieval_time": 0.03421330451965332,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2254,
+        "completion_tokens": 99,
+        "total_tokens": 2353
+      }
+    },
+    {
+      "question": "What did Gina make a limited edition line of?",
+      "prediction": "Hoodies with camouflage print.",
+      "reference": "Hoodies",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 57,
+        "Jon": 3
+      },
+      "retrieval_time": 0.033454179763793945,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2246,
+        "completion_tokens": 69,
+        "total_tokens": 2315
+      }
+    },
+    {
+      "question": "According to Gina, what makes Jon a perfect mentor and guide?",
+      "prediction": "Not mentioned in memories.",
+      "reference": "His positivity and determination",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Gina": 34,
+        "Jon": 26
+      },
+      "retrieval_time": 0.03536343574523926,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2086,
+        "completion_tokens": 166,
+        "total_tokens": 2252
+      }
+    },
+    {
+      "question": "What plans does Jon have after receiving advice at the networking event?",
+      "prediction": "Sprucing up business plan.",
+      "reference": "Sprucing up his business plan, tweaking his pitch to investors, and working on an online platform.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 50,
+        "Gina": 10
+      },
+      "retrieval_time": 0.03636932373046875,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2115,
+        "completion_tokens": 343,
+        "total_tokens": 2458
+      }
+    },
+    {
+      "question": "What offer does Gina make to Jon regarding social media?",
+      "prediction": "Help with content and management.",
+      "reference": "Helping with making content and managing his social media accounts.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Jon": 33,
+        "Gina": 27
+      },
+      "retrieval_time": 0.03626847267150879,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2072,
+        "completion_tokens": 91,
+        "total_tokens": 2163
+      }
+    }
+  ],
+  "token_stats": {
+    "total_prompt_tokens": 184033,
+    "total_completion_tokens": 17987,
+    "total_tokens": 202020,
+    "api_calls": 81
+  }
+}

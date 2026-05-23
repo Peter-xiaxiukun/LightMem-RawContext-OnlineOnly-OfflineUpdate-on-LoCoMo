@@ -1,0 +1,3174 @@
+{
+  "sample_id": "conv-30",
+  "results": [
+    {
+      "question_id": "conv-30_q0000_5eb2a578d1db",
+      "qa_index": 0,
+      "question": "When Jon has lost his job as a banker?",
+      "prediction": "Jon lost his job as a banker on 19 January 2023.",
+      "reference": "19 January, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer provides the exact date from the reference, conveying the same key information."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer provides the exact date from the reference, conveying the same key information.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 65,
+        "total_tokens": 13189
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 227,
+        "completion_tokens": 136,
+        "total_tokens": 363
+      },
+      "runtime": {
+        "answer_time": 1.214165210723877,
+        "judge_time": 3.3666937351226807,
+        "total_time": 4.580858945846558
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0001_3d6e25d3deef",
+      "qa_index": 1,
+      "question": "When Gina has lost her job at Door Dash?",
+      "prediction": "January 2023.",
+      "reference": "January, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer provides the same month and year as the reference."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer provides the same month and year as the reference.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 91,
+        "total_tokens": 13215
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 216,
+        "completion_tokens": 146,
+        "total_tokens": 362
+      },
+      "runtime": {
+        "answer_time": 1.5042660236358643,
+        "judge_time": 3.3025567531585693,
+        "total_time": 4.806822776794434
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0002_488df0bad11b",
+      "qa_index": 2,
+      "question": "How do Jon and Gina both like to destress?",
+      "prediction": "Both Jon and Gina use dancing as their primary way to destress.",
+      "reference": "by dancing",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer states they both destress by dancing, which matches the reference answer semantically even though it adds 'primary', not contradicting the core meaning."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer states they both destress by dancing, which matches the reference answer semantically even though it adds 'primary', not contradicting the core meaning.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13125,
+        "completion_tokens": 114,
+        "total_tokens": 13239
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 223,
+        "completion_tokens": 184,
+        "total_tokens": 407
+      },
+      "runtime": {
+        "answer_time": 1.807805061340332,
+        "judge_time": 4.145477294921875,
+        "total_time": 5.953282356262207
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0003_1c886df5b4ed",
+      "qa_index": 3,
+      "question": "What do Jon and Gina both have in common?",
+      "prediction": "They both lost their jobs and started their own businesses—Jon a dance studio and Gina an online clothing store.",
+      "reference": "They lost their jobs and decided to start their own businesses.",
+      "category": 1,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer contains the same key information: both lost their jobs and started their own businesses. It adds extra details that do not contradict the reference."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer contains the same key information: both lost their jobs and started their own businesses. It adds extra details that do not contradict the reference.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 171,
+        "total_tokens": 13295
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 239,
+        "completion_tokens": 171,
+        "total_tokens": 410
+      },
+      "runtime": {
+        "answer_time": 2.8103256225585938,
+        "judge_time": 3.8068721294403076,
+        "total_time": 6.617197751998901
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0004_c78b94223ac3",
+      "qa_index": 4,
+      "question": "Why did Jon decide to start his dance studio?",
+      "prediction": "Jon decided to start his dance studio because he is passionate about dancing and wanted to share that joy with others.",
+      "reference": "He lost his job and decided to start his own business to share his passion.",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "",
+        "reason": "empty judge response"
+      },
+      "judge_raw": "",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 110,
+        "total_tokens": 13234
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 243,
+        "completion_tokens": 256,
+        "total_tokens": 499
+      },
+      "runtime": {
+        "answer_time": 1.4135284423828125,
+        "judge_time": 5.168372631072998,
+        "total_time": 6.5819010734558105
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0005_5a2845141267",
+      "qa_index": 5,
+      "question": "What Jon thinks the ideal dance studio should look like?",
+      "prediction": "A dance studio overlooking the ocean.",
+      "reference": "By the water, with natural light and Marley flooring",
+      "category": 1,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "Candidate mentions only the water view, missing natural light and Marley flooring mentioned in the reference."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"Candidate mentions only the water view, missing natural light and Marley flooring mentioned in the reference.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13125,
+        "completion_tokens": 145,
+        "total_tokens": 13270
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 225,
+        "completion_tokens": 229,
+        "total_tokens": 454
+      },
+      "runtime": {
+        "answer_time": 2.6619014739990234,
+        "judge_time": 4.862072944641113,
+        "total_time": 7.523974418640137
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0006_e25e43bf6360",
+      "qa_index": 6,
+      "question": "When is Jon's group performing at a festival?",
+      "prediction": "",
+      "reference": "February, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "Candidate answer is empty, missing the key information from the reference."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"Candidate answer is empty, missing the key information from the reference.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 256,
+        "total_tokens": 13380
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 175,
+        "total_tokens": 386
+      },
+      "runtime": {
+        "answer_time": 3.424675226211548,
+        "judge_time": 4.018272876739502,
+        "total_time": 7.44294810295105
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0007_7710bbba7064",
+      "qa_index": 7,
+      "question": "When did Gina launch an ad campaign for her store?",
+      "prediction": "29 January, 2023.",
+      "reference": "29 January, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer matches the reference answer exactly, providing the same date."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer matches the reference answer exactly, providing the same date.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13125,
+        "completion_tokens": 81,
+        "total_tokens": 13206
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 220,
+        "completion_tokens": 132,
+        "total_tokens": 352
+      },
+      "runtime": {
+        "answer_time": 1.2167043685913086,
+        "judge_time": 2.9965403079986572,
+        "total_time": 4.213244676589966
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0008_3ceb1e6a3e40",
+      "qa_index": 8,
+      "question": "When was Jon in Paris?",
+      "prediction": "Jon was in Paris on 28 January, 2023.",
+      "reference": "28 January 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer provides the same date (28 January 2023) as the reference answer, with no contradiction."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer provides the same date (28 January 2023) as the reference answer, with no contradiction.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13120,
+        "completion_tokens": 87,
+        "total_tokens": 13207
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 220,
+        "completion_tokens": 169,
+        "total_tokens": 389
+      },
+      "runtime": {
+        "answer_time": 1.1890647411346436,
+        "judge_time": 3.2390377521514893,
+        "total_time": 4.428102493286133
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0009_320a4fd169fc",
+      "qa_index": 9,
+      "question": "Which city have both Jean and John visited?",
+      "prediction": "",
+      "reference": "Rome",
+      "category": 1,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "The candidate answer is empty, missing the required information that both Jean and John visited Rome."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"The candidate answer is empty, missing the required information that both Jean and John visited Rome.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13123,
+        "completion_tokens": 256,
+        "total_tokens": 13379
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 206,
+        "completion_tokens": 176,
+        "total_tokens": 382
+      },
+      "runtime": {
+        "answer_time": 3.3490734100341797,
+        "judge_time": 3.4490456581115723,
+        "total_time": 6.798119068145752
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0010_aafe35498232",
+      "qa_index": 10,
+      "question": "When did Gina team up with a local artist for some cool designs?",
+      "prediction": "8 February 2023.",
+      "reference": "February, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer provides a specific date within February 2023, which aligns with the reference answer that only specifies the month and year. No contradiction."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer provides a specific date within February 2023, which aligns with the reference answer that only specifies the month and year. No contradiction.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13128,
+        "completion_tokens": 100,
+        "total_tokens": 13228
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 221,
+        "completion_tokens": 159,
+        "total_tokens": 380
+      },
+      "runtime": {
+        "answer_time": 1.222405195236206,
+        "judge_time": 3.8169429302215576,
+        "total_time": 5.039348125457764
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0011_69a7c9bffebc",
+      "qa_index": 11,
+      "question": "When did Gina get her tattoo?",
+      "prediction": "Gina got her tattoo a few years ago.",
+      "reference": "A few years ago",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer matches the reference answer exactly in meaning."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer matches the reference answer exactly in meaning.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13121,
+        "completion_tokens": 149,
+        "total_tokens": 13270
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 217,
+        "completion_tokens": 117,
+        "total_tokens": 334
+      },
+      "runtime": {
+        "answer_time": 2.0945417881011963,
+        "judge_time": 2.6947360038757324,
+        "total_time": 4.789277791976929
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0012_2d3c5ddd7ce3",
+      "qa_index": 12,
+      "question": "When did Jon start to go to the gym?",
+      "prediction": "Jon started going to the gym around 9 March 2023.",
+      "reference": "March, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate specifies a date within March 2023, which is consistent with the reference."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate specifies a date within March 2023, which is consistent with the reference.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 209,
+        "total_tokens": 13333
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 225,
+        "completion_tokens": 188,
+        "total_tokens": 413
+      },
+      "runtime": {
+        "answer_time": 2.7246577739715576,
+        "judge_time": 3.5478944778442383,
+        "total_time": 6.272552251815796
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0013_1a943427cd02",
+      "qa_index": 13,
+      "question": "When did Gina open her online clothing store?",
+      "prediction": "March 16, 2023.",
+      "reference": "16 March, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer provides the same date as the reference, just in a different format (month day, year vs day month, year)."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer provides the same date as the reference, just in a different format (month day, year vs day month, year).\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13123,
+        "completion_tokens": 137,
+        "total_tokens": 13260
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 219,
+        "completion_tokens": 134,
+        "total_tokens": 353
+      },
+      "runtime": {
+        "answer_time": 1.9804840087890625,
+        "judge_time": 5.0970048904418945,
+        "total_time": 7.077488899230957
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0014_c40965d9f9ef",
+      "qa_index": 14,
+      "question": "When did Jon start expanding his studio's social media presence?",
+      "prediction": "April 3, 2023.",
+      "reference": "April, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "fallback keyword parse"
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"jud",
+      "token_usage": {
+        "prompt_tokens": 13126,
+        "completion_tokens": 113,
+        "total_tokens": 13239
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 221,
+        "completion_tokens": 256,
+        "total_tokens": 477
+      },
+      "runtime": {
+        "answer_time": 1.9096531867980957,
+        "judge_time": 5.308319807052612,
+        "total_time": 7.217972993850708
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0015_1afdc1cd58e8",
+      "qa_index": 15,
+      "question": "When did Jon host a dance competition?",
+      "prediction": "Unknown",
+      "reference": "May, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "Candidate says Unknown but reference provides May, 2023."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"Candidate says Unknown but reference provides May, 2023.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13122,
+        "completion_tokens": 133,
+        "total_tokens": 13255
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 178,
+        "total_tokens": 389
+      },
+      "runtime": {
+        "answer_time": 2.1733458042144775,
+        "judge_time": 3.686338186264038,
+        "total_time": 5.859683990478516
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0016_692ef42c498f",
+      "qa_index": 16,
+      "question": "When did Jon go to a fair to get more exposure for his dance studio?",
+      "prediction": "Jon went to a fair to get more exposure for his dance studio on 25 April 2023.",
+      "reference": "24 April, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "The reference answer states the date as 24 April, 2023, while the candidate answer says 25 April 2023, which contradicts the reference."
+      },
+      "judge_raw": "{\"judge_correct\": 0, \"judge_response\": \"WRONG\", \"reason\": \"The reference answer states the date as 24 April, 2023, while the candidate answer says 25 April 2023, which contradicts the reference.\"}",
+      "token_usage": {
+        "prompt_tokens": 13130,
+        "completion_tokens": 89,
+        "total_tokens": 13219
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 239,
+        "completion_tokens": 171,
+        "total_tokens": 410
+      },
+      "runtime": {
+        "answer_time": 1.3334095478057861,
+        "judge_time": 3.1810832023620605,
+        "total_time": 4.514492750167847
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0017_e9d81c79e195",
+      "qa_index": 17,
+      "question": "Why did Gina decide to start her own clothing store?",
+      "prediction": "Gina decided to start her own clothing store after losing her job at Door Dash, wanting to take control of her own destiny.",
+      "reference": "She always loved fashion trends and finding unique pieces and she lost her job so decided it was time to start her own business.",
+      "category": 1,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "",
+        "reason": "empty judge response"
+      },
+      "judge_raw": "",
+      "token_usage": {
+        "prompt_tokens": 13125,
+        "completion_tokens": 213,
+        "total_tokens": 13338
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 257,
+        "completion_tokens": 256,
+        "total_tokens": 513
+      },
+      "runtime": {
+        "answer_time": 2.1509976387023926,
+        "judge_time": 5.596340894699097,
+        "total_time": 7.747338533401489
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0018_88f606935b9d",
+      "qa_index": 18,
+      "question": "Do Jon and Gina start businesses out of what they love?",
+      "prediction": "Yes, Jon starts a dance studio because he loves dancing, and Gina starts an online clothing store because she is passionate about fashion and dance.",
+      "reference": "Yes",
+      "category": 1,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate affirms the reference answer and provides additional consistent details."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate affirms the reference answer and provides additional consistent details.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13126,
+        "completion_tokens": 96,
+        "total_tokens": 13222
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 237,
+        "completion_tokens": 155,
+        "total_tokens": 392
+      },
+      "runtime": {
+        "answer_time": 1.3871614933013916,
+        "judge_time": 3.206369638442993,
+        "total_time": 4.593531131744385
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0019_9bb8b65b1db2",
+      "qa_index": 19,
+      "question": "When did Gina interview for a design internship?",
+      "prediction": "Gina interviewed for a design internship on 10 May 2023.",
+      "reference": "10 May, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer provides the exact date (10 May 2023) as the reference, and the context of the interview is consistent."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer provides the exact date (10 May 2023) as the reference, and the context of the interview is consistent.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13123,
+        "completion_tokens": 163,
+        "total_tokens": 13286
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 226,
+        "completion_tokens": 132,
+        "total_tokens": 358
+      },
+      "runtime": {
+        "answer_time": 1.934720754623413,
+        "judge_time": 3.108657121658325,
+        "total_time": 5.043377876281738
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0020_65ff3224124c",
+      "qa_index": 20,
+      "question": "When did Gina get accepted for the design internship?",
+      "prediction": "Gina got accepted for the design internship on 27 May, 2023.",
+      "reference": "27 May, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer correctly includes the exact date from the reference answer."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer correctly includes the exact date from the reference answer.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 178,
+        "total_tokens": 13302
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 229,
+        "completion_tokens": 149,
+        "total_tokens": 378
+      },
+      "runtime": {
+        "answer_time": 1.8671388626098633,
+        "judge_time": 2.9333932399749756,
+        "total_time": 4.800532102584839
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0021_6946e9c37e87",
+      "qa_index": 21,
+      "question": "When did Jon start reading \"The Lean Startup\"?",
+      "prediction": "Unknown",
+      "reference": "May, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "Candidate says Unknown but reference provides a specific answer (May, 2023)."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"Candidate says Unknown but reference provides a specific answer (May, 2023).\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 121,
+        "total_tokens": 13245
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 213,
+        "completion_tokens": 186,
+        "total_tokens": 399
+      },
+      "runtime": {
+        "answer_time": 1.6161096096038818,
+        "judge_time": 4.096007823944092,
+        "total_time": 5.712117433547974
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0022_c141418ede85",
+      "qa_index": 22,
+      "question": "When did Gina develop a video presentation to teach how to style her fashion pieces? ",
+      "prediction": "June 13, 2023.",
+      "reference": "June, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer specifies June 13, which is within June 2023, matching the reference's month and year without contradiction."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer specifies June 13, which is within June 2023, matching the reference's month and year without contradiction.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13131,
+        "completion_tokens": 99,
+        "total_tokens": 13230
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 226,
+        "completion_tokens": 219,
+        "total_tokens": 445
+      },
+      "runtime": {
+        "answer_time": 1.2274870872497559,
+        "judge_time": 4.798487186431885,
+        "total_time": 6.025974273681641
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0023_c9ab873b0aa8",
+      "qa_index": 23,
+      "question": "How did Gina promote her clothes store?",
+      "prediction": "Gina promoted her clothes store by launching an ad campaign, offering promotions, planning to collaborate with fashion bloggers and influencers, running ads, and building a new website",
+      "reference": "worked with an artist to make unique fashion pieces, made limited-edition sweatshirts, got some new offers and promotions for online store, developed a video presentation showing how to style her pieces",
+      "category": 1,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "",
+        "reason": "empty judge response"
+      },
+      "judge_raw": "",
+      "token_usage": {
+        "prompt_tokens": 13122,
+        "completion_tokens": 256,
+        "total_tokens": 13378
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 275,
+        "completion_tokens": 256,
+        "total_tokens": 531
+      },
+      "runtime": {
+        "answer_time": 2.7749273777008057,
+        "judge_time": 4.589124917984009,
+        "total_time": 7.3640522956848145
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0024_29c368de7755",
+      "qa_index": 24,
+      "question": "Which events has Jon participated in to promote his business venture?",
+      "prediction": "",
+      "reference": "fair, networking events, dance competition",
+      "category": 1,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "Candidate answer is empty, missing all key information."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"Candidate answer is empty, missing all key information.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13126,
+        "completion_tokens": 256,
+        "total_tokens": 13382
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 215,
+        "completion_tokens": 157,
+        "total_tokens": 372
+      },
+      "runtime": {
+        "answer_time": 3.1564576625823975,
+        "judge_time": 3.6388909816741943,
+        "total_time": 6.795348644256592
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0025_adc6dfe79677",
+      "qa_index": 25,
+      "question": "What does Jon's dance studio offer?",
+      "prediction": "Jon's dance studio offers dance classes, workshops, and one-on-one mentoring and training for dancers of all ages and levels.",
+      "reference": "one-on-one metoring and training to dancers,  workshops and classes to local schools and centers",
+      "category": 1,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "",
+        "reason": "empty judge response"
+      },
+      "judge_raw": "",
+      "token_usage": {
+        "prompt_tokens": 13122,
+        "completion_tokens": 177,
+        "total_tokens": 13299
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 248,
+        "completion_tokens": 256,
+        "total_tokens": 504
+      },
+      "runtime": {
+        "answer_time": 2.2223029136657715,
+        "judge_time": 5.037018775939941,
+        "total_time": 7.259321689605713
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0026_bb1ebdc0b211",
+      "qa_index": 26,
+      "question": "When did Jon receive mentorship to promote his venture?",
+      "prediction": "Jon received mentorship on June 16, 2023.",
+      "reference": "15 June, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "Candidate answer states June 16, 2023, while reference answer states June 15, 2023. The dates contradict each other."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"Candidate answer states June 16, 2023, while reference answer states June 15, 2023. The dates contradict each other.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 81,
+        "total_tokens": 13205
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 224,
+        "completion_tokens": 175,
+        "total_tokens": 399
+      },
+      "runtime": {
+        "answer_time": 1.4632244110107422,
+        "judge_time": 3.3027920722961426,
+        "total_time": 4.766016483306885
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0027_c797ba823780",
+      "qa_index": 27,
+      "question": "Did Jon and Gina both participate in dance competitions?",
+      "prediction": "Yes.",
+      "reference": "Yes",
+      "category": 1,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer matches the reference answer."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer matches the reference answer.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 122,
+        "total_tokens": 13246
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 209,
+        "completion_tokens": 106,
+        "total_tokens": 315
+      },
+      "runtime": {
+        "answer_time": 1.9836719036102295,
+        "judge_time": 2.712247133255005,
+        "total_time": 4.695919036865234
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0028_62b1e7fd77d5",
+      "qa_index": 28,
+      "question": "When was Jon in Rome?",
+      "prediction": "Jon was in Rome in mid-June 2023, specifically around the week before June 19, 2023.",
+      "reference": "June 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer provides a more specific timeframe within June 2023, which does not contradict the reference answer."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer provides a more specific timeframe within June 2023, which does not contradict the reference answer.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13120,
+        "completion_tokens": 101,
+        "total_tokens": 13221
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 231,
+        "completion_tokens": 202,
+        "total_tokens": 433
+      },
+      "runtime": {
+        "answer_time": 1.4886374473571777,
+        "judge_time": 3.919130563735962,
+        "total_time": 5.40776801109314
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0029_ef0fac4811f9",
+      "qa_index": 29,
+      "question": "Which cities has Jon visited?",
+      "prediction": "Paris and Rome.",
+      "reference": "Paris, Rome",
+      "category": 1,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer contains the same key cities mentioned in the reference without contradiction."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer contains the same key cities mentioned in the reference without contradiction.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13120,
+        "completion_tokens": 70,
+        "total_tokens": 13190
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 209,
+        "completion_tokens": 125,
+        "total_tokens": 334
+      },
+      "runtime": {
+        "answer_time": 1.3196775913238525,
+        "judge_time": 2.765695333480835,
+        "total_time": 4.0853729248046875
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0030_965fb8e6585c",
+      "qa_index": 30,
+      "question": "When Jon is planning to open his dance studio?",
+      "prediction": "Jon's dance studio was scheduled to open on June 20, 2023.",
+      "reference": "20 June, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "Candidate provides the same opening date as the reference."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"Candidate provides the same opening date as the reference.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 112,
+        "total_tokens": 13236
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 229,
+        "completion_tokens": 237,
+        "total_tokens": 466
+      },
+      "runtime": {
+        "answer_time": 1.5097386837005615,
+        "judge_time": 4.283219814300537,
+        "total_time": 5.792958498001099
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0031_bfa1eb8f9530",
+      "qa_index": 31,
+      "question": "How long did it take for Jon to open his studio?",
+      "prediction": "",
+      "reference": "six months",
+      "category": 1,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "Candidate answer is empty, missing the key information from the reference answer."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"Candidate answer is empty, missing the key information from the reference answer.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13126,
+        "completion_tokens": 256,
+        "total_tokens": 13382
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 210,
+        "completion_tokens": 166,
+        "total_tokens": 376
+      },
+      "runtime": {
+        "answer_time": 3.2723376750946045,
+        "judge_time": 3.4738266468048096,
+        "total_time": 6.746164321899414
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0032_9f75fcdefbfa",
+      "qa_index": 32,
+      "question": "When did Gina design a limited collection of hoodies?",
+      "prediction": "",
+      "reference": "June 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "Candidate answer is empty, missing the key information 'June 2023'."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"Candidate answer is empty, missing the key information 'June 2023'.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13125,
+        "completion_tokens": 256,
+        "total_tokens": 13381
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 135,
+        "total_tokens": 346
+      },
+      "runtime": {
+        "answer_time": 3.0254697799682617,
+        "judge_time": 3.0463688373565674,
+        "total_time": 6.071838617324829
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0033_915f78677769",
+      "qa_index": 33,
+      "question": "When did Jon visit networking events for his store?",
+      "prediction": "Jon visited networking events on June 20, 2023.",
+      "reference": "20 June, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "Both reference and candidate provide the same date, just with different formatting."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"Both reference and candidate provide the same date, just with different formatting.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 209,
+        "total_tokens": 13333
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 225,
+        "completion_tokens": 143,
+        "total_tokens": 368
+      },
+      "runtime": {
+        "answer_time": 2.3344826698303223,
+        "judge_time": 3.091108560562134,
+        "total_time": 5.425591230392456
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0034_960e8bb6cf70",
+      "qa_index": 34,
+      "question": "When did Gina start being recognized by fashion editors?",
+      "prediction": "",
+      "reference": "July 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "Candidate answer is empty, missing the key information 'July 2023'."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"Candidate answer is empty, missing the key information 'July 2023'.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 256,
+        "total_tokens": 13380
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 210,
+        "completion_tokens": 142,
+        "total_tokens": 352
+      },
+      "runtime": {
+        "answer_time": 2.8911502361297607,
+        "judge_time": 3.2520127296447754,
+        "total_time": 6.143162965774536
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0035_ea2ecb1ad0d5",
+      "qa_index": 35,
+      "question": "When did Jon start learning marketing and analytics tools?",
+      "prediction": "Jon started learning marketing and analytics tools on 9 July 2023.",
+      "reference": "July, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer specifies a day within the month and year given in the reference, which is consistent and does not contradict."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer specifies a day within the month and year given in the reference, which is consistent and does not contradict.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 65,
+        "total_tokens": 13189
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 226,
+        "completion_tokens": 198,
+        "total_tokens": 424
+      },
+      "runtime": {
+        "answer_time": 1.0621964931488037,
+        "judge_time": 4.62638521194458,
+        "total_time": 5.688581705093384
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0036_f99bf2d005c8",
+      "qa_index": 36,
+      "question": "When did Jon and Gina decide to collaborate to create dance content?",
+      "prediction": "July 21, 2023.",
+      "reference": "21 July 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer 'July 21, 2023' is semantically equivalent to the reference '21 July 2023' as they represent the same date."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer 'July 21, 2023' is semantically equivalent to the reference '21 July 2023' as they represent the same date.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13127,
+        "completion_tokens": 97,
+        "total_tokens": 13224
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 222,
+        "completion_tokens": 113,
+        "total_tokens": 335
+      },
+      "runtime": {
+        "answer_time": 1.322460651397705,
+        "judge_time": 2.5407910346984863,
+        "total_time": 3.8632516860961914
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0037_28c1a9020f3d",
+      "qa_index": 37,
+      "question": "When did Gina mention Shia Labeouf?",
+      "prediction": "Session 19 on 23 July, 2023.",
+      "reference": " 23 July, 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "Candidate answer contains the correct date (23 July, 2023) as in the reference."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"Candidate answer contains the correct date (23 July, 2023) as in the reference.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13125,
+        "completion_tokens": 84,
+        "total_tokens": 13209
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 226,
+        "completion_tokens": 191,
+        "total_tokens": 417
+      },
+      "runtime": {
+        "answer_time": 1.1471357345581055,
+        "judge_time": 3.9426820278167725,
+        "total_time": 5.089817762374878
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0038_d527f9f67d10",
+      "qa_index": 38,
+      "question": "When did Gina go to a dance class with a group of friends?",
+      "prediction": "July 21, 2023.",
+      "reference": "21 July 2023",
+      "category": 2,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer 'July 21, 2023' is semantically equivalent to the reference '21 July 2023', representing the same date."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer 'July 21, 2023' is semantically equivalent to the reference '21 July 2023', representing the same date.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13128,
+        "completion_tokens": 159,
+        "total_tokens": 13287
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 223,
+        "completion_tokens": 162,
+        "total_tokens": 385
+      },
+      "runtime": {
+        "answer_time": 1.6986000537872314,
+        "judge_time": 3.4466450214385986,
+        "total_time": 5.14524507522583
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0039_603ce4b4d94c",
+      "qa_index": 39,
+      "question": "What is Gina's favorite style of dance?",
+      "prediction": "Contemporary dance.",
+      "reference": "Contemporary",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer contains the key information 'Contemporary' and is semantically equivalent to the reference."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer contains the key information 'Contemporary' and is semantically equivalent to the reference.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13123,
+        "completion_tokens": 62,
+        "total_tokens": 13185
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 209,
+        "completion_tokens": 151,
+        "total_tokens": 360
+      },
+      "runtime": {
+        "answer_time": 1.128087043762207,
+        "judge_time": 3.5478034019470215,
+        "total_time": 4.6758904457092285
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0040_bec50599a1a5",
+      "qa_index": 40,
+      "question": "What is Jon's favorite style of dance?",
+      "prediction": "Contemporary.",
+      "reference": "Contemporary",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "Candidate answer matches the reference answer."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"Candidate answer matches the reference answer.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13123,
+        "completion_tokens": 43,
+        "total_tokens": 13166
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 208,
+        "completion_tokens": 96,
+        "total_tokens": 304
+      },
+      "runtime": {
+        "answer_time": 1.3364827632904053,
+        "judge_time": 2.4161171913146973,
+        "total_time": 3.7525999546051025
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0041_3dc5e0b5cbb4",
+      "qa_index": 41,
+      "question": "What was Gina's favorite dancing memory?",
+      "prediction": "Gina's favorite dancing memory was when her team won first place at a regional competition when she was fifteen.",
+      "reference": "Winning first place at a regionals dance competition",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer includes the key information of winning first place at a regional dance competition, and the additional detail about age does not contradict the reference."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer includes the key information of winning first place at a regional dance competition, and the additional detail about age does not contradict the reference.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13122,
+        "completion_tokens": 90,
+        "total_tokens": 13212
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 236,
+        "completion_tokens": 232,
+        "total_tokens": 468
+      },
+      "runtime": {
+        "answer_time": 1.5253868103027344,
+        "judge_time": 4.494320392608643,
+        "total_time": 6.019707202911377
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0042_f3a05e2b99d4",
+      "qa_index": 42,
+      "question": "What kind of dance piece did Gina's team perform to win first place?",
+      "prediction": "\"Finding Freedom\"",
+      "reference": "\"Finding Freedom\"",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "Candidate answer matches the reference answer exactly."
+      },
+      "judge_raw": "{\"judge_correct\": 1, \"judge_response\": \"CORRECT\", \"reason\": \"Candidate answer matches the reference answer exactly.\"}",
+      "token_usage": {
+        "prompt_tokens": 13129,
+        "completion_tokens": 53,
+        "total_tokens": 13182
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 218,
+        "completion_tokens": 124,
+        "total_tokens": 342
+      },
+      "runtime": {
+        "answer_time": 1.0090560913085938,
+        "judge_time": 2.7859814167022705,
+        "total_time": 3.7950375080108643
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0043_a87518ddb12a",
+      "qa_index": 43,
+      "question": "What do the dancers in the photo represent?",
+      "prediction": "Unknown",
+      "reference": "They are performing at the festival",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "Candidate says Unknown but reference provides an answer."
+      },
+      "judge_raw": "{\"judge_correct\": 0, \"judge_response\": \"WRONG\", \"reason\": \"Candidate says Unknown but reference provides an answer.\"}",
+      "token_usage": {
+        "prompt_tokens": 13123,
+        "completion_tokens": 129,
+        "total_tokens": 13252
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 213,
+        "completion_tokens": 110,
+        "total_tokens": 323
+      },
+      "runtime": {
+        "answer_time": 1.9442198276519775,
+        "judge_time": 2.349741220474243,
+        "total_time": 4.293961048126221
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0044_c72909f6b5d0",
+      "qa_index": 44,
+      "question": "What does Gina say about the dancers in the photo?",
+      "prediction": "",
+      "reference": "They look graceful",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "The candidate answer is empty, providing no semantic information, while the reference answer states 'They look graceful'."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"The candidate answer is empty, providing no semantic information, while the reference answer states 'They look graceful'.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13125,
+        "completion_tokens": 256,
+        "total_tokens": 13381
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 210,
+        "completion_tokens": 167,
+        "total_tokens": 377
+      },
+      "runtime": {
+        "answer_time": 3.071903944015503,
+        "judge_time": 3.4367997646331787,
+        "total_time": 6.508703708648682
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0045_5f96ff1fc8cb",
+      "qa_index": 45,
+      "question": "What is Jon's attitude towards being part of the dance festival?",
+      "prediction": "Jon is excited and proud to be part of the dance festival.",
+      "reference": "Glad",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "fallback keyword parse"
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"jud",
+      "token_usage": {
+        "prompt_tokens": 13127,
+        "completion_tokens": 162,
+        "total_tokens": 13289
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 224,
+        "completion_tokens": 256,
+        "total_tokens": 480
+      },
+      "runtime": {
+        "answer_time": 2.058115243911743,
+        "judge_time": 5.640291690826416,
+        "total_time": 7.698406934738159
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0046_3f9fb1728fe3",
+      "qa_index": 46,
+      "question": "What kind of flooring is Jon looking for in his dance studio?",
+      "prediction": "Marley flooring.",
+      "reference": "Marley flooring",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "",
+        "reason": "empty judge response"
+      },
+      "judge_raw": "",
+      "token_usage": {
+        "prompt_tokens": 13127,
+        "completion_tokens": 58,
+        "total_tokens": 13185
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 216,
+        "completion_tokens": 74,
+        "total_tokens": 290
+      },
+      "runtime": {
+        "answer_time": 1.1809134483337402,
+        "judge_time": 2.3493990898132324,
+        "total_time": 3.5303125381469727
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0047_ee90503d4076",
+      "qa_index": 47,
+      "question": "What did Gina find for her clothing store on 1 February, 2023?",
+      "prediction": "A wholesaler replied yes, allowing her to expand her clothing store.",
+      "reference": "The perfect spot for her store",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "The candidate answer refers to finding a wholesaler, while the reference answer states she found the perfect spot (location). These are semantically different."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"The candidate answer refers to finding a wholesaler, while the reference answer states she found the perfect spot (location). These are semantically different.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13131,
+        "completion_tokens": 167,
+        "total_tokens": 13298
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 233,
+        "completion_tokens": 210,
+        "total_tokens": 443
+      },
+      "runtime": {
+        "answer_time": 1.8434967994689941,
+        "judge_time": 4.351657390594482,
+        "total_time": 6.195154190063477
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0048_7c4f58296671",
+      "qa_index": 48,
+      "question": "What did Gina design for her store?",
+      "prediction": "",
+      "reference": "the space, furniture, and decor",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "Candidate answer is empty, missing all key information about what Gina designed."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"Candidate answer is empty, missing all key information about what Gina designed.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13122,
+        "completion_tokens": 256,
+        "total_tokens": 13378
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 153,
+        "total_tokens": 364
+      },
+      "runtime": {
+        "answer_time": 2.7621772289276123,
+        "judge_time": 3.0180914402008057,
+        "total_time": 5.780268669128418
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0049_2d522b03d85d",
+      "qa_index": 49,
+      "question": "What did Gina want her customers to feel in her store?",
+      "prediction": "Gina wanted her customers to feel cozy, comfortable, and as if they were in a cool oasis.",
+      "reference": "cozy and comfortable",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "Candidate answer includes the key feelings 'cozy and comfortable' and adds extra detail that does not contradict the reference."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"Candidate answer includes the key feelings 'cozy and comfortable' and adds extra detail that does not contradict the reference.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13126,
+        "completion_tokens": 162,
+        "total_tokens": 13288
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 233,
+        "completion_tokens": 198,
+        "total_tokens": 431
+      },
+      "runtime": {
+        "answer_time": 2.0590481758117676,
+        "judge_time": 3.792982816696167,
+        "total_time": 5.852030992507935
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0050_6dce73da15c2",
+      "qa_index": 50,
+      "question": "What did Jon say about Gina's progress with her store?",
+      "prediction": "",
+      "reference": "hard work's paying off",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "Candidate answer is empty, missing the key information that hard work is paying off."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"Candidate answer is empty, missing the key information that hard work is paying off.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13126,
+        "completion_tokens": 256,
+        "total_tokens": 13382
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 213,
+        "completion_tokens": 137,
+        "total_tokens": 350
+      },
+      "runtime": {
+        "answer_time": 3.1372809410095215,
+        "judge_time": 3.3194289207458496,
+        "total_time": 6.456709861755371
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0051_cd06a3930bdb",
+      "qa_index": 51,
+      "question": "What made Gina choose the furniture and decor for her store?",
+      "prediction": "She wanted the store to reflect her own style and make customers feel cozy, so she chose furniture that looks great and is comfortable.",
+      "reference": "personal style and customer comfort",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer captures both key points from the reference: personal style and customer comfort, without contradiction."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer captures both key points from the reference: personal style and customer comfort, without contradiction.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13126,
+        "completion_tokens": 164,
+        "total_tokens": 13290
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 239,
+        "completion_tokens": 143,
+        "total_tokens": 382
+      },
+      "runtime": {
+        "answer_time": 1.9179060459136963,
+        "judge_time": 3.2760088443756104,
+        "total_time": 5.193914890289307
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0052_1faee8b05502",
+      "qa_index": 52,
+      "question": "What did Jon say about creating a special experience for customers?",
+      "prediction": "Jon said that creating a special experience for customers is the key to making them feel welcome and coming back.",
+      "reference": "It's the key to making them feel welcome and coming back",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer reproduces the key information from the reference, stating that creating a special experience is the key to making customers feel welcome and coming back, which aligns semantically."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer reproduces the key information from the reference, stating that creating a special experience is the key to making customers feel welcome and coming back, which aligns semantically.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13126,
+        "completion_tokens": 171,
+        "total_tokens": 13297
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 241,
+        "completion_tokens": 171,
+        "total_tokens": 412
+      },
+      "runtime": {
+        "answer_time": 1.738090991973877,
+        "judge_time": 3.402653217315674,
+        "total_time": 5.140744209289551
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0053_fef365871133",
+      "qa_index": 53,
+      "question": "What did Gina say about creating an experience for her customers?",
+      "prediction": "Gina said she wants to create an experience that makes customers feel like they are in a cool oasis and want to come back.",
+      "reference": "making them want to come back",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer includes the key information that Gina wants customers to want to come back, which matches the reference. The extra detail about a cool oasis does not contradict."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer includes the key information that Gina wants customers to want to come back, which matches the reference. The extra detail about a cool oasis does not contradict.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13126,
+        "completion_tokens": 100,
+        "total_tokens": 13226
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 240,
+        "completion_tokens": 232,
+        "total_tokens": 472
+      },
+      "runtime": {
+        "answer_time": 1.404937982559204,
+        "judge_time": 4.754631757736206,
+        "total_time": 6.15956974029541
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0054_26b8c3e32bfc",
+      "qa_index": 54,
+      "question": "How is Gina's store doing?",
+      "prediction": "Gina's online clothing store is doing well, with growing sales and positive customer feedback, though running it has been challenging and rewarding.",
+      "reference": "The store is doing great.",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer states the store is doing well, which is semantically equivalent to the reference answer's 'doing great'. The additional details (growing sales, positive feedback) support this and do not contradict. The mention of challenges and reward does not negate the overall positive assessment."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer states the store is doing well, which is semantically equivalent to the reference answer's 'doing great'. The additional details (growing sales, positive feedback) support this and do not contradict. The mention of challenges and reward does not negate the overall positive assessment.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13121,
+        "completion_tokens": 176,
+        "total_tokens": 13297
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 235,
+        "completion_tokens": 236,
+        "total_tokens": 471
+      },
+      "runtime": {
+        "answer_time": 2.5211451053619385,
+        "judge_time": 4.908217906951904,
+        "total_time": 7.429363012313843
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0055_63695381cfdb",
+      "qa_index": 55,
+      "question": "What does Gina's tattoo symbolize?",
+      "prediction": "Gina's tattoo symbolizes freedom, specifically dancing without worrying what people think.",
+      "reference": "Freedom and expressing herself through dance",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer captures the key elements of freedom and dance, without contradiction."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer captures the key elements of freedom and dance, without contradiction.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13121,
+        "completion_tokens": 83,
+        "total_tokens": 13204
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 224,
+        "completion_tokens": 188,
+        "total_tokens": 412
+      },
+      "runtime": {
+        "answer_time": 1.3385515213012695,
+        "judge_time": 3.9335389137268066,
+        "total_time": 5.272090435028076
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0056_fead1a8938e1",
+      "qa_index": 56,
+      "question": "What did Jon and Gina compare their entrepreneurial journeys to?",
+      "prediction": "",
+      "reference": "dancing together and supporting each other",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "The candidate answer is empty, missing the key information from the reference answer."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"The candidate answer is empty, missing the key information from the reference answer.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13125,
+        "completion_tokens": 256,
+        "total_tokens": 13381
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 214,
+        "completion_tokens": 96,
+        "total_tokens": 310
+      },
+      "runtime": {
+        "answer_time": 3.330446481704712,
+        "judge_time": 2.2438502311706543,
+        "total_time": 5.574296712875366
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0057_22b7df5155f8",
+      "qa_index": 57,
+      "question": "What advice does Gina give to Jon about running a successful business?",
+      "prediction": "",
+      "reference": "build relationships with customers, create a strong brand image, stay positive",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "Candidate answer is empty, missing all key information from the reference."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"Candidate answer is empty, missing all key information from the reference.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13127,
+        "completion_tokens": 256,
+        "total_tokens": 13383
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 222,
+        "completion_tokens": 158,
+        "total_tokens": 380
+      },
+      "runtime": {
+        "answer_time": 2.8379952907562256,
+        "judge_time": 3.1100900173187256,
+        "total_time": 5.948085308074951
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0058_b820bb946c6e",
+      "qa_index": 58,
+      "question": "Why did Jon shut down his bank account?",
+      "prediction": "Jon shut down his bank account because he needed to do it for his business.",
+      "reference": "for his business",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer correctly states that the reason for shutting down the bank account is for his business, matching the reference answer."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer correctly states that the reason for shutting down the bank account is for his business, matching the reference answer.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13123,
+        "completion_tokens": 73,
+        "total_tokens": 13196
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 224,
+        "completion_tokens": 153,
+        "total_tokens": 377
+      },
+      "runtime": {
+        "answer_time": 1.5461981296539307,
+        "judge_time": 3.2935707569122314,
+        "total_time": 4.839768886566162
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0059_cbe164c355d7",
+      "qa_index": 59,
+      "question": "Why did Gina combine her clothing business with dance?",
+      "prediction": "Gina combined her clothing business with dance because she is passionate about both dance and fashion, and combining them lets her show her creativity and share her love with others, as well as add dance-inspired items to her store.",
+      "reference": "she is passionate about dance and fashion",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer captures the key reason from the reference (being passionate about dance and fashion) and adds supporting details that do not contradict it."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer captures the key reason from the reference (being passionate about dance and fashion) and adds supporting details that do not contradict it.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 131,
+        "total_tokens": 13255
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 257,
+        "completion_tokens": 222,
+        "total_tokens": 479
+      },
+      "runtime": {
+        "answer_time": 1.564584732055664,
+        "judge_time": 4.173654079437256,
+        "total_time": 5.73823881149292
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0060_39d3bae8f9e8",
+      "qa_index": 60,
+      "question": "What does Jon's dance make him?",
+      "prediction": "",
+      "reference": "happy",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "Candidate answer is empty, missing the key information that the dance makes Jon happy."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"Candidate answer is empty, missing the key information that the dance makes Jon happy.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13122,
+        "completion_tokens": 256,
+        "total_tokens": 13378
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 205,
+        "completion_tokens": 156,
+        "total_tokens": 361
+      },
+      "runtime": {
+        "answer_time": 3.0544850826263428,
+        "judge_time": 3.373443603515625,
+        "total_time": 6.427928686141968
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0061_fb651cb24c58",
+      "qa_index": 61,
+      "question": "What did Gina receive from a dance contest?",
+      "prediction": "A trophy.",
+      "reference": "a trophy",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer matches the reference answer semantically, providing the same key information that Gina received a trophy."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer matches the reference answer semantically, providing the same key information that Gina received a trophy.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13123,
+        "completion_tokens": 88,
+        "total_tokens": 13211
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 210,
+        "completion_tokens": 157,
+        "total_tokens": 367
+      },
+      "runtime": {
+        "answer_time": 1.0830769538879395,
+        "judge_time": 3.3039355278015137,
+        "total_time": 4.387012481689453
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0062_595ffe69dd04",
+      "qa_index": 62,
+      "question": "How does Gina stay confident in her business?",
+      "prediction": "She stays confident by reminding herself of her successes and progress, relying on a good support system, and focusing on why she started her business—because she loves it.",
+      "reference": "By reminding herself of her successes and progress, having a support system, and focusing on why she started",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "fallback keyword parse"
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer includes all key points from the reference (reminding herself of successes, having a support system",
+      "token_usage": {
+        "prompt_tokens": 13123,
+        "completion_tokens": 158,
+        "total_tokens": 13281
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 258,
+        "completion_tokens": 256,
+        "total_tokens": 514
+      },
+      "runtime": {
+        "answer_time": 1.8800640106201172,
+        "judge_time": 4.15519380569458,
+        "total_time": 6.035257816314697
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0063_5f7cfec0c814",
+      "qa_index": 63,
+      "question": "What kind of professional experience did Gina get accepted for on May 23, 2023?",
+      "prediction": "Gina got accepted for a fashion internship.",
+      "reference": "fashion internship",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer contains the same key information as the reference."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer contains the same key information as the reference.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13133,
+        "completion_tokens": 88,
+        "total_tokens": 13221
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 227,
+        "completion_tokens": 170,
+        "total_tokens": 397
+      },
+      "runtime": {
+        "answer_time": 1.321681261062622,
+        "judge_time": 3.666656017303467,
+        "total_time": 4.988337278366089
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0064_0095392da658",
+      "qa_index": 64,
+      "question": "Where is Gina's fashion internship?",
+      "prediction": "Unknown",
+      "reference": "fashion department of an international company",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "The candidate answer says 'Unknown', but the reference answer provides the location as 'fashion department of an international company'. This contradicts the reference and is incorrect."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"The candidate answer says 'Unknown', but the reference answer provides the location as 'fashion department of an international company'. This contradicts the reference and is incorrect.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13121,
+        "completion_tokens": 46,
+        "total_tokens": 13167
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 212,
+        "completion_tokens": 190,
+        "total_tokens": 402
+      },
+      "runtime": {
+        "answer_time": 1.0022411346435547,
+        "judge_time": 3.7920238971710205,
+        "total_time": 4.794265031814575
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0065_06363f26f9d8",
+      "qa_index": 65,
+      "question": "What book is Jon currently reading?",
+      "prediction": "\"The Lean Startup\"",
+      "reference": "The Lean Startup",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "Candidate matches the reference answer exactly, providing the same book title."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"Candidate matches the reference answer exactly, providing the same book title.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13121,
+        "completion_tokens": 54,
+        "total_tokens": 13175
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 210,
+        "completion_tokens": 144,
+        "total_tokens": 354
+      },
+      "runtime": {
+        "answer_time": 1.0107669830322266,
+        "judge_time": 2.9093611240386963,
+        "total_time": 3.920128107070923
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0066_41ac8fb22200",
+      "qa_index": 66,
+      "question": "What is Jon offering to the dancers at his dance studio?",
+      "prediction": "Jon is offering one-on-one mentoring and training to help dancers reach their full potential.",
+      "reference": "One-on-one mentoring and training",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer includes the key information 'one-on-one mentoring and training' and does not contradict the reference."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer includes the key information 'one-on-one mentoring and training' and does not contradict the reference.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13126,
+        "completion_tokens": 95,
+        "total_tokens": 13221
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 231,
+        "completion_tokens": 145,
+        "total_tokens": 376
+      },
+      "runtime": {
+        "answer_time": 1.3880109786987305,
+        "judge_time": 2.9382097721099854,
+        "total_time": 4.326220750808716
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0067_99db3a0efcd9",
+      "qa_index": 67,
+      "question": "How does Jon use the clipboard with a notepad attached to it?",
+      "prediction": "Jon uses the clipboard with a notepad to stay organized and motivated, set goals, track his achievements, and find areas to improve.",
+      "reference": "To set goals, track achievements, and find areas for improvement",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer includes all key points from the reference (set goals, track achievements, find areas to improve) without contradiction."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer includes all key points from the reference (set goals, track achievements, find areas to improve) without contradiction.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13128,
+        "completion_tokens": 182,
+        "total_tokens": 13310
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 249,
+        "completion_tokens": 221,
+        "total_tokens": 470
+      },
+      "runtime": {
+        "answer_time": 1.9834251403808594,
+        "judge_time": 3.890812397003174,
+        "total_time": 5.874237537384033
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0068_d0b2b126609b",
+      "qa_index": 68,
+      "question": "What does Jon tell Gina he won't do?",
+      "prediction": "",
+      "reference": "quit",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "The candidate answer is empty, missing the key information 'quit' from the reference."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"The candidate answer is empty, missing the key information 'quit' from the reference.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 256,
+        "total_tokens": 13380
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 207,
+        "completion_tokens": 191,
+        "total_tokens": 398
+      },
+      "runtime": {
+        "answer_time": 2.648329734802246,
+        "judge_time": 4.381125450134277,
+        "total_time": 7.029455184936523
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0069_72b2dc6b1563",
+      "qa_index": 69,
+      "question": "What did Jon take a trip to Rome for?",
+      "prediction": "To clear his mind.",
+      "reference": "To clear his mind",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer matches the reference answer exactly."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer matches the reference answer exactly.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 55,
+        "total_tokens": 13179
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 215,
+        "completion_tokens": 124,
+        "total_tokens": 339
+      },
+      "runtime": {
+        "answer_time": 1.104952096939087,
+        "judge_time": 2.623382329940796,
+        "total_time": 3.728334426879883
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0070_141274aa7f21",
+      "qa_index": 70,
+      "question": "What is Jon working on opening?",
+      "prediction": "Jon is working on opening a dance studio.",
+      "reference": "a dance studio",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer correctly states that Jon is working on opening a dance studio, which matches the reference answer."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer correctly states that Jon is working on opening a dance studio, which matches the reference answer.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13121,
+        "completion_tokens": 73,
+        "total_tokens": 13194
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 215,
+        "completion_tokens": 175,
+        "total_tokens": 390
+      },
+      "runtime": {
+        "answer_time": 1.1572294235229492,
+        "judge_time": 3.3025758266448975,
+        "total_time": 4.459805250167847
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0071_f0eecdb79e45",
+      "qa_index": 71,
+      "question": "How does Gina describe the studio that Jon has opened?",
+      "prediction": "",
+      "reference": "amazing",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "Candidate answer is empty, missing the key description 'amazing'."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"Candidate answer is empty, missing the key description 'amazing'.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13125,
+        "completion_tokens": 256,
+        "total_tokens": 13381
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 209,
+        "completion_tokens": 98,
+        "total_tokens": 307
+      },
+      "runtime": {
+        "answer_time": 2.9641008377075195,
+        "judge_time": 2.2912685871124268,
+        "total_time": 5.255369424819946
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0072_c1538bde76e6",
+      "qa_index": 72,
+      "question": "How does Jon feel about the opening night of his dance studio?",
+      "prediction": "Jon feels excited and ready for the opening night, looking forward to seeing it all come together and savoring the good vibes.",
+      "reference": "excited",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer captures the key information that Jon feels excited."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer captures the key information that Jon feels excited.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13127,
+        "completion_tokens": 183,
+        "total_tokens": 13310
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 237,
+        "completion_tokens": 140,
+        "total_tokens": 377
+      },
+      "runtime": {
+        "answer_time": 1.9349029064178467,
+        "judge_time": 3.109736442565918,
+        "total_time": 5.044639348983765
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0073_074d3cc093d8",
+      "qa_index": 73,
+      "question": "How does Gina describe the feeling that dance brings?",
+      "prediction": "Gina describes dance as a stress reliever that makes worries vanish and allows her to be herself.",
+      "reference": "magical",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "",
+        "reason": "empty judge response"
+      },
+      "judge_raw": "",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 175,
+        "total_tokens": 13299
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 228,
+        "completion_tokens": 256,
+        "total_tokens": 484
+      },
+      "runtime": {
+        "answer_time": 2.113874673843384,
+        "judge_time": 5.5091211795806885,
+        "total_time": 7.622995853424072
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0074_d09159f15302",
+      "qa_index": 74,
+      "question": "What does Jon plan to do at the grand opening of his dance studio?",
+      "prediction": "Jon plans to celebrate and make awesome memories at the grand opening.",
+      "reference": "savor all the good vibes",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate accurately conveys the idea of enjoying positive experiences, aligning with 'savor all the good vibes'."
+      },
+      "judge_raw": "{\"judge_correct\": 1, \"judge_response\": \"CORRECT\", \"reason\": \"The candidate accurately conveys the idea of enjoying positive experiences, aligning with 'savor all the good vibes'.\"}",
+      "token_usage": {
+        "prompt_tokens": 13129,
+        "completion_tokens": 146,
+        "total_tokens": 13275
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 231,
+        "completion_tokens": 225,
+        "total_tokens": 456
+      },
+      "runtime": {
+        "answer_time": 2.1780006885528564,
+        "judge_time": 4.847489356994629,
+        "total_time": 7.025490045547485
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0075_6a72dac3ba2a",
+      "qa_index": 75,
+      "question": "What does Gina say to Jon about the grand opening?",
+      "prediction": "Gina congratulates Jon, says she's pumped for the launch, and tells him she'll be right by his side to make great memories. She also says she can't wait for the grand opening.",
+      "reference": "Let's live it up and make some great memories",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "",
+        "reason": "empty judge response"
+      },
+      "judge_raw": "",
+      "token_usage": {
+        "prompt_tokens": 13125,
+        "completion_tokens": 173,
+        "total_tokens": 13298
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 258,
+        "completion_tokens": 256,
+        "total_tokens": 514
+      },
+      "runtime": {
+        "answer_time": 1.942087173461914,
+        "judge_time": 5.252633810043335,
+        "total_time": 7.194720983505249
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0076_69af0418cf8d",
+      "qa_index": 76,
+      "question": "What is the general sentiment about the upcoming grand opening?",
+      "prediction": "The general sentiment about the upcoming grand opening is positive and excited.",
+      "reference": "excitement",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "Candidate answer expresses excitement, matching the reference."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"Candidate answer expresses excitement, matching the reference.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13125,
+        "completion_tokens": 119,
+        "total_tokens": 13244
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 223,
+        "completion_tokens": 109,
+        "total_tokens": 332
+      },
+      "runtime": {
+        "answer_time": 1.8069071769714355,
+        "judge_time": 2.7026402950286865,
+        "total_time": 4.509547472000122
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0077_97d765652c7c",
+      "qa_index": 77,
+      "question": "What did Gina make a limited edition line of?",
+      "prediction": "Hoodies.",
+      "reference": "Hoodies",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer 'Hoodies.' matches the reference answer 'Hoodies' semantically, providing the same key information."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer 'Hoodies.' matches the reference answer 'Hoodies' semantically, providing the same key information.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13124,
+        "completion_tokens": 83,
+        "total_tokens": 13207
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 213,
+        "completion_tokens": 121,
+        "total_tokens": 334
+      },
+      "runtime": {
+        "answer_time": 1.3491973876953125,
+        "judge_time": 2.853243350982666,
+        "total_time": 4.2024407386779785
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0078_58d6004f5cc6",
+      "qa_index": 78,
+      "question": "According to Gina, what makes Jon a perfect mentor and guide?",
+      "prediction": "According to Gina, Jon is the perfect mentor and guide because he loves what he does and brings joy to others.",
+      "reference": "His positivity and determination",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG",
+        "reason": "The candidate answer mentions loving what he does and bringing joy, while the reference states positivity and determination. Key information (determination) is missing, and the reasons do not match."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 0,\n  \"judge_response\": \"WRONG\",\n  \"reason\": \"The candidate answer mentions loving what he does and bringing joy, while the reference states positivity and determination. Key information (determination) is missing, and the reasons do not match.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13127,
+        "completion_tokens": 104,
+        "total_tokens": 13231
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 236,
+        "completion_tokens": 174,
+        "total_tokens": 410
+      },
+      "runtime": {
+        "answer_time": 1.3715324401855469,
+        "judge_time": 4.003394365310669,
+        "total_time": 5.374926805496216
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0080_e935985fd6aa",
+      "qa_index": 80,
+      "question": "What plans does Jon have after receiving advice at the networking event?",
+      "prediction": "Based on the transcript, after the networking event, Jon plans to spruce up his business plan, tweak his pitch to investors, and work on an online platform to showcase the dance studio.",
+      "reference": "Sprucing up his business plan, tweaking his pitch to investors, and working on an online platform.",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "fallback keyword parse"
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer contains the same three key plans as the reference",
+      "token_usage": {
+        "prompt_tokens": 13127,
+        "completion_tokens": 113,
+        "total_tokens": 13240
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 268,
+        "completion_tokens": 256,
+        "total_tokens": 524
+      },
+      "runtime": {
+        "answer_time": 1.41159987449646,
+        "judge_time": 5.0974767208099365,
+        "total_time": 6.5090765953063965
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    },
+    {
+      "question_id": "conv-30_q0081_61e7b0999448",
+      "qa_index": 81,
+      "question": "What offer does Gina make to Jon regarding social media?",
+      "prediction": "Gina offers to help Jon by making content and managing his social media accounts.",
+      "reference": "Helping with making content and managing his social media accounts.",
+      "category": 4,
+      "retrieved_count": 0,
+      "speaker_distribution": {
+        "raw_context_direct": 1
+      },
+      "retrieval_time": 0.0,
+      "raw_context_chars": 53913,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT",
+        "reason": "The candidate answer correctly states that Gina offers to help Jon with making content and managing his social media accounts, matching the reference answer's key information."
+      },
+      "judge_raw": "{\n  \"judge_correct\": 1,\n  \"judge_response\": \"CORRECT\",\n  \"reason\": \"The candidate answer correctly states that Gina offers to help Jon with making content and managing his social media accounts, matching the reference answer's key information.\"\n}",
+      "token_usage": {
+        "prompt_tokens": 13125,
+        "completion_tokens": 104,
+        "total_tokens": 13229
+      },
+      "judge_token_usage": {
+        "prompt_tokens": 234,
+        "completion_tokens": 201,
+        "total_tokens": 435
+      },
+      "runtime": {
+        "answer_time": 1.5361270904541016,
+        "judge_time": 3.923227310180664,
+        "total_time": 5.459354400634766
+      },
+      "mode": "raw_context_direct",
+      "answer_model": "deepseek-v4-flash",
+      "judge_model": "deepseek-v4-pro",
+      "answer_error": null
+    }
+  ],
+  "token_stats": {
+    "total_prompt_tokens": 1063097,
+    "total_completion_tokens": 11644,
+    "total_tokens": 1074741,
+    "answer_api_calls": 81,
+    "judge_prompt_tokens": 18260,
+    "judge_completion_tokens": 14110,
+    "judge_total_tokens": 32370,
+    "judge_api_calls": 81
+  }
+}

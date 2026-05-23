@@ -1,0 +1,4180 @@
+{
+  "sample_id": "conv-42",
+  "results": [
+    {
+      "question": "Is it likely that Nate has friends besides Joanna?",
+      "prediction": "",
+      "reference": "Yesteammates on hisvideo game team.",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 32,
+        "Nate": 28
+      },
+      "retrieval_time": 0.04413414001464844,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1994,
+        "completion_tokens": 58,
+        "total_tokens": 2052
+      }
+    },
+    {
+      "question": "What kind of interests do Joanna and Nate share?",
+      "prediction": "Movies and hiking",
+      "reference": "Watching movies, making desserts",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 28,
+        "Nate": 32
+      },
+      "retrieval_time": 0.04498887062072754,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2044,
+        "completion_tokens": 366,
+        "total_tokens": 2410
+      }
+    },
+    {
+      "question": "When did Joanna first watch \"Eternal Sunshine of the Spotless Mind?",
+      "prediction": "About 2019",
+      "reference": "2019",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 60
+      },
+      "retrieval_time": 0.048689842224121094,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2182,
+        "completion_tokens": 664,
+        "total_tokens": 2846
+      }
+    },
+    {
+      "question": "When did Nate win his first video game tournament?",
+      "prediction": "January 2022",
+      "reference": "the week before 21Janury, 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 52,
+        "Joanna": 8
+      },
+      "retrieval_time": 0.04255557060241699,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2349,
+        "completion_tokens": 270,
+        "total_tokens": 2619
+      }
+    },
+    {
+      "question": "What pets wouldn't cause any discomfort to Joanna?",
+      "prediction": "No pets due to allergies.",
+      "reference": "Hairless cats or pigs,since they don't have fur, which is one of the main causes of Joanna's allergy.",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 56,
+        "Nate": 4
+      },
+      "retrieval_time": 0.04195809364318848,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2066,
+        "completion_tokens": 752,
+        "total_tokens": 2818
+      }
+    },
+    {
+      "question": "What are Joanna's hobbies?",
+      "prediction": "Writing, reading, movies, nature.",
+      "reference": "Writing, watchingmovies, exploringnature, hanging withfriends.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 60
+      },
+      "retrieval_time": 0.042762041091918945,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2044,
+        "completion_tokens": 62,
+        "total_tokens": 2106
+      }
+    },
+    {
+      "question": "How long has Nate had his first two turtles?",
+      "prediction": "3 years",
+      "reference": "three years",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 50,
+        "Joanna": 10
+      },
+      "retrieval_time": 0.04796409606933594,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2500,
+        "completion_tokens": 1238,
+        "total_tokens": 3738
+      }
+    },
+    {
+      "question": "When did Joanna finish her first screenplay?",
+      "prediction": "21 January 2022",
+      "reference": "The Friday before 23January, 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 60
+      },
+      "retrieval_time": 0.04538917541503906,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2372,
+        "completion_tokens": 62,
+        "total_tokens": 2434
+      }
+    },
+    {
+      "question": "When did Nate get his first two turtles?",
+      "prediction": "January 2019",
+      "reference": "2019",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 51,
+        "Joanna": 9
+      },
+      "retrieval_time": 0.0426328182220459,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2504,
+        "completion_tokens": 556,
+        "total_tokens": 3060
+      }
+    },
+    {
+      "question": "What major achievement did Joanna accomplish in January 2022?",
+      "prediction": "Finished first full screenplay.",
+      "reference": "finished her screenplay and printed it",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.042464494705200195,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2025,
+        "completion_tokens": 63,
+        "total_tokens": 2088
+      }
+    },
+    {
+      "question": "What emotions is Joanna feeling about  the screenplay she submitted?",
+      "prediction": "Relief, excitement, and worry",
+      "reference": "Relief, excitement,worry, hope,anxiety.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 56,
+        "Nate": 4
+      },
+      "retrieval_time": 0.045287132263183594,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2252,
+        "completion_tokens": 462,
+        "total_tokens": 2714
+      }
+    },
+    {
+      "question": "What is Joanna allergic to?",
+      "prediction": "Animals and dairy.",
+      "reference": "Most reptiles,animals with fur,cockroaches, dairy",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 57,
+        "Nate": 3
+      },
+      "retrieval_time": 0.042734384536743164,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2005,
+        "completion_tokens": 259,
+        "total_tokens": 2264
+      }
+    },
+    {
+      "question": "What underlying condition might Joanna have based on her allergies?",
+      "prediction": "lactose intolerant",
+      "reference": "asthma",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 57,
+        "Nate": 3
+      },
+      "retrieval_time": 0.04221391677856445,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1967,
+        "completion_tokens": 415,
+        "total_tokens": 2382
+      }
+    },
+    {
+      "question": "When did Joanna have an audition for a writing gig?",
+      "prediction": "23 March 2022.",
+      "reference": "23 March, 2022.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 60
+      },
+      "retrieval_time": 0.042588233947753906,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2147,
+        "completion_tokens": 201,
+        "total_tokens": 2348
+      }
+    },
+    {
+      "question": "What nickname does Nate use for Joanna?",
+      "prediction": "No nickname found.",
+      "reference": "Jo",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 32,
+        "Nate": 28
+      },
+      "retrieval_time": 0.050177812576293945,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1878,
+        "completion_tokens": 81,
+        "total_tokens": 1959
+      }
+    },
+    {
+      "question": "When did Nate get purple hair?",
+      "prediction": "April 15, 2022",
+      "reference": "The week before 15April, 2022.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 55,
+        "Joanna": 5
+      },
+      "retrieval_time": 0.04398369789123535,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2152,
+        "completion_tokens": 322,
+        "total_tokens": 2474
+      }
+    },
+    {
+      "question": "What physical transformation did Nate undergo in April 2022?",
+      "prediction": "Nate got a new hair color.",
+      "reference": "dyed his hair purple",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 53,
+        "Joanna": 7
+      },
+      "retrieval_time": 0.04522991180419922,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2129,
+        "completion_tokens": 70,
+        "total_tokens": 2199
+      }
+    },
+    {
+      "question": "What movie did Joanna watch on 1 May, 2022?",
+      "prediction": "Lord of the Rings Trilogy",
+      "reference": "Lord of the Rings",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 57,
+        "Nate": 3
+      },
+      "retrieval_time": 0.044332027435302734,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2289,
+        "completion_tokens": 94,
+        "total_tokens": 2383
+      }
+    },
+    {
+      "question": "Which outdoor spot did Joanna visit in May?",
+      "prediction": "Whispering Falls",
+      "reference": "Whispering Falls waterfall",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.043824195861816406,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2019,
+        "completion_tokens": 108,
+        "total_tokens": 2127
+      }
+    },
+    {
+      "question": "How many times has Joanna found new hiking trails?",
+      "prediction": "Two times",
+      "reference": "twice",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 46,
+        "Nate": 14
+      },
+      "retrieval_time": 0.0427095890045166,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2121,
+        "completion_tokens": 136,
+        "total_tokens": 2257
+      }
+    },
+    {
+      "question": "When did Nate adopt Max?",
+      "prediction": "",
+      "reference": "May 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 46,
+        "Joanna": 14
+      },
+      "retrieval_time": 0.04250049591064453,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2044,
+        "completion_tokens": 81,
+        "total_tokens": 2125
+      }
+    },
+    {
+      "question": "Who was the new addition to Nate's family in May 2022?",
+      "prediction": "A dog named Max.",
+      "reference": "Max",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 49,
+        "Joanna": 11
+      },
+      "retrieval_time": 0.042693376541137695,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2233,
+        "completion_tokens": 86,
+        "total_tokens": 2319
+      }
+    },
+    {
+      "question": "When did Joanna start writing her third screenplay?",
+      "prediction": "20 May 2022",
+      "reference": "May 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 59,
+        "Nate": 1
+      },
+      "retrieval_time": 0.04247140884399414,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2388,
+        "completion_tokens": 3137,
+        "total_tokens": 5525
+      }
+    },
+    {
+      "question": "Which of Joanna's screenplay were rejected from production companies?",
+      "prediction": "First and second screenplays.",
+      "reference": "first screenplay on drama and romance, third screenplay on loss identity and connection",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 57,
+        "Nate": 3
+      },
+      "retrieval_time": 0.062068939208984375,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2392,
+        "completion_tokens": 504,
+        "total_tokens": 2896
+      }
+    },
+    {
+      "question": "When is Nate hosting a gaming party?",
+      "prediction": "17-19 June 2022",
+      "reference": "The weekend after 3June, 2022.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 47,
+        "Joanna": 13
+      },
+      "retrieval_time": 0.04593062400817871,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2371,
+        "completion_tokens": 438,
+        "total_tokens": 2809
+      }
+    },
+    {
+      "question": "When did Joanna hike with her buddies?",
+      "prediction": "No record of that.",
+      "reference": "The weekend after 3June, 2022.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 54,
+        "Nate": 6
+      },
+      "retrieval_time": 0.06248760223388672,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1952,
+        "completion_tokens": 213,
+        "total_tokens": 2165
+      }
+    },
+    {
+      "question": "When did Nate win his third tourney?",
+      "prediction": "Late May 2022.",
+      "reference": "The week before 3June, 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 47,
+        "Joanna": 13
+      },
+      "retrieval_time": 0.04582667350769043,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2205,
+        "completion_tokens": 681,
+        "total_tokens": 2886
+      }
+    },
+    {
+      "question": "What places has Joanna submitted her work to?",
+      "prediction": "Film contest, film festival",
+      "reference": "film contest, film festival.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.043126821517944336,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2081,
+        "completion_tokens": 144,
+        "total_tokens": 2225
+      }
+    },
+    {
+      "question": "When did Nate make vegan icecream and share it with a vegan diet group?",
+      "prediction": "June 17, 2022",
+      "reference": "The Friday before 24June, 2022.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 46,
+        "Joanna": 14
+      },
+      "retrieval_time": 0.04225587844848633,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2343,
+        "completion_tokens": 134,
+        "total_tokens": 2477
+      }
+    },
+    {
+      "question": "When is Joanna going to make Nate's ice cream for her family?",
+      "prediction": "June 25-26, 2022",
+      "reference": "The weekend of 24June, 2022.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 28,
+        "Joanna": 32
+      },
+      "retrieval_time": 0.04562568664550781,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2139,
+        "completion_tokens": 317,
+        "total_tokens": 2456
+      }
+    },
+    {
+      "question": "What kind of writings does Joanna do?",
+      "prediction": "Screenplays, books, and stories.",
+      "reference": "Screenplays,books, online blog posts, journal",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.044426679611206055,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2116,
+        "completion_tokens": 401,
+        "total_tokens": 2517
+      }
+    },
+    {
+      "question": "When did Nate win his fourth video game tournament?",
+      "prediction": "8 July 2022",
+      "reference": "The Friday before 10July, 2022.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 51,
+        "Joanna": 9
+      },
+      "retrieval_time": 0.061141014099121094,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2342,
+        "completion_tokens": 185,
+        "total_tokens": 2527
+      }
+    },
+    {
+      "question": "Where did Joanna travel to in July 2022?",
+      "prediction": "Not mentioned in memories.",
+      "reference": "Woodhaven",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 56,
+        "Nate": 4
+      },
+      "retrieval_time": 0.04414987564086914,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2166,
+        "completion_tokens": 398,
+        "total_tokens": 2564
+      }
+    },
+    {
+      "question": "When did someone write Joanna a touching letter?",
+      "prediction": "In childhood.",
+      "reference": "The week before 14August, 2022.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 59,
+        "Nate": 1
+      },
+      "retrieval_time": 0.04400825500488281,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2196,
+        "completion_tokens": 1021,
+        "total_tokens": 3217
+      }
+    },
+    {
+      "question": "What book recommendations has Joanna given to Nate?",
+      "prediction": "A great book series.",
+      "reference": "\"Little Women\",'A Court of Thorns andRoses'.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 33,
+        "Joanna": 27
+      },
+      "retrieval_time": 0.06239724159240723,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2172,
+        "completion_tokens": 710,
+        "total_tokens": 2882
+      }
+    },
+    {
+      "question": "When did Nate take time off to chill with his pets?",
+      "prediction": "27-28 August 2022",
+      "reference": "The weekend of 22August, 2022.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 58,
+        "Joanna": 2
+      },
+      "retrieval_time": 0.044243812561035156,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2259,
+        "completion_tokens": 363,
+        "total_tokens": 2622
+      }
+    },
+    {
+      "question": "When did Joanna share her book with her writers group?",
+      "prediction": "Week before 22 Aug 2022",
+      "reference": "The week before 22August, 2022.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.0641026496887207,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2288,
+        "completion_tokens": 294,
+        "total_tokens": 2582
+      }
+    },
+    {
+      "question": "When did Nate win an international tournament?",
+      "prediction": "21 August 2022",
+      "reference": "21 August, 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 49,
+        "Joanna": 11
+      },
+      "retrieval_time": 0.052858829498291016,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2252,
+        "completion_tokens": 122,
+        "total_tokens": 2374
+      }
+    },
+    {
+      "question": "When did Joanna make a desert with almond milk?",
+      "prediction": "September 9, 2022",
+      "reference": "The Friday before 14September, 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 53,
+        "Nate": 7
+      },
+      "retrieval_time": 0.0440671443939209,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2207,
+        "completion_tokens": 135,
+        "total_tokens": 2342
+      }
+    },
+    {
+      "question": "When did Nate attend a cooking show?",
+      "prediction": "September 12, 2022",
+      "reference": "The Monday before 14September, 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 48,
+        "Joanna": 12
+      },
+      "retrieval_time": 0.04526114463806152,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2166,
+        "completion_tokens": 310,
+        "total_tokens": 2476
+      }
+    },
+    {
+      "question": "When did Joanna's laptop crash?",
+      "prediction": "week before 14 Sep 2022",
+      "reference": "The week before 14September, 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.05379819869995117,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2136,
+        "completion_tokens": 251,
+        "total_tokens": 2387
+      }
+    },
+    {
+      "question": "When did Joanna make a chocolate tart with raspberries?",
+      "prediction": "5 October 2022",
+      "reference": "5 October, 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 48,
+        "Nate": 12
+      },
+      "retrieval_time": 0.04485511779785156,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2324,
+        "completion_tokens": 547,
+        "total_tokens": 2871
+      }
+    },
+    {
+      "question": "What movies have both Joanna and Nate seen?",
+      "prediction": "No common movies seen.",
+      "reference": "\"Little Women\", \"Lord of the Rings\"",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 30,
+        "Nate": 30
+      },
+      "retrieval_time": 0.04395318031311035,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2169,
+        "completion_tokens": 480,
+        "total_tokens": 2649
+      }
+    },
+    {
+      "question": "How long did it take for Joanna to finish writing her book?",
+      "prediction": "About three months",
+      "reference": "four months",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.043575286865234375,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2303,
+        "completion_tokens": 204,
+        "total_tokens": 2507
+      }
+    },
+    {
+      "question": "When did Nate win a lot of money in a video game tournament?",
+      "prediction": "September 2022",
+      "reference": "September 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 51,
+        "Joanna": 9
+      },
+      "retrieval_time": 0.04563570022583008,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2301,
+        "completion_tokens": 608,
+        "total_tokens": 2909
+      }
+    },
+    {
+      "question": "When did Joanna finish up the writing for her book?",
+      "prediction": "September 2022",
+      "reference": "The week before 6October, 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 59,
+        "Nate": 1
+      },
+      "retrieval_time": 0.042777299880981445,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2208,
+        "completion_tokens": 257,
+        "total_tokens": 2465
+      }
+    },
+    {
+      "question": "What board games has Nate played?",
+      "prediction": "Catan",
+      "reference": "Chess, Catan.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 55,
+        "Joanna": 5
+      },
+      "retrieval_time": 0.046445608139038086,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2403,
+        "completion_tokens": 84,
+        "total_tokens": 2487
+      }
+    },
+    {
+      "question": "What places has Nate met new people?",
+      "prediction": "Convention, tournaments, walk.",
+      "reference": "A tournament and agaming convention.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 51,
+        "Joanna": 9
+      },
+      "retrieval_time": 0.06042647361755371,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2189,
+        "completion_tokens": 283,
+        "total_tokens": 2472
+      }
+    },
+    {
+      "question": "When did Nate go to a convention and meet new people?",
+      "prediction": "07 October 2022",
+      "reference": "The Friday before 9October, 2022.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 54,
+        "Joanna": 6
+      },
+      "retrieval_time": 0.0476686954498291,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2185,
+        "completion_tokens": 93,
+        "total_tokens": 2278
+      }
+    },
+    {
+      "question": "How many times has Joanna's scripts been rejected?",
+      "prediction": "Two rejections.",
+      "reference": "Twice",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 57,
+        "Nate": 3
+      },
+      "retrieval_time": 0.046038150787353516,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2287,
+        "completion_tokens": 141,
+        "total_tokens": 2428
+      }
+    },
+    {
+      "question": "What is something Nate gave to Joanna that brings her a lot of joy?",
+      "prediction": "A stuffed animal.",
+      "reference": "stuffed toy pup",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 32,
+        "Joanna": 28
+      },
+      "retrieval_time": 0.04646921157836914,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2027,
+        "completion_tokens": 127,
+        "total_tokens": 2154
+      }
+    },
+    {
+      "question": "When did Nate get Tilly for Joanna?",
+      "prediction": "Not mentioned",
+      "reference": "25 May, 2022",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 29,
+        "Joanna": 31
+      },
+      "retrieval_time": 0.04900670051574707,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1936,
+        "completion_tokens": 164,
+        "total_tokens": 2100
+      }
+    },
+    {
+      "question": "How many of Joanna's writing have made it to the big screen?",
+      "prediction": "One",
+      "reference": "two",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 59,
+        "Nate": 1
+      },
+      "retrieval_time": 0.0495150089263916,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2332,
+        "completion_tokens": 142,
+        "total_tokens": 2474
+      }
+    },
+    {
+      "question": "How many times has Nate taken his turtles on a walk?",
+      "prediction": "Once",
+      "reference": "Twice.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 54,
+        "Joanna": 6
+      },
+      "retrieval_time": 0.04611063003540039,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2365,
+        "completion_tokens": 611,
+        "total_tokens": 2976
+      }
+    },
+    {
+      "question": "When was Joanna's second movie script shown on the big screens?",
+      "prediction": "23 October 2022",
+      "reference": "The Sunday before 25October, 2022.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 55,
+        "Nate": 5
+      },
+      "retrieval_time": 0.054993629455566406,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2487,
+        "completion_tokens": 1565,
+        "total_tokens": 4052
+      }
+    },
+    {
+      "question": "What is Joanna inspired by?",
+      "prediction": "Personal experiences with self-discovery.",
+      "reference": "Personal experiences,her own journey ofself discovery, Nate,nature, validation,stories about findingcourage and takingrisks, people she knows, stuff she sees, imagination",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 60
+      },
+      "retrieval_time": 0.0588681697845459,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2065,
+        "completion_tokens": 562,
+        "total_tokens": 2627
+      }
+    },
+    {
+      "question": "What animal do both Nate and Joanna like?",
+      "prediction": "Turtles",
+      "reference": "Turtles.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 26,
+        "Joanna": 34
+      },
+      "retrieval_time": 0.04539299011230469,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2055,
+        "completion_tokens": 497,
+        "total_tokens": 2552
+      }
+    },
+    {
+      "question": "When did Joanna plan to go over to Nate's and share recipes?",
+      "prediction": "5 November 2022.",
+      "reference": "5 November, 2022.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 29,
+        "Joanna": 31
+      },
+      "retrieval_time": 0.044373273849487305,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2137,
+        "completion_tokens": 255,
+        "total_tokens": 2392
+      }
+    },
+    {
+      "question": "What things has Nate reccomended to Joanna?",
+      "prediction": "A series",
+      "reference": "A pet,\"The Lord of the Rings\" movies,a dragon book series,coconut flavoring,\"Project Hail Mary\" book,Xenoblade Chronicles, dairy-free margarine, coconut oil",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 29,
+        "Joanna": 31
+      },
+      "retrieval_time": 0.05228590965270996,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1958,
+        "completion_tokens": 297,
+        "total_tokens": 2255
+      }
+    },
+    {
+      "question": "What does Joanna do to remember happy memories?",
+      "prediction": "She writes down favorite memories.",
+      "reference": "Hangs them on a corkboard, writes themin a notebook.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.04464364051818848,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2078,
+        "completion_tokens": 85,
+        "total_tokens": 2163
+      }
+    },
+    {
+      "question": "What Console does Nate own?",
+      "prediction": "No console specified.",
+      "reference": "A Nintendo Switch; since the game \"Xenoblade 2\" is made for this console.",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 58,
+        "Joanna": 2
+      },
+      "retrieval_time": 0.04667925834655762,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2406,
+        "completion_tokens": 784,
+        "total_tokens": 3190
+      }
+    },
+    {
+      "question": "What mediums does Nate use to play games?",
+      "prediction": "Video games and board games",
+      "reference": "Gamecube, PC,Playstation.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 53,
+        "Joanna": 7
+      },
+      "retrieval_time": 0.04493594169616699,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2402,
+        "completion_tokens": 147,
+        "total_tokens": 2549
+      }
+    },
+    {
+      "question": "How many letters has Joanna recieved?",
+      "prediction": "Two letters.",
+      "reference": "Two",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 59,
+        "Nate": 1
+      },
+      "retrieval_time": 0.04836440086364746,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2001,
+        "completion_tokens": 274,
+        "total_tokens": 2275
+      }
+    },
+    {
+      "question": "What video games does Nate play?",
+      "prediction": "Xenoblade, Cyberpunk, Street Fighter, CS:GO",
+      "reference": "Valorant, Counter Strike:Global Offensive,Xenoblade Chronicles, StreetFighter, Cyberpunk 2077",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 53,
+        "Joanna": 7
+      },
+      "retrieval_time": 0.04571866989135742,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2457,
+        "completion_tokens": 334,
+        "total_tokens": 2791
+      }
+    },
+    {
+      "question": "When did Nate win a big Valorant tourney?",
+      "prediction": "5 November 2022",
+      "reference": "The Saturday before 7November, 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 49,
+        "Joanna": 11
+      },
+      "retrieval_time": 0.04496574401855469,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2141,
+        "completion_tokens": 154,
+        "total_tokens": 2295
+      }
+    },
+    {
+      "question": "Which torunament did Nate win in the beginning of November 2022?",
+      "prediction": "",
+      "reference": "Valorant",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 49,
+        "Joanna": 11
+      },
+      "retrieval_time": 0.04748034477233887,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2234,
+        "completion_tokens": 71,
+        "total_tokens": 2305
+      }
+    },
+    {
+      "question": "What alternative career might Nate consider after gaming?",
+      "prediction": "Writing.",
+      "reference": "an animalkeeper at a localzoo and workingwith turtles; as heknows a great dealabout turtles andhow to care for them,and he enjoys it.",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 8,
+        "Nate": 52
+      },
+      "retrieval_time": 0.04488825798034668,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2386,
+        "completion_tokens": 83,
+        "total_tokens": 2469
+      }
+    },
+    {
+      "question": "What pets does Nate have?",
+      "prediction": "Dog, turtles, and fish.",
+      "reference": "A dog and threeturtles.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 52,
+        "Joanna": 8
+      },
+      "retrieval_time": 0.04767012596130371,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2378,
+        "completion_tokens": 124,
+        "total_tokens": 2502
+      }
+    },
+    {
+      "question": "How many hikes has Joanna been on?",
+      "prediction": "",
+      "reference": "Four",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 50,
+        "Nate": 10
+      },
+      "retrieval_time": 0.05914497375488281,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2048,
+        "completion_tokens": 670,
+        "total_tokens": 2718
+      }
+    },
+    {
+      "question": "How many turtles does Nate have?",
+      "prediction": "3 turtles",
+      "reference": "Three",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 50,
+        "Joanna": 10
+      },
+      "retrieval_time": 0.05486321449279785,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2450,
+        "completion_tokens": 110,
+        "total_tokens": 2560
+      }
+    },
+    {
+      "question": "What activities does Nate do with his turtles?",
+      "prediction": "Walks, baths, kitchen, beach.",
+      "reference": "takes them onwalks, holds them,feeds themstrawberries, givesthem baths.",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 53,
+        "Joanna": 7
+      },
+      "retrieval_time": 0.04803180694580078,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2394,
+        "completion_tokens": 376,
+        "total_tokens": 2770
+      }
+    },
+    {
+      "question": "What do both Joanna and Nate appreciate the beauty of?",
+      "prediction": "nature",
+      "reference": "Nature",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 35,
+        "Nate": 25
+      },
+      "retrieval_time": 0.04530978202819824,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2024,
+        "completion_tokens": 1654,
+        "total_tokens": 3678
+      }
+    },
+    {
+      "question": "When did Joanna plan on going to Nate's to watch him play with his turtles?",
+      "prediction": "10 November 2022",
+      "reference": "10 November, 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 34,
+        "Nate": 26
+      },
+      "retrieval_time": 0.06098341941833496,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2171,
+        "completion_tokens": 155,
+        "total_tokens": 2326
+      }
+    },
+    {
+      "question": "What state did Joanna visit in summer 2021?",
+      "prediction": "Not mentioned.",
+      "reference": "Indiana",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 55,
+        "Nate": 5
+      },
+      "retrieval_time": 0.0492396354675293,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1945,
+        "completion_tokens": 126,
+        "total_tokens": 2071
+      }
+    },
+    {
+      "question": "What recommendations has Nate received from Joanna?",
+      "prediction": "No recommendations.",
+      "reference": "\"Eternal Sunshine of the Spotless Mind\" movie, \"A Court of Thorns and Roses\" book, pointers for making living room comfy, starting a cork board for memories, \"Little Women\" movie",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 28,
+        "Joanna": 32
+      },
+      "retrieval_time": 0.04526114463806152,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1975,
+        "completion_tokens": 268,
+        "total_tokens": 2243
+      }
+    },
+    {
+      "question": "What are Nate's favorite desserts?",
+      "prediction": "Coconut ice cream and chocolate mousse.",
+      "reference": "coconut milk icecream, dairy-free chocolate cake with berries, chocolate and mixed-berry icecream, dairy-free chocolate mousse",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 46,
+        "Joanna": 14
+      },
+      "retrieval_time": 0.04494428634643555,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2231,
+        "completion_tokens": 545,
+        "total_tokens": 2776
+      }
+    },
+    {
+      "question": "How has Nate tried to disburse his vegan ice-cream recipes?",
+      "prediction": "Offered recipes and taught.",
+      "reference": "teaching others, cooking show",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 47,
+        "Joanna": 13
+      },
+      "retrieval_time": 0.05129814147949219,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2292,
+        "completion_tokens": 249,
+        "total_tokens": 2541
+      }
+    },
+    {
+      "question": "When did Nate win his second tournament?",
+      "prediction": "Late April 2022",
+      "reference": "The week before 2 May, 2022.",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 49,
+        "Joanna": 11
+      },
+      "retrieval_time": 0.0460057258605957,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2250,
+        "completion_tokens": 315,
+        "total_tokens": 2565
+      }
+    },
+    {
+      "question": "How many video game tournaments has Nate participated in?",
+      "prediction": "11",
+      "reference": "nine",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 51,
+        "Joanna": 9
+      },
+      "retrieval_time": 0.048096418380737305,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2372,
+        "completion_tokens": 2645,
+        "total_tokens": 5017
+      }
+    },
+    {
+      "question": "How many screenplays has Joanna written?",
+      "prediction": "5",
+      "reference": "three",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 57,
+        "Nate": 3
+      },
+      "retrieval_time": 0.06112360954284668,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2317,
+        "completion_tokens": 1920,
+        "total_tokens": 4237
+      }
+    },
+    {
+      "question": "How many tournaments has Nate won?",
+      "prediction": "7",
+      "reference": "seven",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 50,
+        "Joanna": 10
+      },
+      "retrieval_time": 0.0603032112121582,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2226,
+        "completion_tokens": 1349,
+        "total_tokens": 3575
+      }
+    },
+    {
+      "question": "What recipes has Joanna made?",
+      "prediction": "Chocolate cake, raspberry tart",
+      "reference": "dairy free vanilla cake with strawberry filling and coconut cream frosting, parfait, strawberry chocolate cake, chocolate coconut cupcakes, chocolate raspberry tart, chocolate cake with raspberries, blueberry cheesecake bars",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 53,
+        "Nate": 7
+      },
+      "retrieval_time": 0.06324195861816406,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2038,
+        "completion_tokens": 1547,
+        "total_tokens": 3585
+      }
+    },
+    {
+      "question": "What recipes has Nate made?",
+      "prediction": "Dairy-free desserts and ice creams.",
+      "reference": "coconut milk icecream, chocolate and vanilla swirl",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 47,
+        "Joanna": 13
+      },
+      "retrieval_time": 0.0596776008605957,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2276,
+        "completion_tokens": 314,
+        "total_tokens": 2590
+      }
+    },
+    {
+      "question": "What are the skills that Nate has helped others learn?",
+      "prediction": "Gaming tips and dairy-free desserts.",
+      "reference": "coconut milk ice cream recipe, reset high scores, tips to improve gaming skills",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 53,
+        "Joanna": 7
+      },
+      "retrieval_time": 0.04842805862426758,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2100,
+        "completion_tokens": 474,
+        "total_tokens": 2574
+      }
+    },
+    {
+      "question": "Was the first half of September 2022 a good month career-wise for Nate and Joanna? Answer yes or no.",
+      "prediction": "No",
+      "reference": "No; because both of them faced setbacks in their career",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 31,
+        "Joanna": 29
+      },
+      "retrieval_time": 0.05788064002990723,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2186,
+        "completion_tokens": 401,
+        "total_tokens": 2587
+      }
+    },
+    {
+      "question": "What kind of job is Joanna beginning to preform the duties of because of her movie scripts?",
+      "prediction": "Screenwriter",
+      "reference": "filmmaker.",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 59,
+        "Nate": 1
+      },
+      "retrieval_time": 0.04969453811645508,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2303,
+        "completion_tokens": 295,
+        "total_tokens": 2598
+      }
+    },
+    {
+      "question": "When did Nate take his turtles to the beach?",
+      "prediction": "10 November 2022",
+      "reference": "10 November, 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 53,
+        "Joanna": 7
+      },
+      "retrieval_time": 0.04580044746398926,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2398,
+        "completion_tokens": 76,
+        "total_tokens": 2474
+      }
+    },
+    {
+      "question": "What state did Nate visit?",
+      "prediction": "Florida",
+      "reference": "Florida",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 56,
+        "Joanna": 4
+      },
+      "retrieval_time": 0.04568171501159668,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2068,
+        "completion_tokens": 163,
+        "total_tokens": 2231
+      }
+    },
+    {
+      "question": "What is one of Joanna's favorite movies?",
+      "prediction": "The recommended romantic drama",
+      "reference": "\"Eternal Sunshineof the Spotless Mind\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 60
+      },
+      "retrieval_time": 0.04642343521118164,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2193,
+        "completion_tokens": 830,
+        "total_tokens": 3023
+      }
+    },
+    {
+      "question": "What color did Nate choose for his hair?",
+      "prediction": "Purple",
+      "reference": "purple",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 54,
+        "Joanna": 6
+      },
+      "retrieval_time": 0.05060148239135742,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 1990,
+        "completion_tokens": 87,
+        "total_tokens": 2077
+      }
+    },
+    {
+      "question": "What is Nate's favorite movie trilogy?",
+      "prediction": "Lord of the Rings",
+      "reference": "Lord of the Rings",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 49,
+        "Joanna": 11
+      },
+      "retrieval_time": 0.04885220527648926,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2326,
+        "completion_tokens": 86,
+        "total_tokens": 2412
+      }
+    },
+    {
+      "question": "What is Nate's favorite book series about?",
+      "prediction": "Adventures, magic, and battles.",
+      "reference": "dragons",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 52,
+        "Joanna": 8
+      },
+      "retrieval_time": 0.04451704025268555,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2336,
+        "completion_tokens": 152,
+        "total_tokens": 2488
+      }
+    },
+    {
+      "question": "What kind of lighting does Nate's gaming room have?",
+      "prediction": "Not mentioned in memories.",
+      "reference": "red and purple lighting",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 7,
+        "Nate": 53
+      },
+      "retrieval_time": 0.044280290603637695,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": ""
+      },
+      "token_usage": {
+        "prompt_tokens": 2473,
+        "completion_tokens": 165,
+        "total_tokens": 2638
+      }
+    },
+    {
+      "question": "What game was the second tournament that Nate won based on?",
+      "prediction": "Street Fighter",
+      "reference": "Street Fighter",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 48,
+        "Joanna": 12
+      },
+      "retrieval_time": 0.050804853439331055,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2266,
+        "completion_tokens": 368,
+        "total_tokens": 2634
+      }
+    },
+    {
+      "question": "What is Joanna's third screenplay about?",
+      "prediction": "Loss, identity, and connection.",
+      "reference": "loss, identity, and connection",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 54,
+        "Nate": 6
+      },
+      "retrieval_time": 0.0444941520690918,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2377,
+        "completion_tokens": 79,
+        "total_tokens": 2456
+      }
+    },
+    {
+      "question": "What is Nate's favorite video game?",
+      "prediction": "Xenoblade Chronicles.",
+      "reference": "Xenoblade Chronicles",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 50,
+        "Joanna": 10
+      },
+      "retrieval_time": 0.04351043701171875,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2444,
+        "completion_tokens": 464,
+        "total_tokens": 2908
+      }
+    },
+    {
+      "question": "What type of movies does Nate enjoy watching the most?",
+      "prediction": "",
+      "reference": "action and sci-fi",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 48,
+        "Joanna": 12
+      },
+      "retrieval_time": 0.047673940658569336,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2232,
+        "completion_tokens": 188,
+        "total_tokens": 2420
+      }
+    },
+    {
+      "question": "What did Joanna just finish last Friday on 23 January, 2022?",
+      "prediction": "Her first full screenplay.",
+      "reference": "screenplay",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 54,
+        "Nate": 6
+      },
+      "retrieval_time": 0.0475614070892334,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2163,
+        "completion_tokens": 88,
+        "total_tokens": 2251
+      }
+    },
+    {
+      "question": "What genre is Joanna's first screenplay?",
+      "prediction": "Drama and romance",
+      "reference": "drama and romance",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 56,
+        "Nate": 4
+      },
+      "retrieval_time": 0.05353403091430664,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2404,
+        "completion_tokens": 74,
+        "total_tokens": 2478
+      }
+    },
+    {
+      "question": "What are Joanna's plans for her finished screenplay in January 2022?",
+      "prediction": "Submit to film festivals.",
+      "reference": "submit it to film festivals and get producers and directors to check it out",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 54,
+        "Nate": 6
+      },
+      "retrieval_time": 0.04820132255554199,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2395,
+        "completion_tokens": 86,
+        "total_tokens": 2481
+      }
+    },
+    {
+      "question": "For how long has Nate had his turtles?",
+      "prediction": "3 years",
+      "reference": "3 years",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 51,
+        "Joanna": 9
+      },
+      "retrieval_time": 0.0670006275177002,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2444,
+        "completion_tokens": 190,
+        "total_tokens": 2634
+      }
+    },
+    {
+      "question": "What did Nate think of the coconut milk ice cream he made?",
+      "prediction": "Super good and creamy.",
+      "reference": "Super good, rich and creamy",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 46,
+        "Joanna": 14
+      },
+      "retrieval_time": 0.04634547233581543,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2300,
+        "completion_tokens": 241,
+        "total_tokens": 2541
+      }
+    },
+    {
+      "question": "Which dairy-free dessert flavors does Nate enjoy?",
+      "prediction": "chocolate, berry, coconut",
+      "reference": "chocolate and mixed berry",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 46,
+        "Joanna": 14
+      },
+      "retrieval_time": 0.044698476791381836,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2344,
+        "completion_tokens": 96,
+        "total_tokens": 2440
+      }
+    },
+    {
+      "question": "What did Joanna recently watch and recommend to Nate on February 7, 2022?",
+      "prediction": "Not mentioned in memories.",
+      "reference": "\"Little Women\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 30,
+        "Joanna": 30
+      },
+      "retrieval_time": 0.044248342514038086,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2109,
+        "completion_tokens": 198,
+        "total_tokens": 2307
+      }
+    },
+    {
+      "question": "What is \"Little Women\" about according to Joanna?",
+      "prediction": "Sisterhood, love, and dreams.",
+      "reference": "Sisterhood, love, and reaching for your dreams",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.04861259460449219,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2053,
+        "completion_tokens": 95,
+        "total_tokens": 2148
+      }
+    },
+    {
+      "question": "What flavor of ice cream did Nate make for his friend on 25 February, 2022?",
+      "prediction": "Whipped chocolate vanilla swirl",
+      "reference": "chocolate and vanilla swirl",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 47,
+        "Joanna": 13
+      },
+      "retrieval_time": 0.050112009048461914,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2311,
+        "completion_tokens": 104,
+        "total_tokens": 2415
+      }
+    },
+    {
+      "question": "What inspired Joanna's new screenplay on 25 February, 2022?",
+      "prediction": "Her own story.",
+      "reference": "personal experiences and her own journey of self-discovery",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 57,
+        "Nate": 3
+      },
+      "retrieval_time": 0.04589104652404785,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2411,
+        "completion_tokens": 124,
+        "total_tokens": 2535
+      }
+    },
+    {
+      "question": "Why does Nate like turtles as pets?",
+      "prediction": "Calming, low-maintenance, bring joy.",
+      "reference": "Their slow pace and calming nature",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 49,
+        "Joanna": 11
+      },
+      "retrieval_time": 0.04429745674133301,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2431,
+        "completion_tokens": 219,
+        "total_tokens": 2650
+      }
+    },
+    {
+      "question": "How does Nate describe the process of taking care of turtles?",
+      "prediction": "Keep clean, feed, provide light.",
+      "reference": "Not tough; keep their area clean, feed them properly, give them enough light.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 48,
+        "Joanna": 12
+      },
+      "retrieval_time": 0.04796123504638672,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2441,
+        "completion_tokens": 296,
+        "total_tokens": 2737
+      }
+    },
+    {
+      "question": "What was Joanna's audition for?",
+      "prediction": "Not specified.",
+      "reference": "writing gig",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 59,
+        "Nate": 1
+      },
+      "retrieval_time": 0.045203208923339844,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2089,
+        "completion_tokens": 131,
+        "total_tokens": 2220
+      }
+    },
+    {
+      "question": "Why did Nate choose the hair color he did?",
+      "prediction": "To stand out.",
+      "reference": "Bright and bold - like him",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 52,
+        "Joanna": 8
+      },
+      "retrieval_time": 0.04488348960876465,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2045,
+        "completion_tokens": 55,
+        "total_tokens": 2100
+      }
+    },
+    {
+      "question": "What are the main ingredients of the ice cream recipe shared by Nate?",
+      "prediction": "coconut milk, vanilla, sugar, salt",
+      "reference": "Coconut milk, vanilla extract, sugar, salt",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 47,
+        "Joanna": 13
+      },
+      "retrieval_time": 0.04739975929260254,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2320,
+        "completion_tokens": 204,
+        "total_tokens": 2524
+      }
+    },
+    {
+      "question": "What is Joanna's project called in the writers group?",
+      "prediction": "Finding Home",
+      "reference": "\"Finding Home\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 57,
+        "Nate": 3
+      },
+      "retrieval_time": 0.04635953903198242,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2345,
+        "completion_tokens": 68,
+        "total_tokens": 2413
+      }
+    },
+    {
+      "question": "What is Nate's favorite genre of movies?",
+      "prediction": "Action and sci-fi",
+      "reference": "Fantasy and sci-fi",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 50,
+        "Joanna": 10
+      },
+      "retrieval_time": 0.045629024505615234,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2242,
+        "completion_tokens": 510,
+        "total_tokens": 2752
+      }
+    },
+    {
+      "question": "What kind of books does Nate enjoy?",
+      "prediction": "Fantasy adventure series.",
+      "reference": "Adventures and magic",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 51,
+        "Joanna": 9
+      },
+      "retrieval_time": 0.0534205436706543,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2285,
+        "completion_tokens": 148,
+        "total_tokens": 2433
+      }
+    },
+    {
+      "question": "What kind of films does Joanna enjoy?",
+      "prediction": "Dramas and romcoms.",
+      "reference": "Dramas and emotionally-driven films",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 59,
+        "Nate": 1
+      },
+      "retrieval_time": 0.04511857032775879,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2251,
+        "completion_tokens": 58,
+        "total_tokens": 2309
+      }
+    },
+    {
+      "question": "Which activity helps Nate escape and stimulates his imagination?",
+      "prediction": "Watching fantasy/sci-fi movies",
+      "reference": "watching fantasy and sci-fi movies",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 54,
+        "Joanna": 6
+      },
+      "retrieval_time": 0.05211019515991211,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2157,
+        "completion_tokens": 347,
+        "total_tokens": 2504
+      }
+    },
+    {
+      "question": "What filling did Joanna use in the cake she made recently in May 2022?",
+      "prediction": "Strawberry filling",
+      "reference": "strawberry",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 55,
+        "Nate": 5
+      },
+      "retrieval_time": 0.046911001205444336,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2249,
+        "completion_tokens": 71,
+        "total_tokens": 2320
+      }
+    },
+    {
+      "question": "What kind of frosting did Joanna use on the cake she made recently in May 2022?",
+      "prediction": "coconut cream frosting",
+      "reference": "coconut cream",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 55,
+        "Nate": 5
+      },
+      "retrieval_time": 0.048046112060546875,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2353,
+        "completion_tokens": 74,
+        "total_tokens": 2427
+      }
+    },
+    {
+      "question": "What does Nate feel he could do when out in cool places like Whispering Falls?",
+      "prediction": "Think about life and new recipes.",
+      "reference": "write a whole movie",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 55,
+        "Joanna": 5
+      },
+      "retrieval_time": 0.05695939064025879,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2048,
+        "completion_tokens": 489,
+        "total_tokens": 2537
+      }
+    },
+    {
+      "question": "What creative activity does Nate joke about pursuing after being inspired by their hikes with Jo?",
+      "prediction": "Baking",
+      "reference": "Start thinking about a drama and publish a screenplay",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 47,
+        "Joanna": 13
+      },
+      "retrieval_time": 0.04967308044433594,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2142,
+        "completion_tokens": 869,
+        "total_tokens": 3011
+      }
+    },
+    {
+      "question": "Who invited Nate to join her on the trails sometime?",
+      "prediction": "Joanna",
+      "reference": "Joanna",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 12,
+        "Nate": 48
+      },
+      "retrieval_time": 0.05034208297729492,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2029,
+        "completion_tokens": 58,
+        "total_tokens": 2087
+      }
+    },
+    {
+      "question": "What did Nate do for Joanna on 25 May, 2022?",
+      "prediction": "Was supportive of Joanna.",
+      "reference": "get her a stuffed animal",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 27,
+        "Joanna": 33
+      },
+      "retrieval_time": 0.04620528221130371,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1992,
+        "completion_tokens": 239,
+        "total_tokens": 2231
+      }
+    },
+    {
+      "question": "How does Nate describe the stuffed animal he got for Joanna?",
+      "prediction": "A pup.",
+      "reference": "A stuffed animal to remind you of the good vibes",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 35,
+        "Joanna": 25
+      },
+      "retrieval_time": 0.04471993446350098,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2135,
+        "completion_tokens": 151,
+        "total_tokens": 2286
+      }
+    },
+    {
+      "question": "What event is Nate organizing in June 2022?",
+      "prediction": "gaming party",
+      "reference": "A gaming party",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 54,
+        "Joanna": 6
+      },
+      "retrieval_time": 0.0467374324798584,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2249,
+        "completion_tokens": 101,
+        "total_tokens": 2350
+      }
+    },
+    {
+      "question": "Who did Nate plan to invite to his gaming party in June 2022?",
+      "prediction": "old friends and teammates",
+      "reference": "Tournament friends, old friends, teammates",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 50,
+        "Joanna": 10
+      },
+      "retrieval_time": 0.04460263252258301,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2375,
+        "completion_tokens": 93,
+        "total_tokens": 2468
+      }
+    },
+    {
+      "question": "What special items did Nate get for everyone at his gaming party?",
+      "prediction": "Custom controller decorations",
+      "reference": "Custom controller decorations",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 53,
+        "Joanna": 7
+      },
+      "retrieval_time": 0.052852630615234375,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2489,
+        "completion_tokens": 89,
+        "total_tokens": 2578
+      }
+    },
+    {
+      "question": "What did Joanna write yesterday that appeared on the big screen?",
+      "prediction": "a movie script",
+      "reference": "screenplay bits",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 60
+      },
+      "retrieval_time": 0.05397987365722656,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2268,
+        "completion_tokens": 1428,
+        "total_tokens": 3696
+      }
+    },
+    {
+      "question": "What superhero is Joanna a fan of?",
+      "prediction": "Spider-Man",
+      "reference": "Spider-Man",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 59,
+        "Nate": 1
+      },
+      "retrieval_time": 0.06020522117614746,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2002,
+        "completion_tokens": 66,
+        "total_tokens": 2068
+      }
+    },
+    {
+      "question": "Which superhero toy figure does Nate share a photo of?",
+      "prediction": "Iron Man",
+      "reference": "Iron Man",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 56,
+        "Joanna": 4
+      },
+      "retrieval_time": 0.04620361328125,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2505,
+        "completion_tokens": 78,
+        "total_tokens": 2583
+      }
+    },
+    {
+      "question": "What is displayed on Joanna's cork board for motivation and creativity?",
+      "prediction": "Inspiring quotes and pictures.",
+      "reference": "inspiring quotes, photos, and little keepsakes",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 47,
+        "Nate": 13
+      },
+      "retrieval_time": 0.04782533645629883,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2366,
+        "completion_tokens": 232,
+        "total_tokens": 2598
+      }
+    },
+    {
+      "question": "What does the photo on Joanna's cork board remind her of?",
+      "prediction": "Love and encouragement.",
+      "reference": "love and encouragement from her family",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 47,
+        "Nate": 13
+      },
+      "retrieval_time": 0.051718950271606445,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2336,
+        "completion_tokens": 50,
+        "total_tokens": 2386
+      }
+    },
+    {
+      "question": "What did Nate make and share with his vegan diet group?",
+      "prediction": "Vegan ice cream.",
+      "reference": "vegan ice cream",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 50,
+        "Joanna": 10
+      },
+      "retrieval_time": 0.04604625701904297,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2208,
+        "completion_tokens": 60,
+        "total_tokens": 2268
+      }
+    },
+    {
+      "question": "How many people attended the gaming party hosted by Nate in June 2022?",
+      "prediction": "",
+      "reference": "7",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 51,
+        "Joanna": 9
+      },
+      "retrieval_time": 0.05443072319030762,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2434,
+        "completion_tokens": 76,
+        "total_tokens": 2510
+      }
+    },
+    {
+      "question": "What recipe Nate offer to share with Joanna?",
+      "prediction": "Dairy-free ice cream recipe",
+      "reference": "vegan ice cream recipe",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 28,
+        "Joanna": 32
+      },
+      "retrieval_time": 0.04675698280334473,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2123,
+        "completion_tokens": 152,
+        "total_tokens": 2275
+      }
+    },
+    {
+      "question": "What did Joanna plan to do with the recipe Nate promised to share?",
+      "prediction": "Make the ice cream.",
+      "reference": "make it for her family",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 29,
+        "Joanna": 31
+      },
+      "retrieval_time": 0.04478955268859863,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2131,
+        "completion_tokens": 195,
+        "total_tokens": 2326
+      }
+    },
+    {
+      "question": "How many video game tournaments has Nate won by July 10, 2022?",
+      "prediction": "Four",
+      "reference": "Four",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 47,
+        "Joanna": 13
+      },
+      "retrieval_time": 0.04666852951049805,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2350,
+        "completion_tokens": 287,
+        "total_tokens": 2637
+      }
+    },
+    {
+      "question": "Where did Joanna go for a road trip for research?",
+      "prediction": "Woodhaven, a small Midwest town.",
+      "reference": "Woodhaven",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 60
+      },
+      "retrieval_time": 0.04527139663696289,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2002,
+        "completion_tokens": 170,
+        "total_tokens": 2172
+      }
+    },
+    {
+      "question": "What did Joanna discover at the library in Woodhaven?",
+      "prediction": "A book from the 1900s.",
+      "reference": "cool old book collection",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.04809761047363281,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2263,
+        "completion_tokens": 81,
+        "total_tokens": 2344
+      }
+    },
+    {
+      "question": "What specific themes are explored in Joanna's new book?",
+      "prediction": "loss, redemption, and forgiveness",
+      "reference": "loss, redemption, and forgiveness",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.05026984214782715,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2197,
+        "completion_tokens": 103,
+        "total_tokens": 2300
+      }
+    },
+    {
+      "question": "What inspired Joanna's new script in July 2022?",
+      "prediction": "",
+      "reference": "Woodhaven's interesting past and people",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 59,
+        "Nate": 1
+      },
+      "retrieval_time": 0.04628300666809082,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2350,
+        "completion_tokens": 121,
+        "total_tokens": 2471
+      }
+    },
+    {
+      "question": "What did Nate do while Joanna was on her road trip?",
+      "prediction": "Not in memories.",
+      "reference": "Won a video game tournament",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 29,
+        "Joanna": 31
+      },
+      "retrieval_time": 0.04744386672973633,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1963,
+        "completion_tokens": 407,
+        "total_tokens": 2370
+      }
+    },
+    {
+      "question": "What does Nate do that he loves and can make money from?",
+      "prediction": "gaming",
+      "reference": "Competing in video game tournaments",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 54,
+        "Joanna": 6
+      },
+      "retrieval_time": 0.04479551315307617,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2100,
+        "completion_tokens": 108,
+        "total_tokens": 2208
+      }
+    },
+    {
+      "question": "How did Joanna feel when someone wrote her a letter after reading her blog post?",
+      "prediction": "Reminded why she loves writing.",
+      "reference": "Touched",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.050743818283081055,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2121,
+        "completion_tokens": 957,
+        "total_tokens": 3078
+      }
+    },
+    {
+      "question": "What kind of impact does Joanna hope to have with her writing?",
+      "prediction": "Make a difference.",
+      "reference": "share her stories and hopefully have an impact",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.04755210876464844,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2033,
+        "completion_tokens": 169,
+        "total_tokens": 2202
+      }
+    },
+    {
+      "question": "What kind of content did Joanna share that someone wrote her a letter about?",
+      "prediction": "",
+      "reference": "A blog post about a hard moment in her life",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 56,
+        "Nate": 4
+      },
+      "retrieval_time": 0.04940652847290039,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2228,
+        "completion_tokens": 133,
+        "total_tokens": 2361
+      }
+    },
+    {
+      "question": "What motivates Joanna to keep writing even on tough days?",
+      "prediction": "Making a difference",
+      "reference": "Knowing that her writing can make a difference",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 57,
+        "Nate": 3
+      },
+      "retrieval_time": 0.047205448150634766,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2097,
+        "completion_tokens": 175,
+        "total_tokens": 2272
+      }
+    },
+    {
+      "question": "What type of ice cream does Joanna mention that Nate makes and is delicious?",
+      "prediction": "Coconut milk ice cream.",
+      "reference": "Coconut milk ice cream",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 27,
+        "Nate": 33
+      },
+      "retrieval_time": 0.046591758728027344,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2284,
+        "completion_tokens": 291,
+        "total_tokens": 2575
+      }
+    },
+    {
+      "question": "How did Nate feel about sharing his love for dairy-free desserts with Joanna?",
+      "prediction": "",
+      "reference": "Happy to share",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 28,
+        "Joanna": 32
+      },
+      "retrieval_time": 0.04578995704650879,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2192,
+        "completion_tokens": 76,
+        "total_tokens": 2268
+      }
+    },
+    {
+      "question": "What did Joanna share with her writers group in August 2022?",
+      "prediction": "Her book.",
+      "reference": "her book",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 60
+      },
+      "retrieval_time": 0.04504990577697754,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2338,
+        "completion_tokens": 71,
+        "total_tokens": 2409
+      }
+    },
+    {
+      "question": "How did Joanna celebrate after sharing her book with her writers group?",
+      "prediction": "Not mentioned in memories.",
+      "reference": "making a delicious treat",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.04812145233154297,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2260,
+        "completion_tokens": 277,
+        "total_tokens": 2537
+      }
+    },
+    {
+      "question": "How did Nate celebrate winning the international tournament?",
+      "prediction": "Not mentioned in memories.",
+      "reference": "Taking time off to chill with pets",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 49,
+        "Joanna": 11
+      },
+      "retrieval_time": 0.04779767990112305,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2266,
+        "completion_tokens": 278,
+        "total_tokens": 2544
+      }
+    },
+    {
+      "question": "Why is Joanna experimenting with dairy-free options in her dessert recipes?",
+      "prediction": "",
+      "reference": "lactose intolerance",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 47,
+        "Nate": 13
+      },
+      "retrieval_time": 0.04706239700317383,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2248,
+        "completion_tokens": 77,
+        "total_tokens": 2325
+      }
+    },
+    {
+      "question": "What substitution does Nate suggest for butter in dairy-free baking?",
+      "prediction": "Margarine or coconut oil",
+      "reference": "dairy-free margarine or coconut oil",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 37,
+        "Joanna": 23
+      },
+      "retrieval_time": 0.04690384864807129,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2324,
+        "completion_tokens": 136,
+        "total_tokens": 2460
+      }
+    },
+    {
+      "question": "What type of show did Nate host where he taught vegan ice cream recipes?",
+      "prediction": "cooking show",
+      "reference": "a cooking show",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 45,
+        "Joanna": 15
+      },
+      "retrieval_time": 0.04756569862365723,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2287,
+        "completion_tokens": 63,
+        "total_tokens": 2350
+      }
+    },
+    {
+      "question": "What is Nate's favorite dish from the cooking show he hosted?",
+      "prediction": "Coconut milk ice cream.",
+      "reference": "Coconut milk ice cream",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 45,
+        "Joanna": 15
+      },
+      "retrieval_time": 0.05257701873779297,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2141,
+        "completion_tokens": 390,
+        "total_tokens": 2531
+      }
+    },
+    {
+      "question": "What is one of Nate's favorite dairy-free treats besides coconut milk ice cream?",
+      "prediction": "Dairy-free chocolate mousse",
+      "reference": "dairy-free chocolate mousse",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 47,
+        "Joanna": 13
+      },
+      "retrieval_time": 0.04810667037963867,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2326,
+        "completion_tokens": 232,
+        "total_tokens": 2558
+      }
+    },
+    {
+      "question": "What dessert did Joanna share a photo of that has an almond flour crust, chocolate ganache, and fresh raspberries?",
+      "prediction": "Chocolate raspberry tart",
+      "reference": "chocolate raspberry tart",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 49,
+        "Nate": 11
+      },
+      "retrieval_time": 0.046683549880981445,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2341,
+        "completion_tokens": 85,
+        "total_tokens": 2426
+      }
+    },
+    {
+      "question": "What kind of cake did Joanna share a photo of that she likes making for birthdays and special days?",
+      "prediction": "Chocolate cake",
+      "reference": "chocolate cake with raspberries",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 53,
+        "Nate": 7
+      },
+      "retrieval_time": 0.04788351058959961,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2437,
+        "completion_tokens": 81,
+        "total_tokens": 2518
+      }
+    },
+    {
+      "question": "What two main ingredients are part of the dessert Joanna shared a photo of with blueberries, coconut milk, and a gluten-free crust?",
+      "prediction": "blueberries and coconut milk",
+      "reference": "blueberries and coconut milk",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 51,
+        "Nate": 9
+      },
+      "retrieval_time": 0.049538612365722656,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2252,
+        "completion_tokens": 282,
+        "total_tokens": 2534
+      }
+    },
+    {
+      "question": "What movie did Nate recently watch and enjoy on October 6, 2022?",
+      "prediction": "Little Women",
+      "reference": "Little Women",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 51,
+        "Joanna": 9
+      },
+      "retrieval_time": 0.045249223709106445,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2346,
+        "completion_tokens": 68,
+        "total_tokens": 2414
+      }
+    },
+    {
+      "question": "What did Joanna make for one of the ladies at her writing club?",
+      "prediction": "a cute bookmark",
+      "reference": "a bookmark",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 60
+      },
+      "retrieval_time": 0.04734301567077637,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2196,
+        "completion_tokens": 62,
+        "total_tokens": 2258
+      }
+    },
+    {
+      "question": "What game did Nate play at the game convention he attended on 9 October, 2022?",
+      "prediction": "",
+      "reference": "Catan",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 57,
+        "Joanna": 3
+      },
+      "retrieval_time": 0.04858136177062988,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2397,
+        "completion_tokens": 56,
+        "total_tokens": 2453
+      }
+    },
+    {
+      "question": "What movie has Nate recently seen that blew his mind?",
+      "prediction": "Inception",
+      "reference": "\"Inception\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 53,
+        "Joanna": 7
+      },
+      "retrieval_time": 0.04623842239379883,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2211,
+        "completion_tokens": 101,
+        "total_tokens": 2312
+      }
+    },
+    {
+      "question": "What game has Nate been playing nonstop with a futuristic setting and gameplay on October 9, 2022?",
+      "prediction": "Cyberpunk 2077",
+      "reference": "Cyberpunk 2077",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 54,
+        "Joanna": 6
+      },
+      "retrieval_time": 0.04461050033569336,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2421,
+        "completion_tokens": 76,
+        "total_tokens": 2497
+      }
+    },
+    {
+      "question": "What did Nate share a photo of when mentioning unwinding at home?",
+      "prediction": "fish tank with fish",
+      "reference": "a bookcase filled with dvds and movies",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 52,
+        "Joanna": 8
+      },
+      "retrieval_time": 0.0465700626373291,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2231,
+        "completion_tokens": 481,
+        "total_tokens": 2712
+      }
+    },
+    {
+      "question": "How did Joanna describe the classic movie he watched?",
+      "prediction": "Awesome and gripping story.",
+      "reference": "gripping with great actors",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.044402122497558594,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2381,
+        "completion_tokens": 175,
+        "total_tokens": 2556
+      }
+    },
+    {
+      "question": "What does Joanna recommend to make a living room comfy like hers?",
+      "prediction": "Couch, blanket, dim lights",
+      "reference": "couch for multiple people, fluffy blanket, lights that can be dimmed",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 2,
+        "Joanna": 58
+      },
+      "retrieval_time": 0.04664301872253418,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2057,
+        "completion_tokens": 102,
+        "total_tokens": 2159
+      }
+    },
+    {
+      "question": "What helps Joanna stay focused and brings her joy?",
+      "prediction": "Tilly, her stuffed animal.",
+      "reference": "stuffed animal dog named Tilly",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 59,
+        "Nate": 1
+      },
+      "retrieval_time": 0.05048203468322754,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 1968,
+        "completion_tokens": 137,
+        "total_tokens": 2105
+      }
+    },
+    {
+      "question": "What does Joanna do while she writes?",
+      "prediction": "Expresses her feelings.",
+      "reference": "have a stuffed animal dog named Tilly with her",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 59,
+        "Nate": 1
+      },
+      "retrieval_time": 0.046890974044799805,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2139,
+        "completion_tokens": 325,
+        "total_tokens": 2464
+      }
+    },
+    {
+      "question": "Why did Joanna name the stuffed animal dog Tilly?",
+      "prediction": "",
+      "reference": "after a dog she had in Michigan",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 52,
+        "Nate": 8
+      },
+      "retrieval_time": 0.04499959945678711,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2270,
+        "completion_tokens": 76,
+        "total_tokens": 2346
+      }
+    },
+    {
+      "question": "What does Joanna do after receiving a rejection from a production company?",
+      "prediction": "Keeps working hard.",
+      "reference": "keep grinding and moving ahead",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 57,
+        "Nate": 3
+      },
+      "retrieval_time": 0.05029773712158203,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2044,
+        "completion_tokens": 299,
+        "total_tokens": 2343
+      }
+    },
+    {
+      "question": "How does Nate feel about Joanna's ability to bounce back from setbacks?",
+      "prediction": "Nate respects Joanna's resilience.",
+      "reference": "respect Joanna for being able to bounce back",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 27,
+        "Joanna": 33
+      },
+      "retrieval_time": 0.04611396789550781,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2113,
+        "completion_tokens": 67,
+        "total_tokens": 2180
+      }
+    },
+    {
+      "question": "What encouragement does Nate give to Joanna after her setback?",
+      "prediction": "Don't give up after rejection.",
+      "reference": "rejections don't define her, keep grinding and she'll find the perfect opportunity",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 34,
+        "Nate": 26
+      },
+      "retrieval_time": 0.0467221736907959,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2035,
+        "completion_tokens": 290,
+        "total_tokens": 2325
+      }
+    },
+    {
+      "question": "What does Nate rely on for cheer and joy?",
+      "prediction": "His turtles",
+      "reference": "his turtles",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 53,
+        "Joanna": 7
+      },
+      "retrieval_time": 0.04715919494628906,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2062,
+        "completion_tokens": 115,
+        "total_tokens": 2177
+      }
+    },
+    {
+      "question": "What does Joanna use to remember her dog from Michigan?",
+      "prediction": "The name Tilly",
+      "reference": "naming a stuffed animal dog Tilly",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 57,
+        "Nate": 3
+      },
+      "retrieval_time": 0.05182647705078125,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2154,
+        "completion_tokens": 171,
+        "total_tokens": 2325
+      }
+    },
+    {
+      "question": "What did Joanna contribute to that was shown on the big screen on the Sunday before October 25, 2022?",
+      "prediction": "a movie script",
+      "reference": "movie script",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.05277395248413086,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2183,
+        "completion_tokens": 86,
+        "total_tokens": 2269
+      }
+    },
+    {
+      "question": "What inspires Joanna to create drawings of her characters?",
+      "prediction": "Bringing characters to life.",
+      "reference": "visuals to help bring the characters alive in her head so she can write better",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 55,
+        "Nate": 5
+      },
+      "retrieval_time": 0.04688692092895508,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2276,
+        "completion_tokens": 251,
+        "total_tokens": 2527
+      }
+    },
+    {
+      "question": "Where does Joanna get her ideas for the characters from?",
+      "prediction": "From everywhere",
+      "reference": "people she knows, things she saw, her imagination",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 56,
+        "Nate": 4
+      },
+      "retrieval_time": 0.04681682586669922,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2261,
+        "completion_tokens": 118,
+        "total_tokens": 2379
+      }
+    },
+    {
+      "question": "How did Joanna feel on October 25, 2022 about seeing her characters come alive on the big screen?",
+      "prediction": "Amazing and surreal.",
+      "reference": "surreal and cool",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 57,
+        "Nate": 3
+      },
+      "retrieval_time": 0.052284955978393555,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2324,
+        "completion_tokens": 176,
+        "total_tokens": 2500
+      }
+    },
+    {
+      "question": "What type of diet do Nate's turtles have?",
+      "prediction": "Vegetables, fruits, insects.",
+      "reference": "combination of vegetables, fruits, and insects",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 47,
+        "Joanna": 13
+      },
+      "retrieval_time": 0.047556400299072266,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2447,
+        "completion_tokens": 157,
+        "total_tokens": 2604
+      }
+    },
+    {
+      "question": "What ingredient did Nate use to make the ice cream lactose-free?",
+      "prediction": "coconut milk",
+      "reference": "coconut milk",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 42,
+        "Joanna": 18
+      },
+      "retrieval_time": 0.04650092124938965,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2322,
+        "completion_tokens": 96,
+        "total_tokens": 2418
+      }
+    },
+    {
+      "question": "What did Joanna find in old notebooks last week that prompted her to reflect on her progress as a writer?",
+      "prediction": "old notebooks with early writings",
+      "reference": "early writings",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 58,
+        "Nate": 2
+      },
+      "retrieval_time": 0.04611015319824219,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2338,
+        "completion_tokens": 295,
+        "total_tokens": 2633
+      }
+    },
+    {
+      "question": "What game is Nate currently playing and recommends to others on November 7, 2022?",
+      "prediction": "Xenoblade Chronicles",
+      "reference": "\"Xenoblade Chronicles\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 52,
+        "Joanna": 8
+      },
+      "retrieval_time": 0.049614667892456055,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2374,
+        "completion_tokens": 62,
+        "total_tokens": 2436
+      }
+    },
+    {
+      "question": "What did Joanna receive from her brother that brought back childhood memories?",
+      "prediction": "Handwritten letter",
+      "reference": "a handwritten letter",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 59,
+        "Nate": 1
+      },
+      "retrieval_time": 0.04690837860107422,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2143,
+        "completion_tokens": 76,
+        "total_tokens": 2219
+      }
+    },
+    {
+      "question": "What is the type of game \"Xenoblade Chronicles\" that Nate is playing?",
+      "prediction": "fantasy RPG",
+      "reference": "fantasy RPG",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 50,
+        "Joanna": 10
+      },
+      "retrieval_time": 0.046837806701660156,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2539,
+        "completion_tokens": 56,
+        "total_tokens": 2595
+      }
+    },
+    {
+      "question": "What dish did Nate make on 9 November, 2022?",
+      "prediction": "No memory available.",
+      "reference": "Homemade coconut ice cream",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 47,
+        "Joanna": 13
+      },
+      "retrieval_time": 0.046497344970703125,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2122,
+        "completion_tokens": 317,
+        "total_tokens": 2439
+      }
+    },
+    {
+      "question": "What project is Joanna working on in her notebook on November 9, 2022?",
+      "prediction": "suspenseful thriller",
+      "reference": "A suspenseful thriller set in a small Midwestern town",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 55,
+        "Nate": 5
+      },
+      "retrieval_time": 0.04934263229370117,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2337,
+        "completion_tokens": 121,
+        "total_tokens": 2458
+      }
+    },
+    {
+      "question": "What is Nate creating for YouTube on 9 November, 2022?",
+      "prediction": "Gaming content",
+      "reference": "gaming content",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 47,
+        "Joanna": 13
+      },
+      "retrieval_time": 0.047968149185180664,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2334,
+        "completion_tokens": 49,
+        "total_tokens": 2383
+      }
+    },
+    {
+      "question": "What inspired Nate to start making gaming videos?",
+      "prediction": "Being a fan of gaming videos.",
+      "reference": "Love of gaming and connecting with others who enjoy it too",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 52,
+        "Joanna": 8
+      },
+      "retrieval_time": 0.05297374725341797,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2476,
+        "completion_tokens": 97,
+        "total_tokens": 2573
+      }
+    },
+    {
+      "question": "What new content is Nate creating for YouTube?",
+      "prediction": "Gaming videos",
+      "reference": "Gaming videos",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 47,
+        "Joanna": 13
+      },
+      "retrieval_time": 0.04922986030578613,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2281,
+        "completion_tokens": 59,
+        "total_tokens": 2340
+      }
+    },
+    {
+      "question": "What advice does Joanna give to Nate about making YouTube videos?",
+      "prediction": "Watch others' videos first.",
+      "reference": "Watch other people's videos to understand what the audience likes",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 25,
+        "Nate": 35
+      },
+      "retrieval_time": 0.04694795608520508,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2232,
+        "completion_tokens": 66,
+        "total_tokens": 2298
+      }
+    },
+    {
+      "question": "What did Joanna take a picture of near Fort Wayne last summer?",
+      "prediction": "Sunset",
+      "reference": "Sunset",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 54,
+        "Nate": 6
+      },
+      "retrieval_time": 0.04636859893798828,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2185,
+        "completion_tokens": 95,
+        "total_tokens": 2280
+      }
+    },
+    {
+      "question": "What inspired Joanna to take a picture of the sunset in the field near Fort Wayne?",
+      "prediction": "Nature's beauty inspired her.",
+      "reference": "The incredible sunset and surrounding beauty",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Joanna": 56,
+        "Nate": 4
+      },
+      "retrieval_time": 0.0474390983581543,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2233,
+        "completion_tokens": 325,
+        "total_tokens": 2558
+      }
+    },
+    {
+      "question": "Why did Nate get a third turtle?",
+      "prediction": "Turtles bring joy and peace.",
+      "reference": "He saw another one at a pet store and wanted to get it",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 53,
+        "Joanna": 7
+      },
+      "retrieval_time": 0.05218362808227539,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2405,
+        "completion_tokens": 84,
+        "total_tokens": 2489
+      }
+    },
+    {
+      "question": "What does Nate want to do when he goes over to Joanna's place?",
+      "prediction": "Watch movies or go park",
+      "reference": "Watch one of Joanna's movies together or go to the park",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 28,
+        "Joanna": 32
+      },
+      "retrieval_time": 0.05113863945007324,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2027,
+        "completion_tokens": 769,
+        "total_tokens": 2796
+      }
+    },
+    {
+      "question": "What did Nate take to the beach in Tampa?",
+      "prediction": "His turtles",
+      "reference": "turtles",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 51,
+        "Joanna": 9
+      },
+      "retrieval_time": 0.04608607292175293,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2120,
+        "completion_tokens": 51,
+        "total_tokens": 2171
+      }
+    },
+    {
+      "question": "What does Nate love most about having turtles?",
+      "prediction": "Calm and joy.",
+      "reference": "They make him feel calm and don't require much looking after",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 50,
+        "Joanna": 10
+      },
+      "retrieval_time": 0.05152153968811035,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2417,
+        "completion_tokens": 417,
+        "total_tokens": 2834
+      }
+    },
+    {
+      "question": "What did Nate share a photo of as a part of his experimentation in November 2022?",
+      "prediction": "his desk and equipment",
+      "reference": "colorful bowls of coconut milk ice cream",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Nate": 56,
+        "Joanna": 4
+      },
+      "retrieval_time": 0.04831504821777344,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2325,
+        "completion_tokens": 1499,
+        "total_tokens": 3824
+      }
+    }
+  ],
+  "token_stats": {
+    "total_prompt_tokens": 443502,
+    "total_completion_tokens": 62084,
+    "total_tokens": 505586,
+    "api_calls": 199
+  }
+}

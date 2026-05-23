@@ -1,0 +1,3198 @@
+{
+  "sample_id": "conv-26",
+  "results": [
+    {
+      "question": "When did Caroline go to the LGBTQ support group?",
+      "prediction": "7 May 2023",
+      "reference": "7 May 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 56,
+        "Melanie": 4
+      },
+      "retrieval_time": 0.2609844207763672,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2324,
+        "completion_tokens": 99,
+        "total_tokens": 2423
+      }
+    },
+    {
+      "question": "When did Melanie paint a sunrise?",
+      "prediction": "2022",
+      "reference": 2022,
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 54,
+        "Caroline": 6
+      },
+      "retrieval_time": 0.03929758071899414,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2405,
+        "completion_tokens": 76,
+        "total_tokens": 2481
+      }
+    },
+    {
+      "question": "What fields would Caroline be likely to pursue in her educaton?",
+      "prediction": "",
+      "reference": "Psychology, counseling certification",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 55,
+        "Melanie": 5
+      },
+      "retrieval_time": 0.03644084930419922,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2119,
+        "completion_tokens": 70,
+        "total_tokens": 2189
+      }
+    },
+    {
+      "question": "What did Caroline research?",
+      "prediction": "Adoption agencies and counseling",
+      "reference": "Adoption agencies",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 57,
+        "Melanie": 3
+      },
+      "retrieval_time": 0.035701751708984375,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2169,
+        "completion_tokens": 263,
+        "total_tokens": 2432
+      }
+    },
+    {
+      "question": "What is Caroline's identity?",
+      "prediction": "Transgender woman",
+      "reference": "Transgender woman",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 58,
+        "Melanie": 2
+      },
+      "retrieval_time": 0.03605222702026367,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2042,
+        "completion_tokens": 184,
+        "total_tokens": 2226
+      }
+    },
+    {
+      "question": "When did Melanie run a charity race?",
+      "prediction": "May 20, 2023",
+      "reference": "The sunday before 25 May 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 55,
+        "Caroline": 5
+      },
+      "retrieval_time": 0.03611469268798828,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2346,
+        "completion_tokens": 54,
+        "total_tokens": 2400
+      }
+    },
+    {
+      "question": "When is Melanie planning on going camping?",
+      "prediction": "June 2023",
+      "reference": "June 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 56,
+        "Caroline": 4
+      },
+      "retrieval_time": 0.035350799560546875,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2482,
+        "completion_tokens": 179,
+        "total_tokens": 2661
+      }
+    },
+    {
+      "question": "What is Caroline's relationship status?",
+      "prediction": "Single parent",
+      "reference": "Single",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 55,
+        "Melanie": 5
+      },
+      "retrieval_time": 0.03591632843017578,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2070,
+        "completion_tokens": 116,
+        "total_tokens": 2186
+      }
+    },
+    {
+      "question": "When did Caroline give a speech at a school?",
+      "prediction": "June 2023",
+      "reference": "The week before 9 June 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 59,
+        "Melanie": 1
+      },
+      "retrieval_time": 0.05540156364440918,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2090,
+        "completion_tokens": 291,
+        "total_tokens": 2381
+      }
+    },
+    {
+      "question": "When did Caroline meet up with her friends, family, and mentors?",
+      "prediction": "Early June 2023.",
+      "reference": "The week before 9 June 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 59,
+        "Melanie": 1
+      },
+      "retrieval_time": 0.03916335105895996,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2159,
+        "completion_tokens": 441,
+        "total_tokens": 2600
+      }
+    },
+    {
+      "question": "How long has Caroline had her current group of friends for?",
+      "prediction": "4 years",
+      "reference": "4 years",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 55,
+        "Melanie": 5
+      },
+      "retrieval_time": 0.03698897361755371,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2223,
+        "completion_tokens": 83,
+        "total_tokens": 2306
+      }
+    },
+    {
+      "question": "Where did Caroline move from 4 years ago?",
+      "prediction": "Sweden",
+      "reference": "Sweden",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 57,
+        "Melanie": 3
+      },
+      "retrieval_time": 0.038152217864990234,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2135,
+        "completion_tokens": 100,
+        "total_tokens": 2235
+      }
+    },
+    {
+      "question": "How long ago was Caroline's 18th birthday?",
+      "prediction": "10 years ago",
+      "reference": "10 years ago",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 57,
+        "Melanie": 3
+      },
+      "retrieval_time": 0.038373470306396484,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2214,
+        "completion_tokens": 284,
+        "total_tokens": 2498
+      }
+    },
+    {
+      "question": "What career path has Caroline decided to persue?",
+      "prediction": "Counseling and mental health.",
+      "reference": "counseling or mental health for Transgender people",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 56,
+        "Melanie": 4
+      },
+      "retrieval_time": 0.03753852844238281,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2149,
+        "completion_tokens": 106,
+        "total_tokens": 2255
+      }
+    },
+    {
+      "question": "Would Caroline still want to pursue counseling as a career if she hadn't received support growing up?",
+      "prediction": "Not mentioned in memories.",
+      "reference": "Likely no",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 57,
+        "Melanie": 3
+      },
+      "retrieval_time": 0.03716015815734863,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2186,
+        "completion_tokens": 335,
+        "total_tokens": 2521
+      }
+    },
+    {
+      "question": "What activities does Melanie partake in?",
+      "prediction": "Pottery, painting, and camping",
+      "reference": "pottery, camping, painting, swimming",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 59,
+        "Caroline": 1
+      },
+      "retrieval_time": 0.03581809997558594,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2145,
+        "completion_tokens": 746,
+        "total_tokens": 2891
+      }
+    },
+    {
+      "question": "When did Melanie sign up for a pottery class?",
+      "prediction": "2 July 2023",
+      "reference": "2 July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 52,
+        "Caroline": 8
+      },
+      "retrieval_time": 0.05942058563232422,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2227,
+        "completion_tokens": 60,
+        "total_tokens": 2287
+      }
+    },
+    {
+      "question": "When is Caroline going to the transgender conference?",
+      "prediction": "10 July 2023",
+      "reference": "July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 50,
+        "Melanie": 10
+      },
+      "retrieval_time": 0.037273406982421875,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2331,
+        "completion_tokens": 217,
+        "total_tokens": 2548
+      }
+    },
+    {
+      "question": "Where has Melanie camped?",
+      "prediction": "Mountains, beach, forest.",
+      "reference": "beach, mountains, forest",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 58,
+        "Caroline": 2
+      },
+      "retrieval_time": 0.03474926948547363,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2453,
+        "completion_tokens": 161,
+        "total_tokens": 2614
+      }
+    },
+    {
+      "question": "What do Melanie's kids like?",
+      "prediction": "Nature",
+      "reference": "dinosaurs, nature",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 55,
+        "Caroline": 5
+      },
+      "retrieval_time": 0.034560441970825195,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2131,
+        "completion_tokens": 107,
+        "total_tokens": 2238
+      }
+    },
+    {
+      "question": "When did Melanie go to the museum?",
+      "prediction": "5 July 2023.",
+      "reference": "5 July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 56,
+        "Caroline": 4
+      },
+      "retrieval_time": 0.048635005950927734,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2413,
+        "completion_tokens": 86,
+        "total_tokens": 2499
+      }
+    },
+    {
+      "question": "When did Caroline have a picnic?",
+      "prediction": "Late June 2023",
+      "reference": "The week before 6 July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 58,
+        "Melanie": 2
+      },
+      "retrieval_time": 0.03537321090698242,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2110,
+        "completion_tokens": 411,
+        "total_tokens": 2521
+      }
+    },
+    {
+      "question": "Would Caroline likely have Dr. Seuss books on her bookshelf?",
+      "prediction": "Yes, likely.",
+      "reference": "Yes, since she collects classic children's books",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 23,
+        "Caroline": 37
+      },
+      "retrieval_time": 0.04956340789794922,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2078,
+        "completion_tokens": 72,
+        "total_tokens": 2150
+      }
+    },
+    {
+      "question": "What books has Melanie read?",
+      "prediction": "Charlotte's Web",
+      "reference": "\"Nothing is Impossible\", \"Charlotte's Web\"",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 57,
+        "Caroline": 3
+      },
+      "retrieval_time": 0.03557896614074707,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2148,
+        "completion_tokens": 251,
+        "total_tokens": 2399
+      }
+    },
+    {
+      "question": "What does Melanie do to destress?",
+      "prediction": "Running",
+      "reference": "Running, pottery",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 56,
+        "Caroline": 4
+      },
+      "retrieval_time": 0.042001962661743164,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2133,
+        "completion_tokens": 69,
+        "total_tokens": 2202
+      }
+    },
+    {
+      "question": "When did Caroline go to the LGBTQ conference?",
+      "prediction": "10 July 2023",
+      "reference": "10 July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 54,
+        "Melanie": 6
+      },
+      "retrieval_time": 0.03647613525390625,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2317,
+        "completion_tokens": 92,
+        "total_tokens": 2409
+      }
+    },
+    {
+      "question": "When did Melanie read the book \"nothing is impossible\"?",
+      "prediction": "Not mentioned in memories.",
+      "reference": 2022,
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 55,
+        "Caroline": 5
+      },
+      "retrieval_time": 0.03614687919616699,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2172,
+        "completion_tokens": 119,
+        "total_tokens": 2291
+      }
+    },
+    {
+      "question": "Would Caroline pursue writing as a career option?",
+      "prediction": "No, not indicated.",
+      "reference": "LIkely no; though she likes reading, she wants to be a counselor",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 56,
+        "Melanie": 4
+      },
+      "retrieval_time": 0.036144256591796875,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2138,
+        "completion_tokens": 71,
+        "total_tokens": 2209
+      }
+    },
+    {
+      "question": "When did Caroline go to the adoption meeting?",
+      "prediction": "14 July 2023",
+      "reference": "The friday before 15 July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 56,
+        "Melanie": 4
+      },
+      "retrieval_time": 0.03574061393737793,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2177,
+        "completion_tokens": 81,
+        "total_tokens": 2258
+      }
+    },
+    {
+      "question": "When did Melanie go to the pottery workshop?",
+      "prediction": "14 July 2023",
+      "reference": "The Friday before 15 July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 53,
+        "Caroline": 7
+      },
+      "retrieval_time": 0.03985953330993652,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2232,
+        "completion_tokens": 69,
+        "total_tokens": 2301
+      }
+    },
+    {
+      "question": "Would Melanie be considered a member of the LGBTQ community?",
+      "prediction": "No, she is not.",
+      "reference": "Likely no, she does not refer to herself as part of it",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 50,
+        "Caroline": 10
+      },
+      "retrieval_time": 0.04251408576965332,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2059,
+        "completion_tokens": 181,
+        "total_tokens": 2240
+      }
+    },
+    {
+      "question": "When did Melanie go camping in June?",
+      "prediction": "late June 2023",
+      "reference": "The week before 27 June 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 58,
+        "Caroline": 2
+      },
+      "retrieval_time": 0.035505056381225586,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2543,
+        "completion_tokens": 865,
+        "total_tokens": 3408
+      }
+    },
+    {
+      "question": "What LGBTQ+ events has Caroline participated in?",
+      "prediction": "Pride parade, LGBTQ conference, poetry reading.",
+      "reference": "Pride parade, school speech, support group",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 57,
+        "Melanie": 3
+      },
+      "retrieval_time": 0.036347150802612305,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2362,
+        "completion_tokens": 447,
+        "total_tokens": 2809
+      }
+    },
+    {
+      "question": "When did Caroline go to a pride parade during the summer?",
+      "prediction": "August 11, 2023.",
+      "reference": "The week before 3 July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 57,
+        "Melanie": 3
+      },
+      "retrieval_time": 0.04558563232421875,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2426,
+        "completion_tokens": 853,
+        "total_tokens": 3279
+      }
+    },
+    {
+      "question": "What events has Caroline participated in to help children?",
+      "prediction": "School event, youth center, talent show",
+      "reference": "Mentoring program, school speech",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 58,
+        "Melanie": 2
+      },
+      "retrieval_time": 0.035813331604003906,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2110,
+        "completion_tokens": 302,
+        "total_tokens": 2412
+      }
+    },
+    {
+      "question": "When did Melanie go camping in July?",
+      "prediction": "Early July 2023.",
+      "reference": "two weekends before 17 July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 59,
+        "Caroline": 1
+      },
+      "retrieval_time": 0.03501462936401367,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2528,
+        "completion_tokens": 435,
+        "total_tokens": 2963
+      }
+    },
+    {
+      "question": "When did Caroline join a mentorship program?",
+      "prediction": "15-16 July 2023",
+      "reference": "The weekend before 17 July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 59,
+        "Melanie": 1
+      },
+      "retrieval_time": 0.04673051834106445,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2174,
+        "completion_tokens": 389,
+        "total_tokens": 2563
+      }
+    },
+    {
+      "question": "What did Melanie paint recently?",
+      "prediction": "Sunset-inspired painting.",
+      "reference": "sunset",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 54,
+        "Caroline": 6
+      },
+      "retrieval_time": 0.035176753997802734,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2310,
+        "completion_tokens": 484,
+        "total_tokens": 2794
+      }
+    },
+    {
+      "question": "What activities has Melanie done with her family?",
+      "prediction": "Camping, hiking, and beach trips.",
+      "reference": "Pottery, painting, camping, museum, swimming, hiking",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 59,
+        "Caroline": 1
+      },
+      "retrieval_time": 0.048871517181396484,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2387,
+        "completion_tokens": 419,
+        "total_tokens": 2806
+      }
+    },
+    {
+      "question": "In what ways is Caroline participating in the LGBTQ community?",
+      "prediction": "Volunteering, mentoring, activism.",
+      "reference": "Joining activist group, going to pride parades, participating in an art show, mentoring program",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 54,
+        "Melanie": 6
+      },
+      "retrieval_time": 0.05074954032897949,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2372,
+        "completion_tokens": 197,
+        "total_tokens": 2569
+      }
+    },
+    {
+      "question": "How many times has Melanie gone to the beach in 2023?",
+      "prediction": "2 times",
+      "reference": 2,
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 53,
+        "Caroline": 7
+      },
+      "retrieval_time": 0.036142826080322266,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2522,
+        "completion_tokens": 1434,
+        "total_tokens": 3956
+      }
+    },
+    {
+      "question": "When did Caroline join a new activist group?",
+      "prediction": "18 July 2023",
+      "reference": "The Tuesday before 20 July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 60
+      },
+      "retrieval_time": 0.04372406005859375,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2224,
+        "completion_tokens": 270,
+        "total_tokens": 2494
+      }
+    },
+    {
+      "question": "Would Melanie be more interested in going to a national park or a theme park?",
+      "prediction": "National park",
+      "reference": "National park; she likes the outdoors",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 59,
+        "Caroline": 1
+      },
+      "retrieval_time": 0.03912067413330078,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2272,
+        "completion_tokens": 51,
+        "total_tokens": 2323
+      }
+    },
+    {
+      "question": "What kind of art does Caroline make?",
+      "prediction": "Painting and drawing",
+      "reference": "abstract art",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 43,
+        "Melanie": 17
+      },
+      "retrieval_time": 0.037186622619628906,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2281,
+        "completion_tokens": 135,
+        "total_tokens": 2416
+      }
+    },
+    {
+      "question": "When is Melanie's daughter's birthday?",
+      "prediction": "August 13, 2023",
+      "reference": "13 August",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 56,
+        "Caroline": 4
+      },
+      "retrieval_time": 0.03675651550292969,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2453,
+        "completion_tokens": 227,
+        "total_tokens": 2680
+      }
+    },
+    {
+      "question": "When did Caroline attend a pride parade in August?",
+      "prediction": "11 August 2023",
+      "reference": "The Friday before 14 August 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 56,
+        "Melanie": 4
+      },
+      "retrieval_time": 0.03606295585632324,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2497,
+        "completion_tokens": 157,
+        "total_tokens": 2654
+      }
+    },
+    {
+      "question": "Would Melanie be considered an ally to the transgender community?",
+      "prediction": "",
+      "reference": "Yes, she is supportive",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 53,
+        "Caroline": 7
+      },
+      "retrieval_time": 0.035978078842163086,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2066,
+        "completion_tokens": 67,
+        "total_tokens": 2133
+      }
+    },
+    {
+      "question": "Who supports Caroline when she has a negative experience?",
+      "prediction": "Her friends and family",
+      "reference": "Her mentors, family, and friends",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 55,
+        "Melanie": 5
+      },
+      "retrieval_time": 0.03535604476928711,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2057,
+        "completion_tokens": 720,
+        "total_tokens": 2777
+      }
+    },
+    {
+      "question": "What types of pottery have Melanie and her kids made?",
+      "prediction": "Bowls, plate, cup, sculptures.",
+      "reference": "bowls, cup",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 53,
+        "Caroline": 7
+      },
+      "retrieval_time": 0.05737638473510742,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2335,
+        "completion_tokens": 467,
+        "total_tokens": 2802
+      }
+    },
+    {
+      "question": "When did Caroline and Melanie go to a pride fesetival together?",
+      "prediction": "No evidence of together.",
+      "reference": 2022,
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 30,
+        "Caroline": 30
+      },
+      "retrieval_time": 0.037865638732910156,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2022,
+        "completion_tokens": 77,
+        "total_tokens": 2099
+      }
+    },
+    {
+      "question": "What would Caroline's political leaning likely be?",
+      "prediction": "",
+      "reference": "Liberal",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 57,
+        "Melanie": 3
+      },
+      "retrieval_time": 0.04325532913208008,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2038,
+        "completion_tokens": 87,
+        "total_tokens": 2125
+      }
+    },
+    {
+      "question": "What has Melanie painted?",
+      "prediction": "Lake sunrise, horse, sunflower, abstract",
+      "reference": "Horse, sunset, sunrise",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 52,
+        "Caroline": 8
+      },
+      "retrieval_time": 0.04307961463928223,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2323,
+        "completion_tokens": 922,
+        "total_tokens": 3245
+      }
+    },
+    {
+      "question": "What are Melanie's pets' names?",
+      "prediction": "Oliver and Bailey",
+      "reference": "Oliver, Luna, Bailey",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 58,
+        "Caroline": 2
+      },
+      "retrieval_time": 0.0550844669342041,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2197,
+        "completion_tokens": 506,
+        "total_tokens": 2703
+      }
+    },
+    {
+      "question": "When did Caroline apply to adoption agencies?",
+      "prediction": "23 August 2023",
+      "reference": "The week of 23 August 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 56,
+        "Melanie": 4
+      },
+      "retrieval_time": 0.04776573181152344,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2214,
+        "completion_tokens": 74,
+        "total_tokens": 2288
+      }
+    },
+    {
+      "question": "When did Caroline draw a self-portrait?",
+      "prediction": "Week before 23 Aug 2023",
+      "reference": "The week before 23 August 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 51,
+        "Melanie": 9
+      },
+      "retrieval_time": 0.04118704795837402,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2237,
+        "completion_tokens": 317,
+        "total_tokens": 2554
+      }
+    },
+    {
+      "question": "What subject have Caroline and Melanie both painted?",
+      "prediction": "Trees",
+      "reference": "Sunsets",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 29,
+        "Caroline": 31
+      },
+      "retrieval_time": 0.03522634506225586,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2192,
+        "completion_tokens": 1528,
+        "total_tokens": 3720
+      }
+    },
+    {
+      "question": "What symbols are important to Caroline?",
+      "prediction": "Sunflowers, roses, rainbow flag.",
+      "reference": "Rainbow flag, transgender symbol",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 60
+      },
+      "retrieval_time": 0.051218509674072266,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2177,
+        "completion_tokens": 216,
+        "total_tokens": 2393
+      }
+    },
+    {
+      "question": "When did Caroline encounter people on a hike and have a negative experience?",
+      "prediction": "17 August 2023",
+      "reference": "The week before 25 August 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 59,
+        "Melanie": 1
+      },
+      "retrieval_time": 0.03564023971557617,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2217,
+        "completion_tokens": 97,
+        "total_tokens": 2314
+      }
+    },
+    {
+      "question": "When did Melanie make a plate in pottery class?",
+      "prediction": "24 August 2023",
+      "reference": "24 August 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 49,
+        "Caroline": 11
+      },
+      "retrieval_time": 0.03820490837097168,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2215,
+        "completion_tokens": 77,
+        "total_tokens": 2292
+      }
+    },
+    {
+      "question": "Would Caroline be considered religious?",
+      "prediction": "No.",
+      "reference": "Somewhat, but not extremely religious",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 59,
+        "Melanie": 1
+      },
+      "retrieval_time": 0.03591489791870117,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2061,
+        "completion_tokens": 85,
+        "total_tokens": 2146
+      }
+    },
+    {
+      "question": "What instruments does Melanie play?",
+      "prediction": "clarinet and violin",
+      "reference": "clarinet and violin",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 55,
+        "Caroline": 5
+      },
+      "retrieval_time": 0.03466033935546875,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2174,
+        "completion_tokens": 57,
+        "total_tokens": 2231
+      }
+    },
+    {
+      "question": "What musical artists/bands has Melanie seen?",
+      "prediction": "No named artists.",
+      "reference": "Summer Sounds, Matt Patterson",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 56,
+        "Caroline": 4
+      },
+      "retrieval_time": 0.03469085693359375,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2172,
+        "completion_tokens": 250,
+        "total_tokens": 2422
+      }
+    },
+    {
+      "question": "When did Melanie go to the park?",
+      "prediction": "27 August 2023",
+      "reference": "27 August 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 60
+      },
+      "retrieval_time": 0.03484344482421875,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2417,
+        "completion_tokens": 81,
+        "total_tokens": 2498
+      }
+    },
+    {
+      "question": "When is Caroline's youth center putting on a talent show?",
+      "prediction": "September 2023",
+      "reference": "September 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 54,
+        "Melanie": 6
+      },
+      "retrieval_time": 0.03464674949645996,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2205,
+        "completion_tokens": 74,
+        "total_tokens": 2279
+      }
+    },
+    {
+      "question": "Would Melanie likely enjoy the song \"The Four Seasons\" by Vivaldi?",
+      "prediction": "Yes, she would enjoy it.",
+      "reference": "Yes; it's classical music",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 57,
+        "Caroline": 3
+      },
+      "retrieval_time": 0.038720130920410156,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2097,
+        "completion_tokens": 108,
+        "total_tokens": 2205
+      }
+    },
+    {
+      "question": "What are some changes Caroline has faced during her transition journey?",
+      "prediction": "Relationships changed, some friends left.",
+      "reference": "Changes to her body, losing unsupportive friends",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 56,
+        "Melanie": 4
+      },
+      "retrieval_time": 0.04318118095397949,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2142,
+        "completion_tokens": 372,
+        "total_tokens": 2514
+      }
+    },
+    {
+      "question": "What does Melanie do with her family on hikes?",
+      "prediction": "Explore forests and mountains.",
+      "reference": "Roast marshmallows, tell stories",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 58,
+        "Caroline": 2
+      },
+      "retrieval_time": 0.04279208183288574,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2370,
+        "completion_tokens": 376,
+        "total_tokens": 2746
+      }
+    },
+    {
+      "question": "When did Caroline go biking with friends?",
+      "prediction": "9-10 September 2023",
+      "reference": "The weekend before 13 September 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 53,
+        "Melanie": 7
+      },
+      "retrieval_time": 0.04505276679992676,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2099,
+        "completion_tokens": 232,
+        "total_tokens": 2331
+      }
+    },
+    {
+      "question": "How long has Melanie been practicing art?",
+      "prediction": "Seven years",
+      "reference": "Since 2016",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 54,
+        "Caroline": 6
+      },
+      "retrieval_time": 0.03815269470214844,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2311,
+        "completion_tokens": 102,
+        "total_tokens": 2413
+      }
+    },
+    {
+      "question": "What personality traits might Melanie say Caroline has?",
+      "prediction": "Brave, inspiring, courageous.",
+      "reference": "Thoughtful, authentic, driven",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 24,
+        "Melanie": 36
+      },
+      "retrieval_time": 0.046743154525756836,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2015,
+        "completion_tokens": 173,
+        "total_tokens": 2188
+      }
+    },
+    {
+      "question": "What transgender-specific events has Caroline attended?",
+      "prediction": "Transgender conference and poetry reading.",
+      "reference": "Poetry reading, conference",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 54,
+        "Melanie": 6
+      },
+      "retrieval_time": 0.034902334213256836,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2293,
+        "completion_tokens": 143,
+        "total_tokens": 2436
+      }
+    },
+    {
+      "question": "What book did Melanie read from Caroline's suggestion?",
+      "prediction": "Not mentioned in memories.",
+      "reference": "\"Becoming Nicole\"",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 37,
+        "Caroline": 23
+      },
+      "retrieval_time": 0.0392003059387207,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2041,
+        "completion_tokens": 122,
+        "total_tokens": 2163
+      }
+    },
+    {
+      "question": "When did Melanie's friend adopt a child?",
+      "prediction": "2022",
+      "reference": 2022,
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 56,
+        "Caroline": 4
+      },
+      "retrieval_time": 0.03863382339477539,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2411,
+        "completion_tokens": 94,
+        "total_tokens": 2505
+      }
+    },
+    {
+      "question": "When did Melanie get hurt?",
+      "prediction": "September 2023",
+      "reference": "September 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 55,
+        "Caroline": 5
+      },
+      "retrieval_time": 0.0344700813293457,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2289,
+        "completion_tokens": 73,
+        "total_tokens": 2362
+      }
+    },
+    {
+      "question": "When did Melanie's family go on a roadtrip?",
+      "prediction": "October 14-15, 2023",
+      "reference": "The weekend before 20 October 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 58,
+        "Caroline": 2
+      },
+      "retrieval_time": 0.03462100028991699,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2420,
+        "completion_tokens": 155,
+        "total_tokens": 2575
+      }
+    },
+    {
+      "question": "How many children does Melanie have?",
+      "prediction": "Three children",
+      "reference": 3,
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 59,
+        "Caroline": 1
+      },
+      "retrieval_time": 0.03513479232788086,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2387,
+        "completion_tokens": 354,
+        "total_tokens": 2741
+      }
+    },
+    {
+      "question": "When did Melanie go on a hike after the roadtrip?",
+      "prediction": "19 October 2023",
+      "reference": "19 October 2023",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 58,
+        "Caroline": 2
+      },
+      "retrieval_time": 0.03763270378112793,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2405,
+        "completion_tokens": 188,
+        "total_tokens": 2593
+      }
+    },
+    {
+      "question": "Would Melanie go on another roadtrip soon?",
+      "prediction": "No, not indicated.",
+      "reference": "Likely no; since this one went badly",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 56,
+        "Caroline": 4
+      },
+      "retrieval_time": 0.03542447090148926,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2213,
+        "completion_tokens": 240,
+        "total_tokens": 2453
+      }
+    },
+    {
+      "question": "What items has Melanie bought?",
+      "prediction": "Pink sneakers and figurines.",
+      "reference": "Figurines, shoes",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 52,
+        "Caroline": 8
+      },
+      "retrieval_time": 0.03650498390197754,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2205,
+        "completion_tokens": 121,
+        "total_tokens": 2326
+      }
+    },
+    {
+      "question": "When did Caroline pass the adoption interview?",
+      "prediction": "20 October 2023.",
+      "reference": "The Friday before 22 October 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 56,
+        "Melanie": 4
+      },
+      "retrieval_time": 0.03441143035888672,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2195,
+        "completion_tokens": 85,
+        "total_tokens": 2280
+      }
+    },
+    {
+      "question": "When did Melanie buy the figurines?",
+      "prediction": "",
+      "reference": "21 October 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 54,
+        "Caroline": 6
+      },
+      "retrieval_time": 0.03521108627319336,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2319,
+        "completion_tokens": 99,
+        "total_tokens": 2418
+      }
+    },
+    {
+      "question": "Would Caroline want to move back to her home country soon?",
+      "prediction": "No evidence of wanting to return.",
+      "reference": "No; she's in the process of adopting children.",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 54,
+        "Melanie": 6
+      },
+      "retrieval_time": 0.03778958320617676,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2088,
+        "completion_tokens": 100,
+        "total_tokens": 2188
+      }
+    },
+    {
+      "question": "What did the charity race raise awareness for?",
+      "prediction": "Mental health",
+      "reference": "mental health",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 15,
+        "Caroline": 45
+      },
+      "retrieval_time": 0.03523612022399902,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2280,
+        "completion_tokens": 76,
+        "total_tokens": 2356
+      }
+    },
+    {
+      "question": "What did Melanie realize after the charity race?",
+      "prediction": "Importance of self-care",
+      "reference": "self-care is important",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 52,
+        "Caroline": 8
+      },
+      "retrieval_time": 0.03669428825378418,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2179,
+        "completion_tokens": 128,
+        "total_tokens": 2307
+      }
+    },
+    {
+      "question": "How does Melanie prioritize self-care?",
+      "prediction": "Realizes self-care helps family.",
+      "reference": "by carving out some me-time each day for activities like running, reading, or playing the violin",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 56,
+        "Caroline": 4
+      },
+      "retrieval_time": 0.0400388240814209,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2060,
+        "completion_tokens": 184,
+        "total_tokens": 2244
+      }
+    },
+    {
+      "question": "What are Caroline's plans for the summer?",
+      "prediction": "Summer trip or outing.",
+      "reference": "researching adoption agencies",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 59,
+        "Melanie": 1
+      },
+      "retrieval_time": 0.03470277786254883,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2155,
+        "completion_tokens": 150,
+        "total_tokens": 2305
+      }
+    },
+    {
+      "question": "What type of individuals does the adoption agency Caroline is considering support?",
+      "prediction": "",
+      "reference": "LGBTQ+ individuals",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 54,
+        "Melanie": 6
+      },
+      "retrieval_time": 0.03861212730407715,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": ""
+      },
+      "token_usage": {
+        "prompt_tokens": 2195,
+        "completion_tokens": 73,
+        "total_tokens": 2268
+      }
+    },
+    {
+      "question": "Why did Caroline choose the adoption agency?",
+      "prediction": "",
+      "reference": "because of their inclusivity and support for LGBTQ+ individuals",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 53,
+        "Melanie": 7
+      },
+      "retrieval_time": 0.03577280044555664,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2151,
+        "completion_tokens": 76,
+        "total_tokens": 2227
+      }
+    },
+    {
+      "question": "What is Caroline excited about in the adoption process?",
+      "prediction": "Passing the adoption agency interviews.",
+      "reference": "creating a family for kids who need one",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 54,
+        "Melanie": 6
+      },
+      "retrieval_time": 0.03506588935852051,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2149,
+        "completion_tokens": 114,
+        "total_tokens": 2263
+      }
+    },
+    {
+      "question": "What does Melanie think about Caroline's decision to adopt?",
+      "prediction": "Melanie supports her decision.",
+      "reference": "she thinks Caroline is doing something amazing and will be an awesome mom",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 38,
+        "Caroline": 22
+      },
+      "retrieval_time": 0.034462690353393555,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 1992,
+        "completion_tokens": 134,
+        "total_tokens": 2126
+      }
+    },
+    {
+      "question": "How long have Mel and her husband been married?",
+      "prediction": "5 years",
+      "reference": "Mel and her husband have been married for 5 years.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 45,
+        "Caroline": 15
+      },
+      "retrieval_time": 0.03794431686401367,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2302,
+        "completion_tokens": 126,
+        "total_tokens": 2428
+      }
+    },
+    {
+      "question": "What does Caroline's necklace symbolize?",
+      "prediction": "Love, faith, and strength",
+      "reference": "love, faith, and strength",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 55,
+        "Melanie": 5
+      },
+      "retrieval_time": 0.04070401191711426,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2164,
+        "completion_tokens": 106,
+        "total_tokens": 2270
+      }
+    },
+    {
+      "question": "What country is Caroline's grandma from?",
+      "prediction": "",
+      "reference": "Sweden",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 51,
+        "Melanie": 9
+      },
+      "retrieval_time": 0.034734487533569336,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2026,
+        "completion_tokens": 51,
+        "total_tokens": 2077
+      }
+    },
+    {
+      "question": "What was grandma's gift to Caroline?",
+      "prediction": "",
+      "reference": "necklace",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 57,
+        "Melanie": 3
+      },
+      "retrieval_time": 0.03452134132385254,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2027,
+        "completion_tokens": 67,
+        "total_tokens": 2094
+      }
+    },
+    {
+      "question": "What is Melanie's hand-painted bowl a reminder of?",
+      "prediction": "Art and self-expression",
+      "reference": "art and self-expression",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 47,
+        "Caroline": 13
+      },
+      "retrieval_time": 0.035163164138793945,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2319,
+        "completion_tokens": 548,
+        "total_tokens": 2867
+      }
+    },
+    {
+      "question": "What did Melanie and her family do while camping?",
+      "prediction": "Explored nature, roasted marshmallows, hiked.",
+      "reference": "explored nature, roasted marshmallows, and went on a hike",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 58,
+        "Caroline": 2
+      },
+      "retrieval_time": 0.0358123779296875,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2451,
+        "completion_tokens": 328,
+        "total_tokens": 2779
+      }
+    },
+    {
+      "question": "What kind of counseling and mental health services is Caroline interested in pursuing?",
+      "prediction": "Working with transgender people.",
+      "reference": "working with trans people, helping them accept themselves and supporting their mental health",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 54,
+        "Melanie": 6
+      },
+      "retrieval_time": 0.036260128021240234,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2257,
+        "completion_tokens": 212,
+        "total_tokens": 2469
+      }
+    },
+    {
+      "question": "What workshop did Caroline attend recently?",
+      "prediction": "LGBTQ conference.",
+      "reference": "LGBTQ+ counseling workshop",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 57,
+        "Melanie": 3
+      },
+      "retrieval_time": 0.03581953048706055,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2159,
+        "completion_tokens": 462,
+        "total_tokens": 2621
+      }
+    },
+    {
+      "question": "What was discussed in the LGBTQ+ counseling workshop?",
+      "prediction": "Therapeutic methods for trans people.",
+      "reference": "therapeutic methods and how to best work with trans people",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 50,
+        "Melanie": 10
+      },
+      "retrieval_time": 0.03674960136413574,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2441,
+        "completion_tokens": 98,
+        "total_tokens": 2539
+      }
+    },
+    {
+      "question": "What motivated Caroline to pursue counseling?",
+      "prediction": "Her own support journey.",
+      "reference": "her own journey and the support she received, and how counseling improved her life",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 57,
+        "Melanie": 3
+      },
+      "retrieval_time": 0.03570103645324707,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2194,
+        "completion_tokens": 198,
+        "total_tokens": 2392
+      }
+    },
+    {
+      "question": "What kind of place does Caroline want to create for people?",
+      "prediction": "A safe, inviting place.",
+      "reference": "a safe and inviting place for people to grow",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 55,
+        "Melanie": 5
+      },
+      "retrieval_time": 0.040926456451416016,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2123,
+        "completion_tokens": 153,
+        "total_tokens": 2276
+      }
+    },
+    {
+      "question": "Did Melanie make the black and white bowl in the photo?",
+      "prediction": "Yes, Melanie made it.",
+      "reference": "Yes",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 46,
+        "Caroline": 14
+      },
+      "retrieval_time": 0.03606390953063965,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2226,
+        "completion_tokens": 80,
+        "total_tokens": 2306
+      }
+    },
+    {
+      "question": "What kind of books does Caroline have in her library?",
+      "prediction": "Classics, diverse cultures, educational.",
+      "reference": "kids' books - classics, stories from different cultures, educational books",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 51,
+        "Melanie": 9
+      },
+      "retrieval_time": 0.035976409912109375,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2147,
+        "completion_tokens": 121,
+        "total_tokens": 2268
+      }
+    },
+    {
+      "question": "What was Melanie's favorite book from her childhood?",
+      "prediction": "Charlotte's Web",
+      "reference": "\"Charlotte's Web\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 52,
+        "Caroline": 8
+      },
+      "retrieval_time": 0.03853106498718262,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2097,
+        "completion_tokens": 60,
+        "total_tokens": 2157
+      }
+    },
+    {
+      "question": "What book did Caroline recommend to Melanie?",
+      "prediction": "Not specified.",
+      "reference": "\"Becoming Nicole\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 37,
+        "Caroline": 23
+      },
+      "retrieval_time": 0.04115653038024902,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2022,
+        "completion_tokens": 187,
+        "total_tokens": 2209
+      }
+    },
+    {
+      "question": "What did Caroline take away from the book \"Becoming Nicole\"?",
+      "prediction": "Hope for her path.",
+      "reference": "Lessons on self-acceptance and finding support",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 51,
+        "Melanie": 9
+      },
+      "retrieval_time": 0.0360414981842041,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2113,
+        "completion_tokens": 161,
+        "total_tokens": 2274
+      }
+    },
+    {
+      "question": "What are the new shoes that Melanie got used for?",
+      "prediction": "Running.",
+      "reference": "Running",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 52,
+        "Caroline": 8
+      },
+      "retrieval_time": 0.03719973564147949,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2290,
+        "completion_tokens": 71,
+        "total_tokens": 2361
+      }
+    },
+    {
+      "question": "What is Melanie's reason for getting into running?",
+      "prediction": "To destress and clear mind.",
+      "reference": "To de-stress and clear her mind",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 55,
+        "Caroline": 5
+      },
+      "retrieval_time": 0.03521466255187988,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2085,
+        "completion_tokens": 204,
+        "total_tokens": 2289
+      }
+    },
+    {
+      "question": "What does Melanie say running has been great for?",
+      "prediction": "Mental health",
+      "reference": "Her mental health",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 8,
+        "Melanie": 52
+      },
+      "retrieval_time": 0.039467573165893555,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2086,
+        "completion_tokens": 180,
+        "total_tokens": 2266
+      }
+    },
+    {
+      "question": "What did Mel and her kids make during the pottery workshop?",
+      "prediction": "a cup with dog face",
+      "reference": "pots",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 45,
+        "Caroline": 15
+      },
+      "retrieval_time": 0.03915548324584961,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2223,
+        "completion_tokens": 225,
+        "total_tokens": 2448
+      }
+    },
+    {
+      "question": "What kind of pot did Mel and her kids make with clay?",
+      "prediction": "A cup with a dog face.",
+      "reference": "a cup with a dog face on it",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 46,
+        "Caroline": 14
+      },
+      "retrieval_time": 0.03550076484680176,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2279,
+        "completion_tokens": 145,
+        "total_tokens": 2424
+      }
+    },
+    {
+      "question": "What creative project do Mel and her kids do together besides pottery?",
+      "prediction": "Painting with her kids.",
+      "reference": "painting",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 45,
+        "Caroline": 15
+      },
+      "retrieval_time": 0.03460526466369629,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2287,
+        "completion_tokens": 79,
+        "total_tokens": 2366
+      }
+    },
+    {
+      "question": "What did Mel and her kids paint in their latest project in July 2023?",
+      "prediction": "Sunset and palm tree",
+      "reference": "a sunset with a palm tree",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 46,
+        "Caroline": 14
+      },
+      "retrieval_time": 0.0347442626953125,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2371,
+        "completion_tokens": 87,
+        "total_tokens": 2458
+      }
+    },
+    {
+      "question": "What did Caroline see at the council meeting for adoption?",
+      "prediction": "an adoption council meeting",
+      "reference": "many people wanting to create loving homes for children in need",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 58,
+        "Melanie": 2
+      },
+      "retrieval_time": 0.03943300247192383,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2167,
+        "completion_tokens": 442,
+        "total_tokens": 2609
+      }
+    },
+    {
+      "question": "What do sunflowers represent according to Caroline?",
+      "prediction": "Warmth and happiness.",
+      "reference": "warmth and happiness",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 51,
+        "Melanie": 9
+      },
+      "retrieval_time": 0.0386660099029541,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2167,
+        "completion_tokens": 53,
+        "total_tokens": 2220
+      }
+    },
+    {
+      "question": "Why are flowers important to Melanie?",
+      "prediction": "To appreciate small moments.",
+      "reference": "They remind her to appreciate the small moments and were a part of her wedding decor",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 56,
+        "Caroline": 4
+      },
+      "retrieval_time": 0.03562188148498535,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2266,
+        "completion_tokens": 504,
+        "total_tokens": 2770
+      }
+    },
+    {
+      "question": "What inspired Caroline's painting for the art show?",
+      "prediction": "Visiting an LGBTQ center.",
+      "reference": "visiting an LGBTQ center and wanting to capture unity and strength",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 48,
+        "Melanie": 12
+      },
+      "retrieval_time": 0.03632616996765137,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2249,
+        "completion_tokens": 86,
+        "total_tokens": 2335
+      }
+    },
+    {
+      "question": "How often does Melanie go to the beach with her kids?",
+      "prediction": "Once a year.",
+      "reference": "once or twice a year",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 58,
+        "Caroline": 2
+      },
+      "retrieval_time": 0.035684823989868164,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2409,
+        "completion_tokens": 87,
+        "total_tokens": 2496
+      }
+    },
+    {
+      "question": "What did Melanie and her family see during their camping trip last year?",
+      "prediction": "Perseid meteor shower",
+      "reference": "Perseid meteor shower",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 59,
+        "Caroline": 1
+      },
+      "retrieval_time": 0.041355133056640625,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2471,
+        "completion_tokens": 157,
+        "total_tokens": 2628
+      }
+    },
+    {
+      "question": "How did Melanie feel while watching the meteor shower?",
+      "prediction": "Awe-inspired and at one.",
+      "reference": "in awe of the universe",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 6,
+        "Melanie": 54
+      },
+      "retrieval_time": 0.04415154457092285,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2227,
+        "completion_tokens": 236,
+        "total_tokens": 2463
+      }
+    },
+    {
+      "question": "Whose birthday did Melanie celebrate recently?",
+      "prediction": "Her daughter's birthday",
+      "reference": "Melanie's daughter",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 54,
+        "Caroline": 6
+      },
+      "retrieval_time": 0.03981733322143555,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2334,
+        "completion_tokens": 82,
+        "total_tokens": 2416
+      }
+    },
+    {
+      "question": "Who performed at the concert at Melanie's daughter's birthday?",
+      "prediction": "Not mentioned.",
+      "reference": "Matt Patterson",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 52,
+        "Caroline": 8
+      },
+      "retrieval_time": 0.036077022552490234,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2320,
+        "completion_tokens": 311,
+        "total_tokens": 2631
+      }
+    },
+    {
+      "question": "Why did Melanie choose to use colors and patterns in her pottery project?",
+      "prediction": "To express her emotions.",
+      "reference": "She wanted to catch the eye and make people smile.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 51,
+        "Caroline": 9
+      },
+      "retrieval_time": 0.03581094741821289,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2307,
+        "completion_tokens": 904,
+        "total_tokens": 3211
+      }
+    },
+    {
+      "question": "What pet does Caroline have?",
+      "prediction": "",
+      "reference": "guinea pig",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 58,
+        "Melanie": 2
+      },
+      "retrieval_time": 0.036862850189208984,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2028,
+        "completion_tokens": 122,
+        "total_tokens": 2150
+      }
+    },
+    {
+      "question": "What pets does Melanie have?",
+      "prediction": "A dog and a cat.",
+      "reference": "Two cats and a dog",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 58,
+        "Caroline": 2
+      },
+      "retrieval_time": 0.03496384620666504,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2160,
+        "completion_tokens": 236,
+        "total_tokens": 2396
+      }
+    },
+    {
+      "question": "Where did Oliver hide his bone once?",
+      "prediction": "In a slipper.",
+      "reference": "In Melanie's slipper",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 35,
+        "Caroline": 25
+      },
+      "retrieval_time": 0.034473419189453125,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2238,
+        "completion_tokens": 51,
+        "total_tokens": 2289
+      }
+    },
+    {
+      "question": "What activity did Caroline used to do with her dad?",
+      "prediction": "Horseback riding",
+      "reference": "Horseback riding",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 57,
+        "Melanie": 3
+      },
+      "retrieval_time": 0.036560773849487305,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2054,
+        "completion_tokens": 62,
+        "total_tokens": 2116
+      }
+    },
+    {
+      "question": "What did Caroline make for a local church?",
+      "prediction": "Not mentioned in memories.",
+      "reference": "a stained glass window",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 60
+      },
+      "retrieval_time": 0.04025983810424805,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2065,
+        "completion_tokens": 104,
+        "total_tokens": 2169
+      }
+    },
+    {
+      "question": "What did Caroline find in her neighborhood during her walk?",
+      "prediction": "Rainbow sidewalk",
+      "reference": "a rainbow sidewalk",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 50,
+        "Melanie": 10
+      },
+      "retrieval_time": 0.03616166114807129,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2176,
+        "completion_tokens": 138,
+        "total_tokens": 2314
+      }
+    },
+    {
+      "question": "Which song motivates Caroline to be courageous?",
+      "prediction": "Brave by Sara Bareilles",
+      "reference": "Brave by Sara Bareilles",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 48,
+        "Melanie": 12
+      },
+      "retrieval_time": 0.03631711006164551,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2199,
+        "completion_tokens": 89,
+        "total_tokens": 2288
+      }
+    },
+    {
+      "question": "Which  classical musicians does Melanie enjoy listening to?",
+      "prediction": "Bach and Mozart",
+      "reference": "Bach and Mozart",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 50,
+        "Caroline": 10
+      },
+      "retrieval_time": 0.0354006290435791,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2041,
+        "completion_tokens": 74,
+        "total_tokens": 2115
+      }
+    },
+    {
+      "question": "Who is Melanie a fan of in terms of modern music?",
+      "prediction": "Ed Sheeran",
+      "reference": "Ed Sheeran",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 56,
+        "Caroline": 4
+      },
+      "retrieval_time": 0.0355687141418457,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2100,
+        "completion_tokens": 65,
+        "total_tokens": 2165
+      }
+    },
+    {
+      "question": "How long has Melanie been creating art?",
+      "prediction": "7 years",
+      "reference": "7 years",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 53,
+        "Caroline": 7
+      },
+      "retrieval_time": 0.039101600646972656,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2354,
+        "completion_tokens": 115,
+        "total_tokens": 2469
+      }
+    },
+    {
+      "question": "What precautionary sign did Melanie see at the café?",
+      "prediction": "Someone not to leave",
+      "reference": "A sign stating that someone is not being able to leave",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 52,
+        "Caroline": 8
+      },
+      "retrieval_time": 0.03664803504943848,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2188,
+        "completion_tokens": 362,
+        "total_tokens": 2550
+      }
+    },
+    {
+      "question": "What advice does Caroline give for getting started with adoption?",
+      "prediction": "Research an adoption agency.",
+      "reference": "Do research, find an adoption agency or lawyer, gather necessary documents, and prepare emotionally.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 49,
+        "Melanie": 11
+      },
+      "retrieval_time": 0.034714460372924805,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2220,
+        "completion_tokens": 167,
+        "total_tokens": 2387
+      }
+    },
+    {
+      "question": "What setback did Melanie face in October 2023?",
+      "prediction": "Hurt and paused pottery.",
+      "reference": "She got hurt and had to take a break from pottery.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 56,
+        "Caroline": 4
+      },
+      "retrieval_time": 0.03459000587463379,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2363,
+        "completion_tokens": 100,
+        "total_tokens": 2463
+      }
+    },
+    {
+      "question": "What does Melanie do to keep herself busy during her pottery break?",
+      "prediction": "Painting and reading",
+      "reference": "Read a book and paint.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 53,
+        "Caroline": 7
+      },
+      "retrieval_time": 0.035089731216430664,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2195,
+        "completion_tokens": 138,
+        "total_tokens": 2333
+      }
+    },
+    {
+      "question": "What painting did Melanie show to Caroline on October 13, 2023?",
+      "prediction": "Sunset painting",
+      "reference": "A painting inspired by sunsets with a pink sky.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 31,
+        "Melanie": 29
+      },
+      "retrieval_time": 0.04522204399108887,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2271,
+        "completion_tokens": 262,
+        "total_tokens": 2533
+      }
+    },
+    {
+      "question": "What kind of painting did Caroline share with Melanie on October 13, 2023?",
+      "prediction": "No painting shared.",
+      "reference": "An abstract painting with blue streaks on a wall.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 26,
+        "Caroline": 34
+      },
+      "retrieval_time": 0.034833669662475586,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2277,
+        "completion_tokens": 304,
+        "total_tokens": 2581
+      }
+    },
+    {
+      "question": "What was the poetry reading that Caroline attended about?",
+      "prediction": "Transgender poetry reading.",
+      "reference": "It was a transgender poetry reading where transgender people shared their stories.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 58,
+        "Melanie": 2
+      },
+      "retrieval_time": 0.036879777908325195,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2131,
+        "completion_tokens": 40,
+        "total_tokens": 2171
+      }
+    },
+    {
+      "question": "What did the posters at the poetry reading say?",
+      "prediction": "Trans Lives Matter",
+      "reference": "\"Trans Lives Matter\"",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 45,
+        "Melanie": 15
+      },
+      "retrieval_time": 0.03449273109436035,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2403,
+        "completion_tokens": 75,
+        "total_tokens": 2478
+      }
+    },
+    {
+      "question": "What does Caroline's drawing symbolize for her?",
+      "prediction": "Freedom and true self.",
+      "reference": "Freedom and being true to herself.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Caroline": 50,
+        "Melanie": 10
+      },
+      "retrieval_time": 0.04549384117126465,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2247,
+        "completion_tokens": 219,
+        "total_tokens": 2466
+      }
+    },
+    {
+      "question": "How do Melanie and Caroline describe their journey through life together?",
+      "prediction": "Amazing and inspiring.",
+      "reference": "An ongoing adventure of learning and growing.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 37,
+        "Caroline": 23
+      },
+      "retrieval_time": 0.039216041564941406,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2026,
+        "completion_tokens": 369,
+        "total_tokens": 2395
+      }
+    },
+    {
+      "question": "What happened to Melanie's son on their road trip?",
+      "prediction": "Scary accident, but okay.",
+      "reference": "He got into an accident",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 57,
+        "Caroline": 3
+      },
+      "retrieval_time": 0.03700447082519531,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2372,
+        "completion_tokens": 119,
+        "total_tokens": 2491
+      }
+    },
+    {
+      "question": "How did Melanie's son handle the accident?",
+      "prediction": "He was okay.",
+      "reference": "He was scared but reassured by his family",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 55,
+        "Caroline": 5
+      },
+      "retrieval_time": 0.0365450382232666,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2356,
+        "completion_tokens": 129,
+        "total_tokens": 2485
+      }
+    },
+    {
+      "question": "How did Melanie feel about her family after the accident?",
+      "prediction": "Her children are her motivation.",
+      "reference": "They are important and mean the world to her",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 53,
+        "Caroline": 7
+      },
+      "retrieval_time": 0.03500080108642578,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2220,
+        "completion_tokens": 463,
+        "total_tokens": 2683
+      }
+    },
+    {
+      "question": "How did Melanie's children handle the accident?",
+      "prediction": "They were reassured and okay.",
+      "reference": "They were scared but resilient",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 56,
+        "Caroline": 4
+      },
+      "retrieval_time": 0.04468035697937012,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2346,
+        "completion_tokens": 439,
+        "total_tokens": 2785
+      }
+    },
+    {
+      "question": "How did Melanie feel after the accident?",
+      "prediction": "Glad they are there.",
+      "reference": "Grateful and thankful for her family",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 53,
+        "Caroline": 7
+      },
+      "retrieval_time": 0.03488802909851074,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2116,
+        "completion_tokens": 687,
+        "total_tokens": 2803
+      }
+    },
+    {
+      "question": "What was Melanie's reaction to her children enjoying the Grand Canyon?",
+      "prediction": "Reaction not recorded.",
+      "reference": "She was happy and thankful",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 60
+      },
+      "retrieval_time": 0.035920143127441406,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2344,
+        "completion_tokens": 279,
+        "total_tokens": 2623
+      }
+    },
+    {
+      "question": "What do Melanie's family give her?",
+      "prediction": "Motivation and support",
+      "reference": "Strength and motivation",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 54,
+        "Caroline": 6
+      },
+      "retrieval_time": 0.03544783592224121,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2278,
+        "completion_tokens": 140,
+        "total_tokens": 2418
+      }
+    },
+    {
+      "question": "How did Melanie feel about her family supporting her?",
+      "prediction": "Supported and loved.",
+      "reference": "She appreciated them a lot",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 51,
+        "Caroline": 9
+      },
+      "retrieval_time": 0.03728985786437988,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2118,
+        "completion_tokens": 144,
+        "total_tokens": 2262
+      }
+    },
+    {
+      "question": "What did Melanie do after the road trip to relax?",
+      "prediction": "Went for a trail walk.",
+      "reference": "Went on a nature walk or hike",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Melanie": 57,
+        "Caroline": 3
+      },
+      "retrieval_time": 0.03665661811828613,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2337,
+        "completion_tokens": 77,
+        "total_tokens": 2414
+      }
+    }
+  ],
+  "token_stats": {
+    "total_prompt_tokens": 338447,
+    "total_completion_tokens": 34293,
+    "total_tokens": 372740,
+    "api_calls": 152
+  }
+}

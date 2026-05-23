@@ -1,0 +1,3200 @@
+{
+  "sample_id": "conv-41",
+  "results": [
+    {
+      "question": "Who did Maria have dinner with on May 3, 2023?",
+      "prediction": "Her mom",
+      "reference": "her mother",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 44,
+        "John": 16
+      },
+      "retrieval_time": 0.04125094413757324,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2308,
+        "completion_tokens": 77,
+        "total_tokens": 2385
+      }
+    },
+    {
+      "question": "When did Maria donate her car?",
+      "prediction": "",
+      "reference": "21 December 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 41,
+        "John": 19
+      },
+      "retrieval_time": 0.0483698844909668,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2191,
+        "completion_tokens": 67,
+        "total_tokens": 2258
+      }
+    },
+    {
+      "question": "What martial arts has John done?",
+      "prediction": "Kickboxing and taekwondo.",
+      "reference": "Kickboxing, Taekwondo",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 54,
+        "Maria": 6
+      },
+      "retrieval_time": 0.04248929023742676,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2189,
+        "completion_tokens": 115,
+        "total_tokens": 2304
+      }
+    },
+    {
+      "question": "What type of volunteering have John and Maria both done?",
+      "prediction": "Food distribution",
+      "reference": "Volunteering at a homeless shelter",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 29,
+        "Maria": 31
+      },
+      "retrieval_time": 0.045044898986816406,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2105,
+        "completion_tokens": 304,
+        "total_tokens": 2409
+      }
+    },
+    {
+      "question": "When did John join the online support group?",
+      "prediction": "December 2022",
+      "reference": "The week before 1 January 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 58,
+        "Maria": 2
+      },
+      "retrieval_time": 0.04526782035827637,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2209,
+        "completion_tokens": 220,
+        "total_tokens": 2429
+      }
+    },
+    {
+      "question": "When did Maria go to the beach?",
+      "prediction": "December 2022",
+      "reference": "December 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 20,
+        "Maria": 40
+      },
+      "retrieval_time": 0.0484316349029541,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2324,
+        "completion_tokens": 303,
+        "total_tokens": 2627
+      }
+    },
+    {
+      "question": "Where has Maria made friends?",
+      "prediction": "with fellow volunteers",
+      "reference": "homeless shelter, gym, church",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 45,
+        "John": 15
+      },
+      "retrieval_time": 0.041814327239990234,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2114,
+        "completion_tokens": 285,
+        "total_tokens": 2399
+      }
+    },
+    {
+      "question": "What items des John mention having as a child?",
+      "prediction": "doll and film camera",
+      "reference": "A doll, a film camera",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 46,
+        "Maria": 14
+      },
+      "retrieval_time": 0.04119706153869629,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2105,
+        "completion_tokens": 131,
+        "total_tokens": 2236
+      }
+    },
+    {
+      "question": "What might John's financial status be?",
+      "prediction": "Strained due to car repairs.",
+      "reference": "Middle-class or wealthy",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Maria": 1
+      },
+      "retrieval_time": 0.04236459732055664,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2048,
+        "completion_tokens": 65,
+        "total_tokens": 2113
+      }
+    },
+    {
+      "question": "Who gave Maria's family money when she was younger and her family was going through tough times?",
+      "prediction": "Her aunt.",
+      "reference": "Her aunt",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 41,
+        "John": 19
+      },
+      "retrieval_time": 0.05199885368347168,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2055,
+        "completion_tokens": 103,
+        "total_tokens": 2158
+      }
+    },
+    {
+      "question": "When did Maria meet Jean?",
+      "prediction": "24 February 2023",
+      "reference": "February 24, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 38,
+        "John": 22
+      },
+      "retrieval_time": 0.0436863899230957,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2168,
+        "completion_tokens": 60,
+        "total_tokens": 2228
+      }
+    },
+    {
+      "question": "What people has Maria met and helped while volunteering?",
+      "prediction": "Jean",
+      "reference": "David, Jean, Cindy, Laura",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 50,
+        "John": 10
+      },
+      "retrieval_time": 0.04355907440185547,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2295,
+        "completion_tokens": 211,
+        "total_tokens": 2506
+      }
+    },
+    {
+      "question": "What test has John taken multiple times?",
+      "prediction": "military aptitude test",
+      "reference": "The military aptitude test",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 56,
+        "Maria": 4
+      },
+      "retrieval_time": 0.04413294792175293,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2089,
+        "completion_tokens": 314,
+        "total_tokens": 2403
+      }
+    },
+    {
+      "question": "When did Maria's grandmother pass away?",
+      "prediction": "Week before March 6, 2023",
+      "reference": "The week before 6 March 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 42,
+        "John": 18
+      },
+      "retrieval_time": 0.04190564155578613,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2074,
+        "completion_tokens": 217,
+        "total_tokens": 2291
+      }
+    },
+    {
+      "question": "Would John be considered a patriotic person?",
+      "prediction": "Yes, he is patriotic.",
+      "reference": "Yes",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 60
+      },
+      "retrieval_time": 0.04203033447265625,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2121,
+        "completion_tokens": 77,
+        "total_tokens": 2198
+      }
+    },
+    {
+      "question": "What writing classes has Maria taken?",
+      "prediction": "Creative writing and poetry",
+      "reference": "Poetry, creative writing",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 48,
+        "John": 12
+      },
+      "retrieval_time": 0.04253125190734863,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2018,
+        "completion_tokens": 78,
+        "total_tokens": 2096
+      }
+    },
+    {
+      "question": "When did John get his degree?",
+      "prediction": "March 2023",
+      "reference": "The week before 2 April 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Maria": 1
+      },
+      "retrieval_time": 0.04096531867980957,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2008,
+        "completion_tokens": 129,
+        "total_tokens": 2137
+      }
+    },
+    {
+      "question": "What might John's degree be in?",
+      "prediction": "Mechanical engineering",
+      "reference": "Political science, Public administration, Public affairs",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 55,
+        "Maria": 5
+      },
+      "retrieval_time": 0.040771484375,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1985,
+        "completion_tokens": 264,
+        "total_tokens": 2249
+      }
+    },
+    {
+      "question": "Who did John go to yoga with?",
+      "prediction": "Rob",
+      "reference": "Rob",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Maria": 7
+      },
+      "retrieval_time": 0.04633736610412598,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2359,
+        "completion_tokens": 77,
+        "total_tokens": 2436
+      }
+    },
+    {
+      "question": "What damages have happened to John's car?",
+      "prediction": "Broke down on 2023-04-07.",
+      "reference": "Broken windshield, Car broke down",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 51,
+        "Maria": 9
+      },
+      "retrieval_time": 0.044286251068115234,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2281,
+        "completion_tokens": 302,
+        "total_tokens": 2583
+      }
+    },
+    {
+      "question": "When did John take a road trip to the Pacific Northwest?",
+      "prediction": "Before 10 April 2023",
+      "reference": "2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 55,
+        "Maria": 5
+      },
+      "retrieval_time": 0.0417630672454834,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2291,
+        "completion_tokens": 466,
+        "total_tokens": 2757
+      }
+    },
+    {
+      "question": "What areas of the U.S. has John been to or is planning to go to?",
+      "prediction": "East Coast",
+      "reference": "Pacific northwest, east coast",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 58,
+        "Maria": 2
+      },
+      "retrieval_time": 0.04670381546020508,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2098,
+        "completion_tokens": 99,
+        "total_tokens": 2197
+      }
+    },
+    {
+      "question": "When did John go to a convention with colleagues?",
+      "prediction": "March 2023",
+      "reference": "March 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 57,
+        "Maria": 3
+      },
+      "retrieval_time": 0.04396367073059082,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2117,
+        "completion_tokens": 121,
+        "total_tokens": 2238
+      }
+    },
+    {
+      "question": "What desserts has Maria made?",
+      "prediction": "",
+      "reference": "Banana split sundae, Peach cobbler",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 44,
+        "John": 16
+      },
+      "retrieval_time": 0.04831886291503906,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2180,
+        "completion_tokens": 133,
+        "total_tokens": 2313
+      }
+    },
+    {
+      "question": "When did John start boot camp with his family?",
+      "prediction": "April 2023",
+      "reference": "April.2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Maria": 1
+      },
+      "retrieval_time": 0.04606056213378906,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2262,
+        "completion_tokens": 168,
+        "total_tokens": 2430
+      }
+    },
+    {
+      "question": "What European countries has Maria been to?",
+      "prediction": "Spain and England.",
+      "reference": "Spain, England",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 41,
+        "John": 19
+      },
+      "retrieval_time": 0.04357457160949707,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2034,
+        "completion_tokens": 95,
+        "total_tokens": 2129
+      }
+    },
+    {
+      "question": "What has Maria done to feel closer to her faith?",
+      "prediction": "Joined church and bought cross necklace",
+      "reference": "Join a local church, buy a cross necklace",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 43,
+        "John": 17
+      },
+      "retrieval_time": 0.04610013961791992,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 1978,
+        "completion_tokens": 211,
+        "total_tokens": 2189
+      }
+    },
+    {
+      "question": "When did John have a party with veterans?",
+      "prediction": "20 May 2023",
+      "reference": "The Friday before 20 May 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Maria": 7
+      },
+      "retrieval_time": 0.050551414489746094,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2266,
+        "completion_tokens": 65,
+        "total_tokens": 2331
+      }
+    },
+    {
+      "question": "What causes does John feel passionate about supporting?",
+      "prediction": "Community and education improvement.",
+      "reference": "Veterans, schools, infrastructure",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 55,
+        "Maria": 5
+      },
+      "retrieval_time": 0.0467381477355957,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2099,
+        "completion_tokens": 203,
+        "total_tokens": 2302
+      }
+    },
+    {
+      "question": "What events is Maria planning for the homeless shelter funraiser?",
+      "prediction": "ring-toss tournament",
+      "reference": "Chili cook-off, ring-toss tournament",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 54,
+        "John": 6
+      },
+      "retrieval_time": 0.04321742057800293,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2358,
+        "completion_tokens": 98,
+        "total_tokens": 2456
+      }
+    },
+    {
+      "question": "What shelters does Maria volunteer at?",
+      "prediction": "",
+      "reference": "The homeless shelter, the dog shelter",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 52,
+        "John": 8
+      },
+      "retrieval_time": 0.04026222229003906,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2285,
+        "completion_tokens": 81,
+        "total_tokens": 2366
+      }
+    },
+    {
+      "question": "When did John get his dog Max?",
+      "prediction": "2013",
+      "reference": "In 2013",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Maria": 7
+      },
+      "retrieval_time": 0.09020829200744629,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2199,
+        "completion_tokens": 194,
+        "total_tokens": 2393
+      }
+    },
+    {
+      "question": "What outdoor activities has John done with his colleagues?",
+      "prediction": "Mountaineering and hiking with workmates.",
+      "reference": "Hiking, mountaineering",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 60
+      },
+      "retrieval_time": 0.04125642776489258,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2379,
+        "completion_tokens": 274,
+        "total_tokens": 2653
+      }
+    },
+    {
+      "question": "What types of yoga has Maria practiced?",
+      "prediction": "Aerial yoga and kundalini yoga",
+      "reference": "Aerial, kundalini",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 43,
+        "John": 17
+      },
+      "retrieval_time": 0.04033303260803223,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2195,
+        "completion_tokens": 180,
+        "total_tokens": 2375
+      }
+    },
+    {
+      "question": "When did Maria join a gym?",
+      "prediction": "Week before 16 June 2023",
+      "reference": "The week before 16 June 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 46,
+        "John": 14
+      },
+      "retrieval_time": 0.04523420333862305,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2189,
+        "completion_tokens": 357,
+        "total_tokens": 2546
+      }
+    },
+    {
+      "question": "What states has Maria vacationed at?",
+      "prediction": "Florida",
+      "reference": "Oregon, Florida",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 38,
+        "John": 22
+      },
+      "retrieval_time": 0.043091535568237305,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2120,
+        "completion_tokens": 318,
+        "total_tokens": 2438
+      }
+    },
+    {
+      "question": "What music events has John attended?",
+      "prediction": "Live music event and violin concert.",
+      "reference": "Live music event, violin concert",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 55,
+        "Maria": 5
+      },
+      "retrieval_time": 0.09521245956420898,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2096,
+        "completion_tokens": 178,
+        "total_tokens": 2274
+      }
+    },
+    {
+      "question": "What events for veterans has John participated in?",
+      "prediction": "March, party, hospital, memorial",
+      "reference": "Petition, march, party, visiting veterans hospital, 5K charity run",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 51,
+        "Maria": 9
+      },
+      "retrieval_time": 0.04898476600646973,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2288,
+        "completion_tokens": 384,
+        "total_tokens": 2672
+      }
+    },
+    {
+      "question": "When did Maria get in a car accident?",
+      "prediction": "2023-07-02",
+      "reference": "July 2, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 41,
+        "John": 19
+      },
+      "retrieval_time": 0.08885359764099121,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2131,
+        "completion_tokens": 90,
+        "total_tokens": 2221
+      }
+    },
+    {
+      "question": "Around which US holiday did Maria get into a car accident?",
+      "prediction": "Independence Day",
+      "reference": "Independence Day",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 40,
+        "John": 20
+      },
+      "retrieval_time": 0.04250001907348633,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2184,
+        "completion_tokens": 79,
+        "total_tokens": 2263
+      }
+    },
+    {
+      "question": "What are the names of John's children?",
+      "prediction": "Kyle",
+      "reference": "Kyle, Sara",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 51,
+        "Maria": 9
+      },
+      "retrieval_time": 0.047553300857543945,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2065,
+        "completion_tokens": 89,
+        "total_tokens": 2154
+      }
+    },
+    {
+      "question": "Does John live close to a beach or the mountains?",
+      "prediction": "Not specified in memories.",
+      "reference": "beach",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 56,
+        "Maria": 4
+      },
+      "retrieval_time": 0.045166730880737305,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2304,
+        "completion_tokens": 352,
+        "total_tokens": 2656
+      }
+    },
+    {
+      "question": "What area was hit by a flood?",
+      "prediction": "tough old area",
+      "reference": "West County",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 39,
+        "Maria": 21
+      },
+      "retrieval_time": 0.04164719581604004,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2424,
+        "completion_tokens": 252,
+        "total_tokens": 2676
+      }
+    },
+    {
+      "question": "When was John's old area hit with a flood?",
+      "prediction": "Late June 2023.",
+      "reference": "The week before 7 July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 55,
+        "Maria": 5
+      },
+      "retrieval_time": 0.04468226432800293,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2200,
+        "completion_tokens": 967,
+        "total_tokens": 3167
+      }
+    },
+    {
+      "question": "What activities has Maria done with her church friends?",
+      "prediction": "Community work, picnic, hiking",
+      "reference": "Hiking, picnic, volunteer work",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 45,
+        "John": 15
+      },
+      "retrieval_time": 0.0552670955657959,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2149,
+        "completion_tokens": 257,
+        "total_tokens": 2406
+      }
+    },
+    {
+      "question": "Would John be open to moving to another country?",
+      "prediction": "No, not indicated.",
+      "reference": "No, he has goals specifically in the U.S. like joining the military and running for office.",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Maria": 1
+      },
+      "retrieval_time": 0.040051937103271484,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2061,
+        "completion_tokens": 275,
+        "total_tokens": 2336
+      }
+    },
+    {
+      "question": "When did Maria go hiking with her church friends?",
+      "prediction": "July 15-16, 2023",
+      "reference": "The weekend before 22 July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 39,
+        "John": 21
+      },
+      "retrieval_time": 0.04153704643249512,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2172,
+        "completion_tokens": 475,
+        "total_tokens": 2647
+      }
+    },
+    {
+      "question": "What exercises has John done?",
+      "prediction": "Yoga, kickboxing, rock climbing, weight training.",
+      "reference": "Weight training, Circuit training, Kickboxing, yoga",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 54,
+        "Maria": 6
+      },
+      "retrieval_time": 0.0406491756439209,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2135,
+        "completion_tokens": 321,
+        "total_tokens": 2456
+      }
+    },
+    {
+      "question": "When did John have his first firefighter call-out?",
+      "prediction": "30 July 2023",
+      "reference": "The sunday before 3` July 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Maria": 1
+      },
+      "retrieval_time": 0.054523468017578125,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2191,
+        "completion_tokens": 146,
+        "total_tokens": 2337
+      }
+    },
+    {
+      "question": "What food item did Maria drop off at the homeless shelter?",
+      "prediction": "Baked goods",
+      "reference": "Cakes",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 48,
+        "John": 12
+      },
+      "retrieval_time": 0.042363643646240234,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2359,
+        "completion_tokens": 64,
+        "total_tokens": 2423
+      }
+    },
+    {
+      "question": "What attributes describe John?",
+      "prediction": "Determined, kind, passionate, caring.",
+      "reference": "Selfless, family-oriented, passionate, rational",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Maria": 8
+      },
+      "retrieval_time": 0.0460965633392334,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2023,
+        "completion_tokens": 186,
+        "total_tokens": 2209
+      }
+    },
+    {
+      "question": "When did Maria start volunteering at the homeless shelter?",
+      "prediction": "August 2022",
+      "reference": "Around August 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 51,
+        "John": 9
+      },
+      "retrieval_time": 0.04153800010681152,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2305,
+        "completion_tokens": 296,
+        "total_tokens": 2601
+      }
+    },
+    {
+      "question": "Who have written notes of gratitude to Maria?",
+      "prediction": "",
+      "reference": "Cindy, Laura",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 36,
+        "John": 24
+      },
+      "retrieval_time": 0.041986942291259766,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2147,
+        "completion_tokens": 100,
+        "total_tokens": 2247
+      }
+    },
+    {
+      "question": "When did John help renovate his hometown community center?",
+      "prediction": "2022",
+      "reference": "2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 58,
+        "Maria": 2
+      },
+      "retrieval_time": 0.04037046432495117,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2190,
+        "completion_tokens": 153,
+        "total_tokens": 2343
+      }
+    },
+    {
+      "question": "When did Maria take up community work with her church friends?",
+      "prediction": "04 August 2023.",
+      "reference": "August 4, 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 41,
+        "John": 19
+      },
+      "retrieval_time": 0.040395259857177734,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2166,
+        "completion_tokens": 72,
+        "total_tokens": 2238
+      }
+    },
+    {
+      "question": "When did Maria receive a medal from the homeless shelter?",
+      "prediction": "Early August 2023",
+      "reference": "The week before 9 August 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 53,
+        "John": 7
+      },
+      "retrieval_time": 0.041483402252197266,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2316,
+        "completion_tokens": 258,
+        "total_tokens": 2574
+      }
+    },
+    {
+      "question": "When did John participate in a 5K charity run?",
+      "prediction": "August 5-6, 2023",
+      "reference": "first weekend of August 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 58,
+        "Maria": 2
+      },
+      "retrieval_time": 0.04013323783874512,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2257,
+        "completion_tokens": 510,
+        "total_tokens": 2767
+      }
+    },
+    {
+      "question": "What causes has John done events for?",
+      "prediction": "Domestic abuse and politics.",
+      "reference": "Toy drive, Community food drive, veterans, domestic violence",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Maria": 1
+      },
+      "retrieval_time": 0.04207634925842285,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2073,
+        "completion_tokens": 524,
+        "total_tokens": 2597
+      }
+    },
+    {
+      "question": "When did Maria get Coco?",
+      "prediction": "28 July 2023",
+      "reference": "Two weeks before 11 August 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 48,
+        "John": 12
+      },
+      "retrieval_time": 0.05033755302429199,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2180,
+        "completion_tokens": 479,
+        "total_tokens": 2659
+      }
+    },
+    {
+      "question": "When did John go on a camping trip with Max?",
+      "prediction": "Summer 2022",
+      "reference": "The summer of 2022",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 54,
+        "Maria": 6
+      },
+      "retrieval_time": 0.04021644592285156,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2283,
+        "completion_tokens": 611,
+        "total_tokens": 2894
+      }
+    },
+    {
+      "question": "What are Maria's dogs' names?",
+      "prediction": "Shadow and Coco",
+      "reference": "Coco, Shadow",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 46,
+        "John": 14
+      },
+      "retrieval_time": 0.040569305419921875,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2063,
+        "completion_tokens": 88,
+        "total_tokens": 2151
+      }
+    },
+    {
+      "question": "When did Maria adopt Shadow?",
+      "prediction": "Around 6 August 2023",
+      "reference": "The week before 13 August 2023",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 46,
+        "John": 14
+      },
+      "retrieval_time": 0.044236183166503906,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2142,
+        "completion_tokens": 358,
+        "total_tokens": 2500
+      }
+    },
+    {
+      "question": "How many dogs has Maria adopted from the dog shelter she volunteers at?",
+      "prediction": "One",
+      "reference": "two",
+      "category": 1,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 55,
+        "John": 5
+      },
+      "retrieval_time": 0.041863441467285156,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2316,
+        "completion_tokens": 335,
+        "total_tokens": 2651
+      }
+    },
+    {
+      "question": "How many weeks passed between Maria adopting Coco and Shadow?",
+      "prediction": "One week",
+      "reference": "two weeks",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 56,
+        "John": 4
+      },
+      "retrieval_time": 0.040554046630859375,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2376,
+        "completion_tokens": 519,
+        "total_tokens": 2895
+      }
+    },
+    {
+      "question": "What job might Maria pursue in the future?",
+      "prediction": "Charity work",
+      "reference": "Shelter coordinator, Counselor",
+      "category": 3,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 48,
+        "John": 12
+      },
+      "retrieval_time": 0.04133963584899902,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2059,
+        "completion_tokens": 249,
+        "total_tokens": 2308
+      }
+    },
+    {
+      "question": "What is John's main focus in local politics?",
+      "prediction": "Improving education infrastructure.",
+      "reference": "Improving education and infrastructure",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 58,
+        "Maria": 2
+      },
+      "retrieval_time": 0.05178117752075195,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2121,
+        "completion_tokens": 95,
+        "total_tokens": 2216
+      }
+    },
+    {
+      "question": "What sparked John's interest in improving education and infrastructure in the community?",
+      "prediction": "Stories from someone fired passion.",
+      "reference": "Seeing how lack of education and crumbling infrastructure affected his neighborhood while growing up.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 60
+      },
+      "retrieval_time": 0.0427398681640625,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2118,
+        "completion_tokens": 104,
+        "total_tokens": 2222
+      }
+    },
+    {
+      "question": "How did the extra funding help the school shown in the photo shared by John?",
+      "prediction": "Enabled repairs and renovations.",
+      "reference": "Enabled needed repairs and renovations, making the learning environment safer and more modern for students.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 57,
+        "Maria": 3
+      },
+      "retrieval_time": 0.04172492027282715,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2409,
+        "completion_tokens": 72,
+        "total_tokens": 2481
+      }
+    },
+    {
+      "question": "What type of workout class did Maria start doing in December 2023?",
+      "prediction": "No information available.",
+      "reference": "aerial yoga",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 51,
+        "John": 9
+      },
+      "retrieval_time": 0.04148435592651367,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2383,
+        "completion_tokens": 211,
+        "total_tokens": 2594
+      }
+    },
+    {
+      "question": "What did Maria donate to a homeless shelter in December 2023?",
+      "prediction": "No donation recorded.",
+      "reference": "old car",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 53,
+        "John": 7
+      },
+      "retrieval_time": 0.05466651916503906,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2392,
+        "completion_tokens": 237,
+        "total_tokens": 2629
+      }
+    },
+    {
+      "question": "What kind of meal did John and his family make together in the photo shared by John?",
+      "prediction": "",
+      "reference": "pizza",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 8,
+        "John": 52
+      },
+      "retrieval_time": 0.04582929611206055,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2374,
+        "completion_tokens": 60,
+        "total_tokens": 2434
+      }
+    },
+    {
+      "question": "What kind of online group did John join?",
+      "prediction": "focused online service group",
+      "reference": "service-focused online group",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 57,
+        "Maria": 3
+      },
+      "retrieval_time": 0.04176974296569824,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2323,
+        "completion_tokens": 180,
+        "total_tokens": 2503
+      }
+    },
+    {
+      "question": "What kind of activities did John and his mates from the online group do as part of their service efforts?",
+      "prediction": "community food drive",
+      "reference": "gave out food and supplies at a homeless shelter, organized a toy drive for kids in need",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Maria": 1
+      },
+      "retrieval_time": 0.06494808197021484,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2298,
+        "completion_tokens": 1187,
+        "total_tokens": 3485
+      }
+    },
+    {
+      "question": "Who inspired Maria to start volunteering?",
+      "prediction": "",
+      "reference": "Her aunt",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 49,
+        "John": 11
+      },
+      "retrieval_time": 0.05941319465637207,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2272,
+        "completion_tokens": 127,
+        "total_tokens": 2399
+      }
+    },
+    {
+      "question": "Why did Maria sit with the little girl at the shelter event in February 2023?",
+      "prediction": "She noticed the girl sad.",
+      "reference": "The girl seemed sad and had no other family",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 48,
+        "John": 12
+      },
+      "retrieval_time": 0.042658329010009766,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2346,
+        "completion_tokens": 104,
+        "total_tokens": 2450
+      }
+    },
+    {
+      "question": "What did Jean go through before meeting Maria?",
+      "prediction": "Divorce, job loss, homelessness.",
+      "reference": "divorce, job loss, homelessness",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 34,
+        "John": 26
+      },
+      "retrieval_time": 0.042412757873535156,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2019,
+        "completion_tokens": 210,
+        "total_tokens": 2229
+      }
+    },
+    {
+      "question": "Why did John decide to run for office again?",
+      "prediction": "Unemployment on his neighbors.",
+      "reference": "saw the impact he could make in the community through politics",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 57,
+        "Maria": 3
+      },
+      "retrieval_time": 0.04477953910827637,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2061,
+        "completion_tokens": 119,
+        "total_tokens": 2180
+      }
+    },
+    {
+      "question": "What activity did John's colleague, Rob, invite him to?",
+      "prediction": "Beginner's yoga class.",
+      "reference": "beginner's yoga class",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 57,
+        "Maria": 3
+      },
+      "retrieval_time": 0.04215073585510254,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2286,
+        "completion_tokens": 56,
+        "total_tokens": 2342
+      }
+    },
+    {
+      "question": "What is the name of John's one-year-old child?",
+      "prediction": "Kyle",
+      "reference": "Kyle",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Maria": 7
+      },
+      "retrieval_time": 0.04212760925292969,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2229,
+        "completion_tokens": 55,
+        "total_tokens": 2284
+      }
+    },
+    {
+      "question": "How often does John take his kids to the park?",
+      "prediction": "A few times a week",
+      "reference": "A few times a week",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 54,
+        "Maria": 6
+      },
+      "retrieval_time": 0.04199934005737305,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2392,
+        "completion_tokens": 119,
+        "total_tokens": 2511
+      }
+    },
+    {
+      "question": "What did Maria make for her home to remind her of a trip to England?",
+      "prediction": "",
+      "reference": "painting of a castle on a hill",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 31,
+        "John": 29
+      },
+      "retrieval_time": 0.046837568283081055,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2224,
+        "completion_tokens": 105,
+        "total_tokens": 2329
+      }
+    },
+    {
+      "question": "Where did Maria get the idea for the castle shadow box in her home?",
+      "prediction": "From a trip to England.",
+      "reference": "England",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 43,
+        "John": 17
+      },
+      "retrieval_time": 0.04471278190612793,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2249,
+        "completion_tokens": 189,
+        "total_tokens": 2438
+      }
+    },
+    {
+      "question": "What did John receive a certificate for?",
+      "prediction": "",
+      "reference": "completion of a university degree",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 56,
+        "Maria": 4
+      },
+      "retrieval_time": 0.04242348670959473,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 1966,
+        "completion_tokens": 113,
+        "total_tokens": 2079
+      }
+    },
+    {
+      "question": "What areas is John particularly interested in for policymaking?",
+      "prediction": "Education reform and infrastructure",
+      "reference": "education and infrastructure",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Maria": 1
+      },
+      "retrieval_time": 0.04462432861328125,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2089,
+        "completion_tokens": 101,
+        "total_tokens": 2190
+      }
+    },
+    {
+      "question": "What did Maria participate in last weekend before April 10, 2023?",
+      "prediction": "5K charity run",
+      "reference": "a 5K charity run",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 46,
+        "John": 14
+      },
+      "retrieval_time": 0.04544997215270996,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2419,
+        "completion_tokens": 2039,
+        "total_tokens": 4458
+      }
+    },
+    {
+      "question": "What event did John volunteer at last weekend?",
+      "prediction": "community fundraising event",
+      "reference": "career fair at a local school",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 57,
+        "Maria": 3
+      },
+      "retrieval_time": 0.05325460433959961,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2373,
+        "completion_tokens": 681,
+        "total_tokens": 3054
+      }
+    },
+    {
+      "question": "What did John do that put a strain on his wallet?",
+      "prediction": "Car broke down.",
+      "reference": "His car broke down",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 55,
+        "Maria": 5
+      },
+      "retrieval_time": 0.04063701629638672,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2128,
+        "completion_tokens": 59,
+        "total_tokens": 2187
+      }
+    },
+    {
+      "question": "Where did John explore on a road trip last year?",
+      "prediction": "Pacific Northwest coast",
+      "reference": "Pacific Northwest",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 5,
+        "John": 55
+      },
+      "retrieval_time": 0.04059100151062012,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2326,
+        "completion_tokens": 740,
+        "total_tokens": 3066
+      }
+    },
+    {
+      "question": "What topic has John been blogging about recently?",
+      "prediction": "Politics and government.",
+      "reference": "politics and the government",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 55,
+        "Maria": 5
+      },
+      "retrieval_time": 0.043115854263305664,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2162,
+        "completion_tokens": 80,
+        "total_tokens": 2242
+      }
+    },
+    {
+      "question": "Why did John start blogging about politics and policies?",
+      "prediction": "",
+      "reference": "raise awareness and start conversations to create positive change",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 58,
+        "Maria": 2
+      },
+      "retrieval_time": 0.04092860221862793,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2220,
+        "completion_tokens": 107,
+        "total_tokens": 2327
+      }
+    },
+    {
+      "question": "What was the focus of John's recent research and writing on his blog?",
+      "prediction": "Politics and government.",
+      "reference": "education reform and infrastructure development",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 57,
+        "Maria": 3
+      },
+      "retrieval_time": 0.04321742057800293,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2186,
+        "completion_tokens": 83,
+        "total_tokens": 2269
+      }
+    },
+    {
+      "question": "What did John attend with his colleagues in March 2023?",
+      "prediction": "convention",
+      "reference": "a tech-for-good convention",
+      "category": 2,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 57,
+        "Maria": 3
+      },
+      "retrieval_time": 0.04132485389709473,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2278,
+        "completion_tokens": 74,
+        "total_tokens": 2352
+      }
+    },
+    {
+      "question": "How often does John work out with his family?",
+      "prediction": "three times a week",
+      "reference": "Three times a week",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Maria": 7
+      },
+      "retrieval_time": 0.047242164611816406,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2264,
+        "completion_tokens": 85,
+        "total_tokens": 2349
+      }
+    },
+    {
+      "question": "How has John's fitness improved since starting boot camps with his family?",
+      "prediction": "Gains in strength and endurance.",
+      "reference": "More energy, gains in strength and endurance",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 56,
+        "Maria": 4
+      },
+      "retrieval_time": 0.048534393310546875,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2239,
+        "completion_tokens": 70,
+        "total_tokens": 2309
+      }
+    },
+    {
+      "question": "What kind of food did Maria have on her dinner spread iwth her mother?",
+      "prediction": "Variety of food.",
+      "reference": "Salads, sandwiches, homemade desserts",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 40,
+        "John": 20
+      },
+      "retrieval_time": 0.04438591003417969,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2212,
+        "completion_tokens": 388,
+        "total_tokens": 2600
+      }
+    },
+    {
+      "question": "What activity did Maria and her mom do together in May 2023?",
+      "prediction": "Made dinner together.",
+      "reference": "Made dinner together",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 46,
+        "John": 14
+      },
+      "retrieval_time": 0.050597429275512695,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2256,
+        "completion_tokens": 73,
+        "total_tokens": 2329
+      }
+    },
+    {
+      "question": "What did Maria do to feel closer to a community and her faith?",
+      "prediction": "Joined a nearby church.",
+      "reference": "joined a nearby church",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 49,
+        "John": 11
+      },
+      "retrieval_time": 0.04999208450317383,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2127,
+        "completion_tokens": 117,
+        "total_tokens": 2244
+      }
+    },
+    {
+      "question": "Why did Maria join a nearby church recently?",
+      "prediction": "Closer to community and faith.",
+      "reference": "to feel closer to a community and her faith",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 40,
+        "John": 20
+      },
+      "retrieval_time": 0.051697731018066406,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2021,
+        "completion_tokens": 160,
+        "total_tokens": 2181
+      }
+    },
+    {
+      "question": "What did John host for the veterans in May 2023 as part of the project?",
+      "prediction": "a small party",
+      "reference": "a small party to share their stories",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Maria": 7
+      },
+      "retrieval_time": 0.05026721954345703,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2396,
+        "completion_tokens": 146,
+        "total_tokens": 2542
+      }
+    },
+    {
+      "question": "What did John and the veterans do during the small party?",
+      "prediction": "Shared stories and formed friendships.",
+      "reference": "share stories and make connections",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 7,
+        "John": 53
+      },
+      "retrieval_time": 0.04193568229675293,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2320,
+        "completion_tokens": 93,
+        "total_tokens": 2413
+      }
+    },
+    {
+      "question": "What emotions did John feel during the small party with the veterans?",
+      "prediction": "John felt heartwarming.",
+      "reference": "heartwarming",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 8,
+        "John": 52
+      },
+      "retrieval_time": 0.04426765441894531,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2305,
+        "completion_tokens": 90,
+        "total_tokens": 2395
+      }
+    },
+    {
+      "question": "What event is Maria getting ready for at the shelter on May 25, 2023?",
+      "prediction": "Ring-toss fundraiser",
+      "reference": "fundraiser",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 52,
+        "John": 8
+      },
+      "retrieval_time": 0.04203176498413086,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2435,
+        "completion_tokens": 211,
+        "total_tokens": 2646
+      }
+    },
+    {
+      "question": "What does Maria need to spread the word about for the fundraiser for the volunteer shelter?",
+      "prediction": "chili cook-off fundraiser",
+      "reference": "chili cook-off",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 49,
+        "John": 11
+      },
+      "retrieval_time": 0.04473567008972168,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2319,
+        "completion_tokens": 147,
+        "total_tokens": 2466
+      }
+    },
+    {
+      "question": "What was the name of the pet that John had to say goodbye to on 3 June, 2023?",
+      "prediction": "",
+      "reference": "Max",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 56,
+        "Maria": 4
+      },
+      "retrieval_time": 0.04084444046020508,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2431,
+        "completion_tokens": 77,
+        "total_tokens": 2508
+      }
+    },
+    {
+      "question": "How long was Max a part of John's family?",
+      "prediction": "10 years",
+      "reference": "10 years",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 47,
+        "Maria": 13
+      },
+      "retrieval_time": 0.04504227638244629,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2092,
+        "completion_tokens": 55,
+        "total_tokens": 2147
+      }
+    },
+    {
+      "question": "How does John plan to honor the memories of his beloved pet?",
+      "prediction": "Adopt a rescue dog.",
+      "reference": "By considering adopting a rescue dog",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 57,
+        "Maria": 3
+      },
+      "retrieval_time": 0.04355502128601074,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2262,
+        "completion_tokens": 108,
+        "total_tokens": 2370
+      }
+    },
+    {
+      "question": "What important values does John want to teach his kids through adopting a rescue dog?",
+      "prediction": "responsibility and compassion",
+      "reference": "Responsibility and compassion",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Maria": 8
+      },
+      "retrieval_time": 0.04148221015930176,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2230,
+        "completion_tokens": 118,
+        "total_tokens": 2348
+      }
+    },
+    {
+      "question": "What new activity did Maria start recently, as mentioned on 3 June, 2023?",
+      "prediction": "Volunteering at a dog shelter.",
+      "reference": "volunteering at a local dog shelter once a month",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 48,
+        "John": 12
+      },
+      "retrieval_time": 0.04168248176574707,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2297,
+        "completion_tokens": 87,
+        "total_tokens": 2384
+      }
+    },
+    {
+      "question": "What did Maria say it was like being at the waterfall in Oregon?",
+      "prediction": "Like a fairy tale.",
+      "reference": "Like being in a fairy tale",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 18,
+        "Maria": 42
+      },
+      "retrieval_time": 0.04415726661682129,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2223,
+        "completion_tokens": 395,
+        "total_tokens": 2618
+      }
+    },
+    {
+      "question": "What does Maria say she feels when doing upside-down yoga poses?",
+      "prediction": "Free and light",
+      "reference": "Free and light",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 44,
+        "John": 16
+      },
+      "retrieval_time": 0.04309797286987305,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2207,
+        "completion_tokens": 56,
+        "total_tokens": 2263
+      }
+    },
+    {
+      "question": "What exciting news did Maria share on 16 June, 2023?",
+      "prediction": "Joined gym, sticking to routine.",
+      "reference": "joined a gym",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 47,
+        "John": 13
+      },
+      "retrieval_time": 0.0443572998046875,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2306,
+        "completion_tokens": 105,
+        "total_tokens": 2411
+      }
+    },
+    {
+      "question": "What yoga activity has Maria been trying to improve her strength and endurance?",
+      "prediction": "Kundalini yoga",
+      "reference": "kundalini yoga",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 50,
+        "John": 10
+      },
+      "retrieval_time": 0.04378175735473633,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2244,
+        "completion_tokens": 66,
+        "total_tokens": 2310
+      }
+    },
+    {
+      "question": "What did John recently get promoted to?",
+      "prediction": "",
+      "reference": "assistant manager",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Maria": 1
+      },
+      "retrieval_time": 0.04593849182128906,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2029,
+        "completion_tokens": 47,
+        "total_tokens": 2076
+      }
+    },
+    {
+      "question": "What was one of the biggest challenges John faced in his journey to becoming assistant manager?",
+      "prediction": "Tech and workplace hurdles",
+      "reference": "self-doubt",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 58,
+        "Maria": 2
+      },
+      "retrieval_time": 0.04140329360961914,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2126,
+        "completion_tokens": 169,
+        "total_tokens": 2295
+      }
+    },
+    {
+      "question": "How does John describe the support he received during his journey to becoming assistant manager?",
+      "prediction": "Support at home and grit.",
+      "reference": "having support at home and his own grit",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 58,
+        "Maria": 2
+      },
+      "retrieval_time": 0.04060959815979004,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2089,
+        "completion_tokens": 227,
+        "total_tokens": 2316
+      }
+    },
+    {
+      "question": "What kind of event did John and his family attend in June 2023?",
+      "prediction": "Live music event",
+      "reference": "live music event",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 57,
+        "Maria": 3
+      },
+      "retrieval_time": 0.0419154167175293,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2380,
+        "completion_tokens": 816,
+        "total_tokens": 3196
+      }
+    },
+    {
+      "question": "Why did Maria need to help her cousin find a new place to live?",
+      "prediction": "had to leave home",
+      "reference": "Her cousin had to leave and find a new place in a hurry.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 42,
+        "John": 18
+      },
+      "retrieval_time": 0.041188716888427734,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2077,
+        "completion_tokens": 74,
+        "total_tokens": 2151
+      }
+    },
+    {
+      "question": "What event did John participate in to show support for veterans' rights?",
+      "prediction": "marching event for veterans' rights",
+      "reference": "marching event",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 50,
+        "Maria": 10
+      },
+      "retrieval_time": 0.04242706298828125,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2292,
+        "completion_tokens": 82,
+        "total_tokens": 2374
+      }
+    },
+    {
+      "question": "What inspired John to join the marching event for veterans' rights?",
+      "prediction": "Respect for veterans' sacrifice.",
+      "reference": "Respect for the military and the desire to show support",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 51,
+        "Maria": 9
+      },
+      "retrieval_time": 0.0404360294342041,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2322,
+        "completion_tokens": 207,
+        "total_tokens": 2529
+      }
+    },
+    {
+      "question": "How often does John get to see sunsets like the one he shared with Maria?",
+      "prediction": "About once a week.",
+      "reference": "At least once a week",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 32,
+        "John": 28
+      },
+      "retrieval_time": 0.0422060489654541,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2161,
+        "completion_tokens": 88,
+        "total_tokens": 2249
+      }
+    },
+    {
+      "question": "What natural disaster affected John's old area on 7 July, 2023?",
+      "prediction": "A nasty flood",
+      "reference": "Flood",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 58,
+        "Maria": 2
+      },
+      "retrieval_time": 0.04208850860595703,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2347,
+        "completion_tokens": 93,
+        "total_tokens": 2440
+      }
+    },
+    {
+      "question": "How did the flood impact the homes in John's old area?",
+      "prediction": "Lots of homes ruined.",
+      "reference": "Lots of homes were ruined.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Maria": 1
+      },
+      "retrieval_time": 0.0479121208190918,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2235,
+        "completion_tokens": 59,
+        "total_tokens": 2294
+      }
+    },
+    {
+      "question": "What motivated Maria and John to discuss potential solutions for their community on 7 July, 2023?",
+      "prediction": "Improving the community.",
+      "reference": "Flood in John's old area",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 35,
+        "Maria": 25
+      },
+      "retrieval_time": 0.042083024978637695,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2126,
+        "completion_tokens": 423,
+        "total_tokens": 2549
+      }
+    },
+    {
+      "question": "What did Maria plan to do later on the evening of 7 July, 2023?",
+      "prediction": "Asked if she can help.",
+      "reference": "have dinner with friends from the gym",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 42,
+        "John": 18
+      },
+      "retrieval_time": 0.044989585876464844,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2304,
+        "completion_tokens": 514,
+        "total_tokens": 2818
+      }
+    },
+    {
+      "question": "What kind of activities did Maria do at the picnic with her church friends?",
+      "prediction": "Played games and ate.",
+      "reference": "played games like charades and a scavenger hunt",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 41,
+        "John": 19
+      },
+      "retrieval_time": 0.044652700424194336,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2337,
+        "completion_tokens": 305,
+        "total_tokens": 2642
+      }
+    },
+    {
+      "question": "What does John appreciate about the veteran's hospital visit?",
+      "prediction": "",
+      "reference": "the resilience of the veterans and their inspiring stories",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 46,
+        "Maria": 14
+      },
+      "retrieval_time": 0.04759788513183594,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2340,
+        "completion_tokens": 188,
+        "total_tokens": 2528
+      }
+    },
+    {
+      "question": "What did John take away from visiting the veteran's hospital?",
+      "prediction": "Appreciated need to give back.",
+      "reference": "appreciation for giving back",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Maria": 8
+      },
+      "retrieval_time": 0.04079937934875488,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2306,
+        "completion_tokens": 87,
+        "total_tokens": 2393
+      }
+    },
+    {
+      "question": "Why did John feel inspired to join the military after the visit to the hospital?",
+      "prediction": "Veteran Samuel's inspiring stories.",
+      "reference": "seeing the resilience of the veterans",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 55,
+        "Maria": 5
+      },
+      "retrieval_time": 0.04307055473327637,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2278,
+        "completion_tokens": 140,
+        "total_tokens": 2418
+      }
+    },
+    {
+      "question": "In what activity did Maria and her church friends participate in July 2023?",
+      "prediction": "Hiking.",
+      "reference": "hiking",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 42,
+        "John": 18
+      },
+      "retrieval_time": 0.046534061431884766,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2294,
+        "completion_tokens": 248,
+        "total_tokens": 2542
+      }
+    },
+    {
+      "question": "What does John think about trying new classes at the yoga studio?",
+      "prediction": "Great to push yourself.",
+      "reference": "Trying new classes is a fun way to switch up the exercise routine.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 20,
+        "John": 40
+      },
+      "retrieval_time": 0.04661130905151367,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2369,
+        "completion_tokens": 259,
+        "total_tokens": 2628
+      }
+    },
+    {
+      "question": "Which activity has John done apart from yoga at the studio?",
+      "prediction": "Kickboxing",
+      "reference": "weight training",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 47,
+        "Maria": 13
+      },
+      "retrieval_time": 0.04526782035827637,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2389,
+        "completion_tokens": 175,
+        "total_tokens": 2564
+      }
+    },
+    {
+      "question": "What community service did Maria mention that she was involved in on 31 July, 2023?",
+      "prediction": "None.",
+      "reference": "volunteered at a homeless shelter",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 41,
+        "John": 19
+      },
+      "retrieval_time": 0.04489445686340332,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2248,
+        "completion_tokens": 358,
+        "total_tokens": 2606
+      }
+    },
+    {
+      "question": "How did Maria start volunteering at the homeless shelter?",
+      "prediction": "Witnessed a family struggling on streets.",
+      "reference": "Witnessed a family struggling on the streets and reached out to the shelter",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 50,
+        "John": 10
+      },
+      "retrieval_time": 0.04625129699707031,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2344,
+        "completion_tokens": 401,
+        "total_tokens": 2745
+      }
+    },
+    {
+      "question": "What did John do the week before August 3, 2023 involving his kids?",
+      "prediction": "Visited a military memorial.",
+      "reference": "Had a meaningful experience at a military memorial",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Maria": 1
+      },
+      "retrieval_time": 0.04532647132873535,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2339,
+        "completion_tokens": 699,
+        "total_tokens": 3038
+      }
+    },
+    {
+      "question": "How did John describe his kids' reaction at the military memorial?",
+      "prediction": "Not specified in memories.",
+      "reference": "awestruck and humbled",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 53,
+        "Maria": 7
+      },
+      "retrieval_time": 0.04424023628234863,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2315,
+        "completion_tokens": 250,
+        "total_tokens": 2565
+      }
+    },
+    {
+      "question": "Why does Maria think it's important for younger generations to visit military memorials?",
+      "prediction": "To remember and appreciate.",
+      "reference": "To remember and appreciate those who served",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 42,
+        "John": 18
+      },
+      "retrieval_time": 0.056326866149902344,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2239,
+        "completion_tokens": 86,
+        "total_tokens": 2325
+      }
+    },
+    {
+      "question": "What does John believe is important for children regarding veterans?",
+      "prediction": "Teach kids about veterans.",
+      "reference": "Teaching them to respect and appreciate those who served",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 11,
+        "John": 49
+      },
+      "retrieval_time": 0.04744100570678711,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2209,
+        "completion_tokens": 185,
+        "total_tokens": 2394
+      }
+    },
+    {
+      "question": "What happened to John's job in August 2023?",
+      "prediction": "John lost his job.",
+      "reference": "John lost his job at the mechanical engineering company.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Maria": 1
+      },
+      "retrieval_time": 0.0456690788269043,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2260,
+        "completion_tokens": 88,
+        "total_tokens": 2348
+      }
+    },
+    {
+      "question": "What activity did Maria take up with her friends from church in August 2023?",
+      "prediction": "Community work on 2023-08-04.",
+      "reference": "community work",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 41,
+        "John": 19
+      },
+      "retrieval_time": 0.0457921028137207,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2219,
+        "completion_tokens": 85,
+        "total_tokens": 2304
+      }
+    },
+    {
+      "question": "What did John do to help his community last year in his hometown?",
+      "prediction": "Renovated a rundown community center.",
+      "reference": "Helped renovate a rundown community center.",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 58,
+        "Maria": 2
+      },
+      "retrieval_time": 0.04578089714050293,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2232,
+        "completion_tokens": 154,
+        "total_tokens": 2386
+      }
+    },
+    {
+      "question": "What cause did the 5K charity run organized by John support?",
+      "prediction": "Veterans' families",
+      "reference": "veterans and their families",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 56,
+        "Maria": 4
+      },
+      "retrieval_time": 0.04411125183105469,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2367,
+        "completion_tokens": 90,
+        "total_tokens": 2457
+      }
+    },
+    {
+      "question": "Who did John work with to raise awareness and funds for victims of domestic abuse?",
+      "prediction": "A local organization.",
+      "reference": "a local organization",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 54,
+        "Maria": 6
+      },
+      "retrieval_time": 0.044672489166259766,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2129,
+        "completion_tokens": 166,
+        "total_tokens": 2295
+      }
+    },
+    {
+      "question": "What recognition did Maria receive at the homeless shelter in August 2023?",
+      "prediction": "A medal.",
+      "reference": "a medal for volunteering",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 55,
+        "John": 5
+      },
+      "retrieval_time": 0.04397702217102051,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2335,
+        "completion_tokens": 174,
+        "total_tokens": 2509
+      }
+    },
+    {
+      "question": "What is the name of Maria's puppy she got two weeks before August 11, 2023?",
+      "prediction": "Coco",
+      "reference": "Coco",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 56,
+        "John": 4
+      },
+      "retrieval_time": 0.04423832893371582,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2564,
+        "completion_tokens": 89,
+        "total_tokens": 2653
+      }
+    },
+    {
+      "question": "What activity did John and Max enjoy together last summer?",
+      "prediction": "Camping, hiking, and swimming.",
+      "reference": "Camping",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 40,
+        "Maria": 20
+      },
+      "retrieval_time": 0.04644322395324707,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2346,
+        "completion_tokens": 385,
+        "total_tokens": 2731
+      }
+    },
+    {
+      "question": "How does John describe the camping trip with Max?",
+      "prediction": "hiked and swam",
+      "reference": "Peaceful and awesome",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 52,
+        "Maria": 8
+      },
+      "retrieval_time": 0.04020190238952637,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2327,
+        "completion_tokens": 270,
+        "total_tokens": 2597
+      }
+    },
+    {
+      "question": "Why does John say he feels stuck and questioning his decisions and goals?",
+      "prediction": "Not making much impact.",
+      "reference": "Not feeling like making much of an impact",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 54,
+        "Maria": 6
+      },
+      "retrieval_time": 0.04093194007873535,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2096,
+        "completion_tokens": 69,
+        "total_tokens": 2165
+      }
+    },
+    {
+      "question": "What is the name of Maria's second puppy?",
+      "prediction": "Shadow",
+      "reference": "Shadow",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 50,
+        "John": 10
+      },
+      "retrieval_time": 0.04131293296813965,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2137,
+        "completion_tokens": 216,
+        "total_tokens": 2353
+      }
+    },
+    {
+      "question": "How is Maria's new puppy adjusting to its new home?",
+      "prediction": "Learning commands and house training.",
+      "reference": "doing great - learning commands and house training",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "Maria": 53,
+        "John": 7
+      },
+      "retrieval_time": 0.05357098579406738,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2208,
+        "completion_tokens": 391,
+        "total_tokens": 2599
+      }
+    },
+    {
+      "question": "What is John currently doing as a volunteer in August 2023?",
+      "prediction": "Part of fire-fighting brigade.",
+      "reference": "mentoring students at a local school",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 59,
+        "Maria": 1
+      },
+      "retrieval_time": 0.04050707817077637,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2336,
+        "completion_tokens": 147,
+        "total_tokens": 2483
+      }
+    },
+    {
+      "question": "What activities does John's family enjoy doing together?",
+      "prediction": "Playground, picnics, board games.",
+      "reference": "going for hikes, hanging out at the park, having picnics, playing board games, having movie nights",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 51,
+        "Maria": 9
+      },
+      "retrieval_time": 0.0724480152130127,
+      "metrics": {
+        "judge_correct": 1,
+        "judge_response": "CORRECT"
+      },
+      "token_usage": {
+        "prompt_tokens": 2319,
+        "completion_tokens": 153,
+        "total_tokens": 2472
+      }
+    },
+    {
+      "question": "What did the donations help John's community acquire on 16 August, 2023?",
+      "prediction": "Canned food, toiletries, and clothes",
+      "reference": "a brand new fire truck",
+      "category": 4,
+      "retrieved_count": 60,
+      "speaker_distribution": {
+        "John": 56,
+        "Maria": 4
+      },
+      "retrieval_time": 0.04657387733459473,
+      "metrics": {
+        "judge_correct": 0,
+        "judge_response": "WRONG"
+      },
+      "token_usage": {
+        "prompt_tokens": 2285,
+        "completion_tokens": 254,
+        "total_tokens": 2539
+      }
+    }
+  ],
+  "token_stats": {
+    "total_prompt_tokens": 338235,
+    "total_completion_tokens": 33994,
+    "total_tokens": 372229,
+    "api_calls": 152
+  }
+}
